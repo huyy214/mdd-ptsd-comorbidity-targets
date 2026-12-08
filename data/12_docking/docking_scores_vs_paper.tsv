@@ -1,0 +1,9 @@
+ligand	fig5e_label	pubchem_cid	cas	content_pct	best_affinity_rerun	best_affinity_rerun_posefile	best_affinity_original_run	paper_fig5E	match	match_original	pose_centroid_dist_JUX_chainA	pose_min_heavy_atom_dist_JUX_chainA	pose_inside_JUX_chainA_envelope_plus_5A	n_models
+limonene	(+)-Limonene	440917	5989-27-5	34.3	-5.286	-5.286	-5.286	-5.29	MATCH	MATCH	22.8	15.7	no	9
+a-pinene	α-Pinene	82227	7785-70-8	22.2	-5.3	-5.3	-5.3	-5.3	MATCH	MATCH	2.8	0.6	yes	9
+germacreneD	Germacrene D	5317570	23986-74-5	4.2	-4.055	-4.055	-4.055	-4.05	MATCH	MATCH	17.6	9.3	no	9
+myrcene	Myrcene	31253	123-35-3	4.1	-5.526	-5.526	-5.526	-5.53	MATCH	MATCH	4.6	0.4	yes	9
+cyclofenchene	Cyclofenchene	79022	488-97-1	3.9	-5.417	-5.417	-5.417	-5.42	MATCH	MATCH	33.1	24.0	no	9
+d-cadinene	δ-Cadinene	441005	483-76-1	3.8	-6.785	-6.785	-6.785	-6.79	MATCH	MATCH	35.1	26.6	no	9
+d-cadinol	δ-Cadinol	3084311	19435-97-3	2.9	-6.406	-6.406	-6.406	-6.41	MATCH	MATCH	1.0	0.5	yes	9
+b-pinene	β-Pinene	440967	18172-67-3	2.1	-5.331	-5.331	-5.331	-5.33	MATCH	MATCH	15.2	9.2	no	9

@@ -1,0 +1,9 @@
+compound	content_pct	formula	MW	WLOGP	TPSA_A2	HBD	HBA	rotatable_bonds	PSA_pass	logP_pass	BBB_permeant	pubchem_cid	CAS	SMILES
+a-pinene	22.2	C10H16	136.2	3.00	0.0	0	0	0	Yes	Yes	Permeant (high probability)	82227	7785-70-8	CC1=CC[C@@H]2C[C@H]1C2(C)C
+b-pinene	2.1	C10H16	136.2	3.00	0.0	0	0	0	Yes	Yes	Permeant (high probability)	440967	18172-67-3	C=C1CC[C@H]2C[C@@H]1C2(C)C
+cyclofenchene	3.9	C10H16	136.2	2.69	0.0	0	0	0	Yes	Yes	Permeant (high probability)	79022	488-97-1	CC1(C)[C@@H]2C[C@@H]3[C@H]1[C@]3(C)C2
+d-cadinene	3.8	C15H24	204.4	4.73	0.0	0	0	1	Yes	Yes	Permeant (high probability)	441005	483-76-1	CC1=C[C@@H]2C(=C(C)CC[C@H]2C(C)C)CC1
+d-cadinol	2.9	C15H26O	222.4	3.78	20.2	1	1	1	Yes	Yes	Permeant (high probability)	3084311	19435-97-3	CC1=C[C@H]2[C@H](C(C)C)CC[C@@](C)(O)[C@H]2CC1
+germacreneD	4.2	C15H24	204.4	4.89	0.0	0	0	1	Yes	Yes	Permeant (high probability)	5317570	23986-74-5	C=C1/C=C/[C@H](C(C)C)CC/C(C)=C/CC1
+limonene	34.3	C10H16	136.2	3.31	0.0	0	0	1	Yes	Yes	Permeant (high probability)	440917	5989-27-5	C=C(C)[C@H]1CC=C(C)CC1
+myrcene	4.1	C10H16	136.2	3.48	0.0	0	0	4	Yes	Yes	Permeant (high probability)	31253	123-35-3	C=CC(=C)CCC=C(C)C

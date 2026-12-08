@@ -1,0 +1,12 @@
+original_symbol	official_symbol	hgnc_id	entrez_id	ensg	cytoband	full_name	status	ppi_drug_input	note
+CD40	CD40	HGNC:11919	958	ENSG00000101017	20q13.12	CD40 molecule	现用符号无变化	YES	旧名TNFRSF5(已废弃)；CD40-TRAF3轴证据
+SLC12A5	SLC12A5	HGNC:13818	57468	ENSG00000124140	20q13.12	solute carrier family 12 member 5	现用符号无变化	YES	常用别名KCC2，论文可括注
+DRD2	DRD2	HGNC:3023	1813	ENSG00000149295	11q23.2	dopamine receptor D2	现用符号无变化	YES	抗精神病药经典靶点
+TRAF3	TRAF3	HGNC:12033	7187	ENSG00000131323	14q32.32	TNF receptor associated factor 3	现用符号无变化	YES	别名CD40bp——CD40轴叙事加分素材
+LRFN5	LRFN5	HGNC:20360	145581	ENSG00000165379	14q21.1	leucine rich repeat and fibronectin type III domain containing 5	现用符号无变化	YES	旧名C14orf146；别名SALM5
+TMEM106B	TMEM106B	HGNC:22407	54664	ENSG00000106460	7p21.3	transmembrane protein 106B	现用符号无变化	YES	现用
+BAG5	BAG5	HGNC:941	9529	ENSG00000166170	14q32.33	BAG cochaperone 5	现用符号无变化	YES	现用
+B3GALTL	B3GLCT	HGNC:20207	145173	ENSG00000187676	13q12.3	beta 3-glucosyltransferase	改名(HGNC现行符号)	YES	B3GALTL为旧名/别名；富集表与论文一律改写B3GLCT
+CNTF	CNTF	HGNC:2169	1270	ENSG00000242689	11q12.1	ciliary neurotrophic factor	现用符号无变化	YES	HGNC现行ENSG=ENSG00000242689
+MED19	MED19	HGNC:29600	219541	ENSG00000156603	11q12.1	mediator complex subunit 19	现用符号无变化	YES	别名LCMR1
+AC110781.3	LOC100128374(无HGNC符号)	NA	100128374	ENSG00000176349	chr7:1812093-1849931(GRCh38)	uncharacterized LOC100128374; MAD1L1 antisense lncRNA	非HGNC基因且非蛋白编码	NO	Ensembl biotype=lncRNA(novel transcript antisense to MAD1L1)；FUMA字典误标protein_coding；保留定罪名单(下丘脑PP.H4=0.779)但踢出PPI与药物筛选；作讨论素材(MAD1L1反义调控)

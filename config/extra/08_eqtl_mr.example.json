@@ -1,0 +1,21 @@
+{
+  "_readme": [
+    "Step-specific settings for 08_eqtl_mr. Copy this file to 08_eqtl_mr.json and adapt the paths.",
+    "The token {project_dir} is expanded inside every value; a relative path is resolved against the repository root.",
+    "mdd_ptsd_merged: merged MDD x PTSD GWAS table (rsid, a1, a2, beta/se/freq/p of MDD and PTSD); output of 06_coloc_loci.",
+    "eqtl_coloc_results: step2_eqtl_coloc_results.tsv of 07_eqtl_coloc (the re-run output in results/, or the archived table).",
+    "variant_rsid_map: optional full path of an existing variant_id -> rsID map (code/07_eqtl_coloc, script 02).",
+    "Leave it empty to use <scratch>/07_eqtl_coloc/variant_rsid_map.tsv.",
+    "plink: PLINK 1.9 executable used for clumping; the LD panel comes from ld_panel_prefix in config.json.",
+    "clump_kb / clump_r2 / clump_p1: PLINK --clump-kb, --clump-r2 and --clump-p1 of the instrument clumping.",
+    "threads: threads used by data.table for reading (speed only, no effect on results)."
+  ],
+  "mdd_ptsd_merged": "{project_dir}/gwas/coloc_input/mdd_ptsd_merged.tsv",
+  "eqtl_coloc_results": "results/07_eqtl_coloc/step2_eqtl_coloc_results.tsv",
+  "variant_rsid_map": "",
+  "plink": "C:/path/to/plink.exe",
+  "clump_kb": 500,
+  "clump_r2": 0.1,
+  "clump_p1": 1,
+  "threads": 4
+}

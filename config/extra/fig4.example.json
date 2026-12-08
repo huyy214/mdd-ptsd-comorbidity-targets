@@ -1,0 +1,28 @@
+{
+  "_readme": [
+    "Extra configuration of the figure scripts in code/figures/fig4 (Fig 4 A-E: gene attribution, colocalization heatmap, eQTL-MR forest plot, GO and KEGG enrichment).",
+    "Copy this file to config/extra/fig4.json and adapt the paths to your machine (config/extra/fig4.json is ignored by git). Use forward slashes.",
+    "Relative paths are resolved against the repository root; absolute paths are used as they are. {project_dir} is expanded to config.project_dir.",
+    "fig4.si_sheet_s7_971 / fig4.si_sheet_s7_490: names of the two S7 sheets in the supplementary workbook (config key gwas.si_xlsx); 01_export_si_s7_sheets.py writes them to TSV.",
+    "fig4.s7_971_tsv / fig4.s7_490_tsv: the two exported sheets (committed under data/figures/fig4): all 971 mapped genes, and the 490 gene x brain-region colocalization results.",
+    "fig4.step1_candidates_tsv: candidates of the 22 colocalized loci with the protein-coding flag (committed under data/figures/fig4); used for the numbers of panel A.",
+    "fig4.coloc_results_tsv: eQTL colocalization results per gene and brain region (committed; same content as S7_490), read by the panel B script.",
+    "fig4.eqtl_mr_full_results_tsv: eQTL-MR results of all gene x brain-region x outcome combinations (committed), read by the panel C script.",
+    "fig4.enrichr_10_all_tsv: Enrichr result of the 10 protein targets, GO BP/CC/MF and KEGG (committed), read by the panel D/E scripts.",
+    "fig4.archived_submitted_dir: optional. Folder with the original panel files of the submitted figure (Fig4_B_heatmap.png, Fig4_C_forest.png, Fig4_D_GO10.png, Fig4_D_KEGG10.png, 2026-11-25).",
+    "  90_compare_panels.py compares the re-run with them when the folder exists; leave it empty to skip that comparison.",
+    "fig4.archived_8pt_dir: optional. Folder with the original SVGs of the 8 pt restyle of 2026-11-27 (Fig4_B_heatmap.svg, Fig4_C_forest.svg, Fig4_D_GO10.svg, Fig4_D_KEGG10.svg); empty skips the comparison."
+  ],
+  "fig4": {
+    "si_sheet_s7_971": "<name of the first S7 sheet in the supplementary workbook (971 mapped genes)>",
+    "si_sheet_s7_490": "<name of the second S7 sheet in the supplementary workbook (490 colocalization results)>",
+    "s7_971_tsv": "data/figures/fig4/S7_971_gene_mapping.tsv",
+    "s7_490_tsv": "data/figures/fig4/S7_490_coloc_verdicts.tsv",
+    "step1_candidates_tsv": "data/figures/fig4/step1_candidate_genes.tsv",
+    "coloc_results_tsv": "data/figures/fig4/step2_eqtl_coloc_results.tsv",
+    "eqtl_mr_full_results_tsv": "data/figures/fig4/eqtl_mr_full_results.tsv",
+    "enrichr_10_all_tsv": "data/figures/fig4/enrichr_10_all.tsv",
+    "archived_submitted_dir": "",
+    "archived_8pt_dir": ""
+  }
+}

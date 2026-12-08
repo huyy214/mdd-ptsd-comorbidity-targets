@@ -221,3 +221,36 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------------
+# Project-specific rules
+# ---------------------------------------------------------------------
+# local configuration (contains local paths and must never be committed)
+config/config.json
+config/extra/*.json
+!config/extra/*.example.json
+
+# re-run outputs (curated result tables are copied to data/)
+results/
+
+# R
+.Rhistory
+.RData
+.Rapp.history
+.Rproj.user/
+
+# large intermediate files (docking / MD / GWAS)
+*.pdbqt
+*.xtc
+*.trr
+*.tpr
+*.gro
+*.cpt
+*.edr
+*.sumstats.gz
+*.rds
+*.h5ad
+*.vcf.gz
+*.bed
+*.bim
+*.fam

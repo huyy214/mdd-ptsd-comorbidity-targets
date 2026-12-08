@@ -1,0 +1,12 @@
+symbol	entrez	locus	n_brain_regions	brain_regions	max_PP_H4	best_snps	eqtl_map_evidence	mapping
+CD40	958	20:44680412-44747947	7	Cortex; Anterior_cingulate_cortex_BA24; Frontal_Cortex_BA9; Hippocampus; Cerebellum; Amygdala; Cerebellar_Hemisphere	0.953	rs1883832; rs2425752; rs6032662; rs6032664	18	positional
+SLC12A5	57468	20:44680412-44747947	3	Putamen; Hippocampus; Caudate	0.995	rs2425752; rs6131010	17	positional
+DRD2	1813	11:113317745-113413565	2	Cerebellum; Cerebellar_Hemisphere	0.951	rs10891564; rs7928017	45	positional
+TRAF3	7187	14:103229696-103387971	2	Spinal_cord_cervical_c-1; Hypothalamus	0.921	rs12588339; rs2295402	128	positional
+LRFN5	145581	14:41969803-42183025	2	Cerebellum; Cerebellar_Hemisphere	0.913	rs11628299; rs61990289	106	positional
+TMEM106B	54664	7:12233848-12286050	2	Cerebellum; Cortex	0.896	rs5011432	146	positional
+BAG5	9529	14:103229696-103387971	2	Cerebellum; Hypothalamus	0.876	rs10129426; rs12893668	19	+byFUMAlocus
+B3GALTL	145173	13:31843598-31941945	1	Cortex	0.938	rs877103	137	positional
+CNTF	1270	11:57404779-57681828	1	Cortex	0.93	rs2509805	53	+byFUMAlocus
+MED19	219541	11:57404779-57681828	1	Cerebellar_Hemisphere	0.923	rs2509805	98	positional
+AC110781.3	100128374	7:1833097-2110850	1	Hypothalamus	0.779	rs11764337	149	positional

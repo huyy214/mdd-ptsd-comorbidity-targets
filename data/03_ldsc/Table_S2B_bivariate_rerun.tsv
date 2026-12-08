@@ -1,0 +1,7 @@
+pair	p1	p2	rg	rg_se	Z	P	BH_q	BH_stars	gcov_intercept	gcov_intercept_se	intercept_P	intercept_BH_q	significance	rg_full	rg_se_full	z_full	p_full	q_rg_full	gcov_int_full	gcov_int_se_full	p_int_full	bonferroni_alpha
+MDD x PTSD	MDD	PTSD	0.847	0.020	43.29	<1e-300	<1e-300	**	0.088	0.008	5.8e-28	3.47268278791553e-27	main analysis pair: significant	0.8474	0.0196	43.2877	0	0	0.0877	0.008	5.78780464652588e-28	0.0083
+MDD x AMD	MDD	AMD	-0.035	0.018	-1.93	0.053	0.080	ns	0.006	0.003	0.029	0.0587270412171875	negative control: not significant	-0.0354	0.0183	-1.934	0.0531	0.07965	0.0061	0.0028	0.0293635206085937	0.0083
+MDD x Cataract	MDD	CATARACT	0.100	0.032	3.14	0.002	0.003	**	0.017	0.005	0.001	0.00352001836016298	negative control: significant	0.1001	0.0319	3.1385	0.0017	0.0034	0.0172	0.0053	0.00117333945338766	0.0083
+PTSD x AMD	PTSD	AMD	-0.023	0.018	-1.26	0.206	0.247	ns	0.003	0.003	0.352	0.360247481293129	negative control: not significant	-0.0228	0.018	-1.2646	0.206	0.2472	0.0027	0.0029	0.35183572722835	0.0083
+PTSD x Cataract	PTSD	CATARACT	0.171	0.034	5.01	5.3e-07	1.6e-06	**	0.004	0.005	0.360	0.360247481293129	negative control: significant	0.1714	0.0342	5.0141	5.3275e-07	1.59825e-06	0.0043	0.0047	0.360247481293129	0.0083
+AMD x Cataract	AMD	CATARACT	0.016	0.026	0.62	0.534	0.534	ns	-0.004	0.003	0.155	0.23207078592949	between controls: not significant	0.0159	0.0255	0.6219	0.534	0.534	-0.0037	0.0026	0.154713857286327	0.0083

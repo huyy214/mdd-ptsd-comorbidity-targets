@@ -1,0 +1,10 @@
+receptor	pdb	ligand	best_affinity	box_source
+SLC12A5	9RNJ	a-pinene	-5.3	('het', 'JUX')
+SLC12A5	9RNJ	b-pinene	-5.331	('het', 'JUX')
+SLC12A5	9RNJ	cyclofenchene	-5.417	('het', 'JUX')
+SLC12A5	9RNJ	d-cadinene	-6.785	('het', 'JUX')
+SLC12A5	9RNJ	d-cadinol	-6.406	('het', 'JUX')
+SLC12A5	9RNJ	germacreneD	-4.055	('het', 'JUX')
+SLC12A5	9RNJ	limonene	-5.286	('het', 'JUX')
+SLC12A5	9RNJ	myrcene	-5.526	('het', 'JUX')
+SLC12A5	9RNJ	risperidone	-9.42	('het', 'JUX')

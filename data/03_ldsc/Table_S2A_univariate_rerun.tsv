@@ -1,0 +1,5 @@
+trait	source_run	h2_obs	h2_obs_se	intercept	intercept_se	mean_chi2	lambda_GC	h2_obs_full	h2_obs_se_full	intercept_full	intercept_se_full	mean_chi2_full	lambda_GC_full
+MDD	rg_MDD_x_PTSD	0.062	0.002	0.997	0.010	1.609	1.467	0.0618	0.0025	0.9973	0.0105	1.6094	1.4673
+PTSD	rg_MDD_x_PTSD	0.020	0.001	1.030	0.009	1.525	1.432	0.02	0.0009	1.0303	0.0093	1.5253	1.4316
+AMD	rg_AMD_x_CATARACT	0.039	0.017	0.987	0.014	1.068	1.028	0.039	0.0168	0.9869	0.0138	1.0679	1.0285
+Cataract	rg_AMD_x_CATARACT	0.016	0.001	1.009	0.008	1.160	1.121	0.0155	0.0013	1.0086	0.0076	1.1599	1.1207

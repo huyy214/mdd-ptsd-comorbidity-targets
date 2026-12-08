@@ -1,0 +1,12 @@
+{
+  "_readme": [
+    "Extra settings of step 06_coloc_loci.",
+    "fuma_locus_job: FUMA job whose result archive (extracted by step 05_fuma into SCRATCH/05_fuma/job<id>)",
+    "holds the 30 loci and the lead-SNP annotations of Table S4.",
+    "cytoband_hg19: UCSC hg19 cytoBand.txt.gz (http://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/cytoBand.txt.gz),",
+    "used only for the cytoband column of Table S4; not distributed with the repository."
+  ],
+  "fuma_locus_job": "787036",
+  "gwas_placo_input": "{project_dir}/gwas/placo_input",
+  "cytoband_hg19": "C:/path/to/cytoBand.txt.gz"
+}

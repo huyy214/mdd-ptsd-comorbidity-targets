@@ -1,0 +1,16 @@
+{
+  "_readme": [
+    "Local settings of step 10_string_network. Copy to config/extra/10_string_network.json.",
+    "string.api_base: STRING REST API used by 01_string_query.py (trailing slash not required).",
+    "string.proxy: optional HTTP proxy tried when the direct connection fails; '' disables the fallback.",
+    "string.timeout: request timeout in seconds (a string, because the loader only accepts string values).",
+    "string.edge_list: '' analyses the edge list downloaded by 01_string_query.py (results/10_string_network/step2_induced.tsv);",
+    "  any other value is an existing STRING edge table (for example data/10_string_network/step2_induced.tsv, the archived network of the paper)."
+  ],
+  "string": {
+    "api_base": "https://string-db.org/api/tsv",
+    "proxy": "",
+    "timeout": "60",
+    "edge_list": ""
+  }
+}

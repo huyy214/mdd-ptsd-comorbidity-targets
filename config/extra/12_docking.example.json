@@ -1,0 +1,24 @@
+{
+  "_readme": [
+    "Local settings of step 12_docking. Copy to config/extra/12_docking.json and adapt the paths (forward slashes).",
+    "All values are strings (the loader P() expands {project_dir} in strings only).",
+    "docking.vina_exe: AutoDock Vina 1.2.7 executable (https://github.com/ccsb-scripps/AutoDock-Vina/releases/tag/v1.2.7).",
+    "docking.mk_prepare_ligand_exe, docking.mk_prepare_receptor_exe: command-line tools of meeko 0.7.1 (Scripts folder of its Python environment).",
+    "docking.work_dir: folder for the downloaded structures and all docking intermediates (PDB, PDBQT); it is never committed.",
+    "  '' = the scratch folder of this step (<scratch>/12_docking).",
+    "docking.vina_cpu: number of threads passed to Vina (--cpu). '' = Vina default (all CPUs), which is what the original run used;",
+    "  Vina 1.2.7 gives identical scores with 1 to 8 threads (docs/reproducibility/12_docking.md).",
+    "docking.receptor_pdbs: comma-separated PDB entries downloaded by 01_fetch_inputs.py. Only 9RNJ (SLC12A5) is used in the paper.",
+    "docking.original_scores: optional path to the archived scores_all_targets.tsv of the original run (2026-11-16), used by",
+    "  05_compare_paper.py for a second comparison column; '' disables it."
+  ],
+  "docking": {
+    "vina_exe": "C:/path/to/vina_1.2.7_win.exe",
+    "mk_prepare_ligand_exe": "C:/path/to/envs/docking/Scripts/mk_prepare_ligand.exe",
+    "mk_prepare_receptor_exe": "C:/path/to/envs/docking/Scripts/mk_prepare_receptor.exe",
+    "work_dir": "",
+    "vina_cpu": "8",
+    "receptor_pdbs": "9RNJ",
+    "original_scores": ""
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "_readme": [
+    "Step-specific settings for 07_eqtl_coloc. Copy this file to 07_eqtl_coloc.json and adapt the paths.",
+    "The token {project_dir} is expanded inside every value; a relative path is resolved against the repository root.",
+    "key_shared_snvs / fuma_loci: outputs of 05_fuma and 06_coloc_loci (22 colocalized loci, 30 FUMA loci).",
+    "fuma_mapped_genes: FUMA three-path mapping of the 30 loci, all gene types (971 genes; output of 05_fuma).",
+    "placo_results / mdd_ptsd_merged: PLACO+ results (columns rsid, p_placo) and the merged MDD x PTSD GWAS table",
+    "(column rsid, freq_mdd); outputs of 04_placo and 06_coloc_loci.",
+    "fuma_genes_971 / string_community_annotation_dir: only used by script 09 (supplementary data workbook);",
+    "they are the FUMA gene table of the final job and the community annotation tables of 10_string_network.",
+    "threads: threads used by data.table for reading (speed only, no effect on results).",
+    "variant_rsid_map: optional full path of an existing variant_id -> rsID map (output of script 02).",
+    "Leave it empty to use <scratch>/07_eqtl_coloc/variant_rsid_map.tsv written by script 02."
+  ],
+  "variant_rsid_map": "",
+  "key_shared_snvs": "{project_dir}/gwas/loci_coloc_results/key_shared_snvs.tsv",
+  "fuma_loci": "{project_dir}/gwas/loci_coloc_results/fuma_loci.tsv",
+  "fuma_mapped_genes": "{project_dir}/gwas/gene_mapping/mapped_genes_FINAL_alltissue_allpaths.tsv",
+  "placo_results": "{project_dir}/gwas/placo_input/placo_results_full.tsv",
+  "mdd_ptsd_merged": "{project_dir}/gwas/coloc_input/mdd_ptsd_merged.tsv",
+  "fuma_genes_971": "{project_dir}/gwas/fuma_jobs/job787148/genes.txt",
+  "string_community_annotation_dir": "{project_dir}/gwas/gene_attribution/string_network/community_annotation",
+  "threads": 4
+}

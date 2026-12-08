@@ -1,0 +1,15 @@
+{
+  "_readme": [
+    "Extra settings of step 02_qc. Copy to 02_qc.json and adapt.",
+    "qc.inputs: file names of the four raw GWAS summary statistics, relative to config.json 'gwas.raw'.",
+    "They are the names written by code/01_download."
+  ],
+  "qc": {
+    "inputs": {
+      "MDD": "MDD_2019_Howard_PGC_UKB_excl23andMe.txt",
+      "AMD": "AMD_2020_Winkler_earlyAMD_GCST010723_EUR.h.tsv.gz",
+      "Cataract": "Cataract_2021_Sakaue_UKB_EUR_GCST90018814.h.tsv.gz",
+      "PTSD": "eur_ptsdcasecontrol_pcs_v4_aug3_2021.vcf.gz"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_readme": [
+    "Extra settings of step 03_ldsc. Copy to 03_ldsc.json and adapt.",
+    "qc_dir: folder with the QC outputs of step 02_qc (MDD/PTSD/AMD/Cataract.qc.tsv.gz);",
+    "         empty = <scratch>/02_qc, i.e. the outputs of code/02_qc.",
+    "work_dir: ASCII-only folder for the LDSC run (Python 2 ldsc cannot write to non-ASCII paths);",
+    "          empty = <scratch>/03_ldsc. Sub-folders munge_in/, munged/ and rg/ are created inside.",
+    "max_parallel_munge: at most this many munge_sumstats.py processes at the same time (memory of the machine).",
+    "original_munged_dir / original_rg_log_dir: archived outputs of the original run, used only by",
+    "          08_check_tables.py to compare the re-run with them; empty = no comparison."
+  ],
+  "ldsc": {
+    "qc_dir": "",
+    "work_dir": "",
+    "max_parallel_munge": 2,
+    "original_munged_dir": "",
+    "original_rg_log_dir": ""
+  }
+}

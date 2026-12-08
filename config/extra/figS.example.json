@@ -1,0 +1,17 @@
+{
+  "_readme": [
+    "Extra configuration of the figure scripts in code/figures/figS (supplementary Fig S3-S9: GO and KEGG enrichment of the seven STRING communities).",
+    "Copy this file to config/extra/figS.json and adapt the paths to your machine (config/extra/figS.json is ignored by git). Use forward slashes.",
+    "Relative paths are resolved against the repository root; absolute paths are used as they are.",
+    "figS.annotation_dir: the seven per-community Enrichr tables comm{1..7}_annotation_full.tsv read by 02_figS_communities_bars.R (committed under data/figures/figS/annotation).",
+    "figS.enrichr_all_tsv: combined Enrichr table of the seven communities (committed under data/figures/figS); 01_split_annotation_tables.py splits it into the per-community tables.",
+    "figS.table_s11_tsv: values of Table S11 printed in the paper, used by 03_check_figS.R.",
+    "figS.archived_svg_dir: optional. Folder with the original panels of the 2026-11-30 run (FigS_comm{1..7}_GO.svg, FigS_comm{1..7}_KEGG.svg). 03_check_figS.R compares the re-run with them when the folder exists; leave it empty to skip that comparison."
+  ],
+  "figS": {
+    "annotation_dir": "data/figures/figS/annotation",
+    "enrichr_all_tsv": "data/figures/figS/enrichr_7comm_all.tsv",
+    "table_s11_tsv": "data/figures/figS/Table_S11_reference.tsv",
+    "archived_svg_dir": "C:/path/to/original/md/fig/svg"
+  }
+}

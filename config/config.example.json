@@ -1,0 +1,36 @@
+{
+  "_readme": [
+    "Copy this file to config/config.json and adapt the paths to your machine.",
+    "Use forward slashes. The token {project_dir} is expanded inside every value.",
+    "config/config.json is ignored by git: it must never be committed, because it contains local paths.",
+    "Raw third-party data (GWAS summary statistics, GTEx eQTL, PDB structures, MD trajectories) are not distributed with this repository;",
+    "download them with code/01_download or from the sources listed in Supplementary Table S1."
+  ],
+  "project_dir": "F:/path/to/project",
+  "gwas": {
+    "raw": "{project_dir}/gwas",
+    "qc": "{project_dir}/gwas/qc",
+    "munge_in": "{project_dir}/gwas/munge_in",
+    "munged": "{project_dir}/gwas/munged",
+    "fuma_jobs": "{project_dir}/gwas/fuma_jobs",
+    "fuma_zips": "{project_dir}/fuma",
+    "gene_mapping": "{project_dir}/gwas/gene_mapping",
+    "loci_coloc": "{project_dir}/gwas/loci_coloc_results",
+    "gene_attribution": "{project_dir}/gwas/gene_attribution",
+    "fig": "{project_dir}/fig",
+    "si_xlsx": "{project_dir}/补充材料/补充材料_随稿数据.xlsx"
+  },
+  "work_dir": "C:/gpa_run",
+  "scratch": "C:/gpa_run/repo_scratch",
+  "tools": {
+    "python": "C:/Program Files/LibreOffice/program/python.exe",
+    "python_ana": "D:/ana/python.exe",
+    "rscript": "D:/R-4.6.0/bin/Rscript.exe",
+    "ldsc_python": "C:/Users/huyiyang/.conda/envs/ldsc/python.exe",
+    "ldsc_dir": "C:/ldscwork/tools/ldsc-master",
+    "ld_ref": "C:/ldscwork/ref",
+    "ldsc_run_dir": "C:/ldscwork/run_mdd_ptsd"
+  },
+  "gtex_eqtl_dir": "C:/gpa_run/gtex_eqtl",
+  "ld_panel_prefix": "C:/gpa_run/EUR"
+}

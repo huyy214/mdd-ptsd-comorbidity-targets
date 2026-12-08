@@ -1,0 +1,5 @@
+trait	output	total	kept	bad_allele	bad_maf	bad_stat	dup	no_rsid
+MDD	MDD.qc.tsv.gz	8483301	7756526	0	726775	0	0	0
+AMD	AMD.qc.tsv.gz	11412094	8608313	1100908	1607138	84341	11372	22
+CATARACT	Cataract.qc.tsv.gz	23493552	10256654	1428293	11789210	0	19225	170
+PTSD	PTSD.qc.tsv.gz	6545577	6545577	0	0	0	0	0

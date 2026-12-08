@@ -1,0 +1,29 @@
+﻿community	library	tested	significant	top_term
+1 (9 genes)	GO Biological Process	161	92	Lysosomal Transport (GO:0007041)
+1 (9 genes)	GO Cellular Component	30	11	Lytic Vacuole (GO:0000323)
+1 (9 genes)	GO Molecular Function	15	0	Mannose Binding (GO:0005537)
+1 (9 genes)	KEGG Pathway	6	0	Amyotrophic lateral sclerosis
+2 (16 genes)	GO Biological Process	298	185	Positive Regulation Of Tyrosine Phosphorylation Of STAT Protein (GO:0042531)
+2 (16 genes)	GO Cellular Component	5	0	Endoplasmic Reticulum Lumen (GO:0005788)
+2 (16 genes)	GO Molecular Function	12	10	Cytokine Receptor Binding (GO:0005126)
+2 (16 genes)	KEGG Pathway	60	17	Cytokine-cytokine receptor interaction
+3 (17 genes)	GO Biological Process	403	225	Chaperone Cofactor-Dependent Protein Refolding (GO:0051085)
+3 (17 genes)	GO Cellular Component	56	29	Dendrite (GO:0030425)
+3 (17 genes)	GO Molecular Function	65	21	C3HC4-type RING Finger Domain Binding (GO:0055131)
+3 (17 genes)	KEGG Pathway	26	13	Protein processing in endoplasmic reticulum
+4 (26 genes)	GO Biological Process	519	327	Regulation Of I-kappaB kinase/NF-kappaB Signaling (GO:0043122)
+4 (26 genes)	GO Cellular Component	29	6	CD40 Receptor Complex (GO:0035631)
+4 (26 genes)	GO Molecular Function	47	29	Tumor Necrosis Factor Receptor Superfamily Binding (GO:0032813)
+4 (26 genes)	KEGG Pathway	106	80	NF-kappa B signaling pathway
+5 (9 genes)	GO Biological Process	118	94	Regulation Of Sodium Ion Transport (GO:0002028)
+5 (9 genes)	GO Cellular Component	18	3	Bicellular Tight Junction (GO:0005923)
+5 (9 genes)	GO Molecular Function	31	26	Chloride Channel Inhibitor Activity (GO:0019869)
+5 (9 genes)	KEGG Pathway	7	1	GABAergic synapse
+6 (9 genes)	GO Biological Process	161	112	Negative Regulation Of Epithelial Cell Migration (GO:0010633)
+6 (9 genes)	GO Cellular Component	13	8	Endoplasmic Reticulum Lumen (GO:0005788)
+6 (9 genes)	GO Molecular Function	17	11	Metalloendopeptidase Activity (GO:0004222)
+6 (9 genes)	KEGG Pathway	16	1	Other types of O-glycan biosynthesis
+7 (3 genes)	GO Biological Process	84	80	Synaptic Membrane Adhesion (GO:0099560)
+7 (3 genes)	GO Cellular Component	28	25	Postsynaptic Density Membrane (GO:0098839)
+7 (3 genes)	GO Molecular Function	8	7	Dopamine Receptor Binding (GO:0050780)
+7 (3 genes)	KEGG Pathway	5	3	Cocaine addiction

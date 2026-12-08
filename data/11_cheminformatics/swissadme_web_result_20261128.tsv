@@ -1,0 +1,9 @@
+compound	iLOGP	XLOGP3	WLOGP	MLOGP	SILICOS	Consensus	TPSA	GI	BBB	Pgp	LogKp	Lipinski	Bioav
+alpha-Pinene	2.86	4.48	3.00	4.29	2.79	3.48	0.00 Å²	Low	Yes	No	-3.95 cm/s	Yes; 1 violation: MLOGP>4.15	0.55
+beta-Pinene	2.84	4.16	3.00	4.29	3.08	3.47	0.00 Å²	Low	Yes	No	-4.18 cm/s	Yes; 1 violation: MLOGP>4.15	0.55
+Cyclofenchene	2.82	3.24	2.69	4.43	2.79	3.19	0.00 Å²	Low	Yes	No	-4.83 cm/s	Yes; 1 violation: MLOGP>4.15	0.55
+delta-Cadinene	3.69	3.80	4.73	4.63	4.12	4.19	0.00 Å²	Low	No	No	-4.85 cm/s	Yes; 1 violation: MLOGP>4.15	0.55
+delta-Cadinol	3.36	3.34	3.78	3.67	3.22	3.47	20.23 Å²	High	Yes	No	-5.29 cm/s	Yes; 0 violation	0.55
+Germacrene D	3.50	4.74	4.89	4.53	4.01	4.34	0.00 Å²	Low	No	No	-4.18 cm/s	Yes; 1 violation: MLOGP>4.15	0.55
+Limonene	2.95	4.57	3.31	3.27	2.97	3.41	0.00 Å²	Low	Yes	No	-3.89 cm/s	Yes; 0 violation	0.55
+Myrcene	3.10	4.17	3.48	3.56	3.05	3.47	0.00 Å²	Low	Yes	No	-4.17 cm/s	Yes; 0 violation	0.55

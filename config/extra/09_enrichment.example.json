@@ -1,0 +1,14 @@
+{
+  "_readme": [
+    "Local settings of step 09_enrichment. Copy to config/extra/09_enrichment.json.",
+    "enrichr.base_url: Enrichr server (https://maayanlab.cloud/Enrichr).",
+    "enrichr.proxy: optional HTTP proxy tried when the direct connection fails; '' disables the fallback.",
+    "enrichr.timeout: request timeout in seconds (a string, because the loader only accepts string values).",
+    "All values must be strings."
+  ],
+  "enrichr": {
+    "base_url": "https://maayanlab.cloud/Enrichr",
+    "proxy": "",
+    "timeout": "60"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "_readme": [
+    "Extra settings of step 04_placo. Copy to 04_placo.json and adapt.",
+    "qc_dir: folder with the QC outputs of step 02_qc (MDD.qc.tsv.gz, PTSD.qc.tsv.gz);",
+    "         empty = <scratch>/02_qc, i.e. the outputs of code/02_qc.",
+    "src: PLACO+ v0.2.0 source file PLACO_v0.2.0.R, downloaded from https://github.com/RayDebashree/PLACO",
+    "     (release v0.2.0, 2025-06-18). It is third-party software and is not part of this repository.",
+    "     The path must be ASCII and R scripts read it as plain ASCII: use forward slashes.",
+    "original_dir: archived input and result files of the original run (data of record), used only by",
+    "     05_check_placo.py to compare the re-run with them; empty = no comparison.",
+    "The PLACO+ input and result files are written to <scratch>/04_placo."
+  ],
+  "placo": {
+    "qc_dir": "",
+    "src": "C:/path/to/PLACO/PLACO_v0.2.0.R",
+    "original_dir": ""
+  }
+}

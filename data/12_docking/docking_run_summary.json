@@ -1,0 +1,68 @@
+{
+ "receptor_gene": "SLC12A5",
+ "pdb_id": "9RNJ",
+ "receptor_chains": [
+  "A"
+ ],
+ "receptor_atoms_in_pdb": 7013,
+ "receptor_pdbqt_lines": 8514,
+ "software": {
+  "vina": "AutoDock Vina v1.2.7",
+  "meeko": "0.7.1"
+ },
+ "ligand_source": "PubChem 3D SDF (https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/<CAS>/SDF?record_type=3d)",
+ "ligand_preparation": "mk_prepare_ligand -i <tag>.sdf -o <tag>.pdbqt (meeko defaults: Gasteiger charges, non-polar H merged)",
+ "receptor_preparation": "ATOM records of chain A -> mk_prepare_receptor --read_pdb -p -v -a --default_altloc A",
+ "exhaustiveness": 8,
+ "seed": 20260916,
+ "cpu": "8",
+ "box_as_run": {
+  "center": [
+   150.4665,
+   150.464,
+   133.561
+  ],
+  "size": [
+   73.788,
+   73.788,
+   73.788
+  ],
+  "volume_A3": 401751,
+  "box_atoms": 52,
+  "box_source": "HETATM named JUX in all chains (A and B) of 9RNJ, padding 5 A, cube of the longest edge"
+ },
+ "box_described_in_methods": {
+  "what": "JUX site of chain A, ligand envelope + 5 A",
+  "jux_chainA_centroid": [
+   159.535,
+   122.826,
+   133.33
+  ],
+  "jux_chainA_extent_A": [
+   4.581,
+   7.703,
+   13.917
+  ],
+  "rectangular_size_A": [
+   14.581,
+   17.703,
+   23.917
+  ],
+  "rectangular_volume_A3": 6174
+ },
+ "jux_in_chains": [
+  "A",
+  "B"
+ ],
+ "jux_atoms_per_chain": {
+  "B": 26,
+  "A": 26
+ },
+ "jux_extent_all_chains_A": [
+  22.219,
+  63.788,
+  13.936
+ ],
+ "distance_box_centre_to_JUX_chainA_centroid_A": 29.09,
+ "distance_JUX_chainA_to_JUX_chainB_centroid_A": 58.19
+}

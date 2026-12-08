@@ -1,0 +1,10 @@
+{
+  "_readme": [
+    "Extra settings of step 05_fuma. FUMA itself is a web service and is not re-run:",
+    "the result archives downloaded from https://fuma.ctglab.nl are the inputs of this step.",
+    "They are listed under gwas.fuma_zips in config/config.json (folder with FUMA_job<id>.zip)."
+  ],
+  "fuma_locus_job": "787036",
+  "fuma_mapping_job": "787148",
+  "gwas_placo_input": "{project_dir}/gwas/placo_input"
+}
