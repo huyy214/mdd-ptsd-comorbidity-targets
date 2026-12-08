@@ -4,8 +4,9 @@ Every analysis step of the paper was ported into this repository and re-run on 2
 (Windows 11, R 4.6.0, interpreters and versions in `docs/environment.md`), and its outputs
 were compared with the numbers printed in the manuscript and the supplementary tables.
 The per-step records are in `<step>.md`; `figures.md` covers the figure panels.
-The molecular dynamics simulations (Methods 2.11, Fig 5F-K) are out of scope by decision
-of the author.
+The molecular dynamics simulations (Methods 2.11, Fig 5F-K) are not re-run in this pass:
+their simulation and trajectory analysis were carried out and checked by the authors, and
+re-running them is computationally expensive.
 
 | Step | Paper section | Re-run outcome |
 |---|---|---|

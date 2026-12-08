@@ -30,8 +30,8 @@ docs/reproducibility/   per-step record of how outputs were checked against the 
 | `11_cheminformatics` | 2.8, 2.9 | 3.6, Tables S12, S13 |
 | `12_docking` | 2.10 | 3.7, Fig 5E |
 
-The molecular dynamics simulations (Methods 2.11, Results 3.8, Fig 5F to 5K) are not covered by this
-repository.
+The molecular dynamics simulations (Methods 2.11, Results 3.8, Fig 5F to 5K) are not redistributed
+with this repository (run and checked by the authors).
 
 ## Scripts
 

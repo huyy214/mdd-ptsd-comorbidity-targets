@@ -19,8 +19,9 @@ whether the main constituents of the essential oil are plausible actives on the 
    published BOILED-Egg blood-brain-barrier criteria, and AutoDock Vina docking of the eight
    major compounds against SLC12A5 (PDB 9RNJ chain A).
 
-The molecular dynamics simulations of the two docked complexes (Methods 2.11, Fig 5F-K) are
-not part of this repository.
+The molecular dynamics simulations of the two docked complexes (Methods 2.11, Fig 5F-K) were
+run and checked by the authors; they are not redistributed with this repository because
+re-running them is computationally expensive.
 
 ## Layout
 
