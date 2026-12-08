@@ -7,7 +7,7 @@ INDIR <- file.path(REPO, "data", "figures", "fig5ae")
 # -------------------------------------------------------------------
 # =====================================================================
 #  Fig5-A  PPI induced-subnetwork (onion layout, style adapted from the
-#          previous project: PPI_combined.R / 成分评估20260926)
+#          previous project: PPI_combined.R)
 #  Data: C:/gpa_run/string_net/step2_induced.tsv (424 edges, 89 nodes)
 #  Core = 8 final targets; outer ring by angle of strongest core link.
 #  Output: 92 x 88 mm, svglite SVG (Arial, real text) + PNG preview

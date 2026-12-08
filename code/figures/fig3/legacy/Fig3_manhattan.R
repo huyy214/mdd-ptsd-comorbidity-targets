@@ -26,18 +26,18 @@ dir.create(SCRATCH, recursive = TRUE, showWarnings = FALSE)
 # ---- end of port block ----
 
 # =====================================================================
-#  Fig3  三轨曼哈顿图（Gong 2023 eFigure1B 版式，纵向堆叠版）
-#    上轨 GWAS of MDD（p1）｜中轨 PLACO（p_placo，主轨）｜下轨 GWAS of PTSD（p2）
-#  同一套 SNP（PLACO 分析集 627 万，MHC 已排除）、共享基因组 x 轴
-#  中轨标记：30 独立位点 lead SNV = 黑色菱形；22 共定位位点 best SNV = 珊瑚红圆点
-#  Arial(sans) 8 pt；183 × 125 mm；PNG 600 dpi + TIFF 300 dpi
-#  注：627 万点/轨的矢量 SVG 会 >100MB，故曼哈顿用位图输出（正文注明）
+#  Fig3: three stacked Manhattan tracks (layout of Gong 2023 eFigure1B).
+#    top: GWAS of MDD (p1) | middle: PLACO (p_placo, main track) | bottom: GWAS of PTSD (p2)
+#  Same SNP set (the PLACO analysis set of 6.27M, MHC excluded), shared genomic x axis.
+#  Middle-track markers: lead SNV of the 30 independent loci = black diamond; best SNV of the 22 colocalizing loci = coral dot.
+#  Arial (sans) 8 pt; 183 x 125 mm; PNG 600 dpi + TIFF 300 dpi.
+#  Note: an SVG of 6.27M points per track would exceed 100 MB, so the Manhattan tracks are bitmaps (stated in the paper).
 # =====================================================================
 library(ggplot2)
 library(data.table)
 library(patchwork)
 
-# 中文绝对路径在 GBK locale 的 Rscript 下会乱码，一律用相对路径（从 fig/PLACO 运行）
+# Non-ASCII absolute paths break under a GBK-locale Rscript: always run with relative paths.
 PLACO_TSV <- P("fig3.placo_results_full")
 if (!file.exists(PLACO_TSV)) stop("PLACO results file not found: ", PLACO_TSV)
 
@@ -58,8 +58,8 @@ d[, lp  := -log10(pmax(p_placo, 1e-300))]
 d[, grp := factor(chr %% 2)]
 d[, m30 := rsid %chin% loc$lead_rsid]
 
-# 22 个共定位位点的代表 SNP：不在 PLACO 分析集者（回文/MHC 被剔，如 rs8180817）
-# 回退为该位点的 lead_rsid —— 珊瑚圈标记的本体是"共定位位点"，代表 SNP 可替换（脚注说明）
+# Representative SNP of the 22 colocalizing loci: those not in the PLACO analysis set (palindromic/MHC removed, e.g. rs8180817)
+# fall back to the lead_rsid of the locus - the coral circles mark the locus, the representative SNP is replaceable (footnote).
 key[, chr := as.integer(sub(":.*", "", locus))]
 key[, st  := as.integer(sub("-.*", "", sub("^\\d+:", "", locus)))]
 key[loc, on = c("chr", "st" = "start"), lead := i.lead_rsid]
@@ -69,8 +69,8 @@ cat("coloc marker fallback used for:",
 d[, m22 := rsid %chin% key$mark_rsid]
 cat("markers: lead30 =", sum(d$m30), "| coloc22 =", sum(d$m22), "\n")
 
-# ---- 显示抽稀（627万点全画渲染需30min+）：任一轨 -log10P>=2 的 SNP 全保留，
-#      其余随机抽 2% 作背景云。信号点零损失，视觉密度在印刷分辨率下无差异。
+# ---- display thinning (rendering all 6.27M points takes 30 min+): keep every SNP with -log10P >= 2 in any track,
+#      sample 2% of the rest as background. No signal point is lost; at print resolution the density is unchanged.
 set.seed(42)
 keep <- d[, l1 >= 2 | l2 >= 2 | lp >= 2 | sample(.N) < .N * 0.02]
 d <- d[keep]
@@ -108,7 +108,7 @@ mk <- function(ycol, ylim, ttl, cols, marks = FALSE, xlab = FALSE) {
                shape = 18, size = 1.0, colour = "black") +
     geom_point(data = d[m22 == TRUE], aes(x = x, y = .data[[ycol]]),
                shape = 16, size = 1.0, colour = "#F08072") +
-    annotate("label", x = -Inf, y = Inf, hjust = -0.02, vjust = 1.3,   # 漏斗统计框
+    annotate("label", x = -Inf, y = Inf, hjust = -0.02, vjust = 1.3,   # funnel statistics box
              label = "1,985 pleiotropic SNVs \u2192 30 independent loci \u2192 22 colocalized",
              size = 8 / .pt, family = "sans", fill = "white",
              label.size = NA, label.padding = grid::unit(0.3, "mm"))

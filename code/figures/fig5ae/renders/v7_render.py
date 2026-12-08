@@ -1,13 +1,13 @@
-# v7 —— 照搬上一课题风格(香榧假种皮…\分子对接\对接可视化\png 的成图)
-#   整体图: 二级结构配色 cartoon(螺旋红/折叠片青/loop 灰) + 品红配体球棍, 无表面无侧链线
-#   口袋图: 隐藏卡通, 配体 6A 内残基全棍(含氢) + 绿色氢键虚线 + 品红配体球棍
-# 运行(由 v7_batch.py 调用, 参数走环境变量):
-#   V7_POSE=<配体.pdb> V7_REC=<受体.pdb> V7_PREFIX=<输出前缀>
-#   不给 V7_ROT: 只计算并打印 8 个候选视角(行首 CANDS 的 JSON), 不出图
-#   V7_ROT=rx,ry,tx,ty:      用指定视角出图, 产出 <prefix>_overall.png + <prefix>_pocket.png
-#   V7_PREVIEW=1             只出 800x600 低清预览(不出口袋图), 供快速比较各视角下配体露出的多少
-#   V7_NOREC=1               整体图里不画蛋白(只画配体), 用来得到配体完全露出时的像素数
-# 注意: .pml 的 python 块在本机 PyMOL 被静默吞掉; 命令行多余参数会被当文件加载, 所以只用环境变量
+# v7 - follows the rendering style of the previous project.
+#   Overview: secondary-structure cartoon (red helices / cyan sheets / grey loops) + magenta ball-and-stick ligand, no surface, no side chains.
+#   Pocket: cartoon hidden, all-stick residues within 6 A of the ligand (with hydrogens) + green dashed H-bonds + magenta ligand.
+# Run (called by v7_batch.py, parameters via environment variables):
+#   V7_POSE=<ligand.pdb> V7_REC=<receptor.pdb> V7_PREFIX=<output prefix>
+#   without V7_ROT: only compute and print the 8 candidate views (JSON on the CANDS line), no image.
+#   V7_ROT=rx,ry,tx,ty: render with the given view, producing <prefix>_overall.png + <prefix>_pocket.png.
+#   V7_PREVIEW=1: 800x600 low-resolution preview only (no pocket image), to compare ligand exposure across views.
+#   V7_NOREC=1: no protein in the overview (ligand only), to get the fully-exposed ligand pixel count.
+# Note: python blocks inside .pml are silently dropped by this PyMOL build and extra CLI arguments are loaded as files, hence environment variables.
 import os, math
 from pymol import cmd
 
@@ -17,7 +17,7 @@ TILTS = (-40, -20, 0, 20, 40)
 
 
 def settings():
-    # 与上一课题 render_all.pml 一致: 无阴影 / 不透明背景 / 正交视角
+    # as in the previous project: no shadows / opaque background / orthographic view.
     cmd.reinitialize()
     cmd.bg_color("white")
     cmd.set("ray_shadows", 0)
@@ -32,7 +32,7 @@ def load_scene(pose, rec):
     cmd.load(pose, "lig")
     cmd.load(rec, "rec")
     cmd.hide("everything")
-    # 配体: 品红球棍. 整体图里配体相对蛋白很小, 适当加大才看得见
+    # ligand: magenta ball-and-stick; in the overview it is small relative to the protein, enlarge it.
     cmd.show("sticks", "lig")
     cmd.show("spheres", "lig")
     cmd.color("magenta", "lig and elem C")
@@ -46,8 +46,8 @@ def _cam(pts, v):
 
 
 def candidates():
-    """主轴对齐后枚举候选视角. 8 个基准朝向(绕 x 0/90/180/270 x 绕 y 0/180)各留遮挡最少的一个,
-    按配体正前方遮挡的 CA 数排序. 上一课题用默认视角, 配体常被挡, 所以这里挑一下"""
+    """Enumerate candidate views after principal-axis alignment. Eight base orientations
+    (x 0/90/180/270 x y 0/180), keeping the least-occluded one each, ranked by CA count in front of the ligand."""
     cmd.orient("rec", animate=0)
     v0 = cmd.get_view()
     LA = [tuple(a.coord) for a in cmd.get_model("lig").atom]
@@ -77,7 +77,7 @@ def candidates():
 
 def overall_cartoon():
     cmd.show("cartoon", "rec")
-    # 二级结构配色(同上一课题): 螺旋红 / 折叠片青 / loop 灰. ss 标记只打在 CA 上, 用 byres 扩到整个残基
+    # secondary-structure colours (as in the previous project): red helices / cyan sheets / grey loops; ss marks on CA, extended by byres.
     cmd.dss("rec")
     cmd.color("red", "byres (rec and name CA and ss H+G+I)")
     cmd.color("cyan", "byres (rec and name CA and ss S+B)")
@@ -86,9 +86,9 @@ def overall_cartoon():
 
 
 def apply_rot(rot, tight):
-    """转到指定视角. tight=False(预览用): 相机距离按蛋白包围球固定 —— PyMOL 的 zoom 是按当前朝向的
-    包围盒取景的, 不同视角下缩放不一样; 固定成同一尺度后, 各候选视角里"配体的像素数"才可以直接比较
-    (露出比例 = 有蛋白时的品红像素 / 只画配体时的品红像素). tight=True(正式图用): 用 PyMOL 自带 zoom 贴紧蛋白"""
+    """Turn to the given view. tight=False (preview): the camera distance is fixed by the protein bounding sphere -
+    PyMOL zoom frames the bounding box of the current orientation, so the scale varies per view; fixing it makes the
+    ligand pixel counts comparable across views (exposure = magenta px with protein / ligand only). tight=True: native zoom."""
     cmd.orient("rec", animate=0)
     for ax, ang in zip("xyxy", rot):
         cmd.turn(ax, ang)
@@ -101,7 +101,7 @@ def apply_rot(rot, tight):
     rad = max(sum((p[k] - ctr[k]) ** 2 for k in range(3)) ** 0.5 for p in P)
     d = rad * 1.10 / math.tan(math.radians(float(cmd.get("field_of_view"))) / 2)
     v[12:15] = ctr
-    v[9:12] = [0.0, 0.0, -d]            # 正交视角: 原点平面处的可见半高 = d * tan(视场角/2)
+    v[9:12] = [0.0, 0.0, -d]            # orthographic: visible half-height at the origin plane = d * tan(fov/2)
     v[15], v[16] = d - rad - 10, d + rad + 10
     cmd.set_view(v)
 
@@ -112,7 +112,7 @@ def pocket_view():
     cmd.set("stick_radius", 0.18, "lig")
     cmd.set("sphere_scale", 0.30, "lig")
     cmd.show("sticks", "pocket")
-    # 口袋残基恢复标准元素配色(碳浅灰/氮蓝/氧红/硫黄) —— 二级结构配色只属于整体图的卡通
+    # pocket residues back to element colours (light-grey C / blue N / red O / yellow S) - the ss colours belong to the overview cartoon only.
     cmd.color("gray80", "pocket and elem C+H")
     cmd.color("blue", "pocket and elem N")
     cmd.color("red", "pocket and elem O")
@@ -136,11 +136,11 @@ def shoot(path):
 
 pose, rec, pre = os.environ["V7_POSE"], os.environ["V7_REC"], os.environ["V7_PREFIX"]
 rot = [int(x) for x in os.environ["V7_ROT"].split(",")] if os.environ.get("V7_ROT") else None
-norec = os.environ.get("V7_NOREC", "0") == "1"      # 只渲配体: 用来得到"配体完全露出"时的像素数
+norec = os.environ.get("V7_NOREC", "0") == "1"      # ligand only: pixel count of the fully exposed ligand
 settings()
 load_scene(pose, rec)
 if rot is None:
-    # 只算候选视角, 不出图
+    # compute candidate views only, no image.
     import json
     print("CANDS " + json.dumps(candidates()), flush=True)
     print("V7 DONE", flush=True)

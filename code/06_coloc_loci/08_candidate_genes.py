@@ -1,5 +1,5 @@
 # Ported from C:/gpa_run/_step1_candidates.py (2026-11-15; identical copy archived by the
-# author under <project_dir>/处理程序/07_共定位基因归因/_step1_candidates.py). One input
+# author (original name: _step1_candidates.py of the gene-attribution step). One input
 # change: the original read the FUMA gene table from a browser copy of the result page
 # (fuma_mapped_genes_FINAL.json); this version reads the table written by step 05_fuma from
 # the downloaded FUMA archive (same columns, same values). The row order of the FUMA gene

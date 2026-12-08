@@ -28,7 +28,7 @@ import pandas as pd
 sys.stdout.reconfigure(encoding="utf-8")
 
 FUMA_LOCI_FULL = os.path.join(P("scratch"), "05_fuma", "job" + P("fuma_locus_job"), "GenomicRiskLoci.txt")
-STATUS_EN = {"共定位": "Colocalized", "连锁、因果变异不同": "Distinct causal variants", "证据不足": "Insufficient evidence"}
+STATUS_EN = {"colocalized": "Colocalized", "distinct causal variants": "Distinct causal variants", "insufficient evidence": "Insufficient evidence"}
 
 # ---- Table S4: 30 loci ---------------------------------------------------------------
 with open(os.path.join(OUT, "S4_loci.json"), encoding="utf-8") as fh:

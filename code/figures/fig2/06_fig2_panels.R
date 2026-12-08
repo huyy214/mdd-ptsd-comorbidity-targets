@@ -26,13 +26,13 @@ dir.create(SCRATCH, recursive = TRUE, showWarnings = FALSE)
 # ---- end of port block ----
 
 # =====================================================================
-#  Fig2 (Part 1)  LDSC 六子图分别导出（2026-11-24 定稿路线）
-#  每面板 55 × 50 mm 独立导出：SVG（矢量交付）+ PNG（600 dpi 备用）
-#  + WMF（PPT 拼装用，Windows GDI 矢量）
-#  面板字母 A–F 不在子图内——由 PPT 拼装时以文本框单独放置
-#  每面板均带完整 x 轴（刻度+轴题）与 y 轴（刻度+轴题）
-#  拼装几何：2×3，面板位 (2,2)(64,2)(126,2)(2,59)(64,59)(126,59)，
-#  整幅 183 × 111 mm（3×55+2×7+2×2 ＝ 183；2×50+7+2×2 ＝ 111）
+#  Fig2 (part 1): the six LDSC panels exported separately (final route of 2026-11-24).
+#  Each panel 55 x 50 mm, exported as SVG (vector deliverable) + PNG (600 dpi backup)
+#  + WMF (Windows GDI vector, used when assembling the board).
+#  Panel letters A-F are not part of the panels: they are separate text boxes on the board.
+#  Every panel carries a full x axis (ticks + title) and a full y axis (ticks + title).
+#  Assembly geometry: 2 x 3 grid, panel origins (2,2)(64,2)(126,2)(2,59)(64,59)(126,59),
+#  whole figure 183 x 111 mm (3*55+2*7+2*2 = 183; 2*50+7+2*2 = 111).
 # =====================================================================
 library(ggplot2)
 library(data.table)

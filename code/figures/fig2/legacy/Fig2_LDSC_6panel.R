@@ -26,14 +26,14 @@ dir.create(SCRATCH, recursive = TRUE, showWarnings = FALSE)
 
 # =====================================================================
 #  Fig2 (Part 1)  LDSC bivariate regression — 6 panels, PLOS ONE
-#  版式：六个独立 ggplot 拼装（patchwork）——每个面板自带完整 x 轴刻度
-#  （参照文献 LDSC 图的多面板惯例；facet 共享轴默认只在底行画刻度，故弃用）
-#  A MDD×PTSD | B–E 两疾病×两对照 | F AMD×Cataract
-#  散点：每面板独立配色（用户论文系列色板）；拟合线黑色 1 pt
-#  标注：rg (SE) + BH q；gencov 截距 + BH q（各 6 检验 BH 校正）
-#  显示截断 LD ≤ 100（每面板 99 bin，最高 LD bin 噪声杠杆会压弯趋势线）；
-#  所有估计（rg/截距/q）均来自全量 SNP。
-#  Arial(sans) 8 pt 全图，轴线 1 pt，183 × 110 mm，300 dpi TIFF LZW
+#  Layout: six independent ggplots assembled with patchwork - every panel keeps its full x-axis ticks
+#  (multi-panel convention of the reference LDSC figures; faceted shared axes only tick the bottom row).
+#  A MDDxPTSD | B-E the two disorders x the two controls | F AMD x Cataract.
+#  Points: per-panel colours (the colour set of this paper); fit line black 1 pt.
+#  Annotations: rg (SE) + BH q; gencov intercept + BH q (BH over the 6 tests each).
+#  Display truncated at LD <= 100 (99 bins per panel; the highest LD bin has leverage
+#  that would bend the trend line); all estimates (rg/intercept/q) use the full SNP set.
+#  Arial (sans) 8 pt throughout, axis lines 1 pt, 183 x 110 mm, 300 dpi TIFF LZW.
 # =====================================================================
 library(ggplot2)
 library(data.table)
@@ -47,8 +47,8 @@ est[, p_int := 2 * pnorm(-abs(gcov_int / gcov_int_se))]
 est[, q_rg  := p.adjust(p,     "BH")]
 est[, q_int := p.adjust(p_int, "BH")]
 
-# q 值以 -log10 展示；星号：** q<0.01（极显著），* 0.01<=q<0.05（显著），ns 其余
-# 标注为四行短格式（每行<=18字符）：面板宽约42mm，8pt下长行会被绘图区右缘裁切
+# q values shown as -log10; stars: ** q<0.01, * 0.01<=q<0.05, ns otherwise.
+# Annotation in four short lines (<=18 chars each): the panel is about 42 mm wide, longer lines get clipped.
 qtxt <- function(q) {
   if (q == 0) return("> 300**")
   v <- sprintf("%.1f", -log10(q))
@@ -77,20 +77,20 @@ mk <- function(i) {
   e  <- est[p1 == a[1] & p2 == a[2]]
   lab <- sprintf("rg = %.3f (SE %.3f)\n-log10(q) %s\nint. = %.3f (SE %.3f)\n-log10(q) %s",
                  e$rg, e$se, qtxt(e$q_rg), e$gcov_int, e$gcov_int_se, qtxt(e$q_int))
-  left  <- i %in% c(1, 4)     # 左列：显示 y 轴题（x 轴题六面板全显，2026-11-24 用户定稿）
+  left  <- i %in% c(1, 4)     # left column: show the y-axis title (x-axis titles on all six panels; final 2026-11-24)
   ggplot(s, aes(ldscore, mean_z1z2)) +
     geom_hline(yintercept = 0, linetype = "dotted", colour = "grey55", linewidth = 0.3 * pt) +
     geom_point(shape = 16, size = 0.6, colour = pal[i], alpha = 0.85) +
     geom_smooth(aes(weight = n), method = "lm", se = FALSE,
                 colour = "black", linewidth = 1 * pt) +
-    annotate("text", x = -Inf, y = Inf, label = LETTERS[i],          # 面板字母：左上角
+    annotate("text", x = -Inf, y = Inf, label = LETTERS[i],          # panel letter: top-left
              hjust = -0.15, vjust = 1.4, size = 8 / .pt,
              fontface = "bold", family = "sans") +
     annotation_custom(grid::rectGrob(x = 1, y = 1, width = 0.78, height = 0.42,
                                      just = c("right", "top"),
                                      gp = grid::gpar(col = NA, fill = "white", alpha = 0.85)),
                       xmin = -Inf, xmax = Inf, ymin = -Inf, ymax = Inf) +
-    annotate("text", x = Inf, y = Inf, hjust = 1.05, vjust = 1.6,   # 右上角文字
+    annotate("text", x = Inf, y = Inf, hjust = 1.05, vjust = 1.6,   # top-right text
              size = 8 / .pt, lineheight = 0.95, family = "sans", label = lab) +
     scale_x_continuous(breaks = seq(0, 100, 20), limits = c(0, 100)) +
     labs(title = sprintf("%s \u00d7 %s", disp[a[1]], disp[a[2]]),

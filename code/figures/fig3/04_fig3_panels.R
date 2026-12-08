@@ -27,15 +27,15 @@ dir.create(SCRATCH, recursive = TRUE, showWarnings = FALSE)
 # ---- end of port block ----
 
 # =====================================================================
-#  Fig3 分面板导出（2026-11-24，PPT 拼装路线）
-#   3 条曼哈顿轨（183 mm 宽 × 30/31/34 mm）+ 25 张 LocusCompare（43×42 mm）
-#   LocusCompare：X = MDD -log10P，Y = PTSD -log10P，点色 = 与 index SNP
-#   的 LD r2 渐变（灰->金->橙->红->深红），虚线 y=x，标题两行（坐标 + PP）
-#   面板字母不入图——PPT 文本框单独放。输出 SVG（矢量）+ PNG（600 dpi）
-#   字体（2026-11-27 按绘图标准复核）：全图 Arial 8 pt；PLACO 轨的图例文字 10 pt（图例刻度，原 8 pt）
-#   用法：Rscript Fig3_panels.R            -> 全部（3 轨 + 25 LC）
-#         Rscript Fig3_panels.R PLACO      -> 只重出 PLACO 轨
-#   运行目录：fig/placo（数据用相对路径，避开中文路径 GBK 坑）
+#  Fig3 panel exports (2026-11-24, board-assembly route).
+#   3 Manhattan tracks (183 mm wide x 30/31/34 mm) + 25 LocusCompare panels (43 x 42 mm).
+#   LocusCompare: X = MDD -log10P, Y = PTSD -log10P, point colour = LD r2 to the index
+#   SNP (grey -> gold -> orange -> red -> dark red), dashed y=x, two-line title (locus + PP).
+#   Panel letters are not drawn: they are text boxes on the board. Output SVG (vector) + PNG (600 dpi).
+#   Fonts (checked 2026-11-27 against the plotting standard): Arial 8 pt throughout; legend text of the PLACO track 10 pt.
+#   Usage: Rscript 04_fig3_panels.R            -> everything (3 tracks + 25 LC)
+#          Rscript 04_fig3_panels.R PLACO      -> PLACO track only
+#   Run from this folder (relative data paths, avoiding non-ASCII path issues).
 # =====================================================================
 library(ggplot2)
 library(data.table)
@@ -55,14 +55,14 @@ base_theme <- theme_classic(base_size = FS_BODY, base_family = "Arial") +
         plot.margin = margin(2, 3, 2, 3, "mm"),
         legend.position = "none")
 
-## ---------------- 1) 三条曼哈顿轨 ----------------
+## ---------------- 1) the three Manhattan tracks ----------------
 d <- fread(P("fig3.placo_results_full"),
            select = c("rsid", "chr", "pos", "p1", "p2", "p_placo"))
 loc <- fread(file.path(DATA, "fuma_loci.tsv"))
 key <- fread(file.path(DATA, "key_shared_snvs.tsv"))
 
 setorder(d, chr, pos)
-GAP <- 5e6   # 2026-11-24: 10Mb->5Mb, 末端小染色体区更紧凑
+GAP <- 5e6   # 2026-11-24: 10Mb -> 5Mb, more compact at the small-chromosome end
 base <- d[, .(m = max(pos)), by = chr][order(chr)]
 base[, off := cumsum(as.numeric(m) + GAP) - (as.numeric(m) + GAP)]
 d[base, on = "chr", x := pos + i.off]
@@ -141,13 +141,13 @@ export <- function(p, file, wmm, hmm, res, do_svg = TRUE) {
   print(p); dev.off()
 }
 
-# tracks stay PNG: ~550,000 points each make an SVG of tens of MB (see 说明.md)
+# tracks stay PNG: ~550,000 points each make an SVG of tens of MB (see the step README)
 if (ONLY %in% c("", "MDD"))    export(mktrack("l1", 18.5, "GWAS of MDD",  GREY),               "Fig3_track_MDD",  179, 30, 600, do_svg = FALSE)
 if (ONLY %in% c("", "PLACO"))  export(mktrack("lp", 14.2, "PLACO",        TEAL, marks = TRUE), "Fig3_track_PLACO", 179, 31, 600, do_svg = FALSE)
 if (ONLY %in% c("", "PTSD"))   export(mktrack("l2", 16.0, "GWAS of PTSD", GREY, xlab = TRUE),  "Fig3_track_PTSD", 179, 34, 600, do_svg = FALSE)
 if (nzchar(ONLY)) { cat("done: track", ONLY, "\n"); quit(save = "no") }
 
-## ---------------- 2) 25 张 LocusCompare ----------------
+## ---------------- 2) the 25 LocusCompare panels ----------------
 lc <- fread(file.path(DATA, "fig3_lc_data.tsv"))
 meta <- lc[, .(n = .N), by = .(locus, cls, featured, pp, index_snp)]
 

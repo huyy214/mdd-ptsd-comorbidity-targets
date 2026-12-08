@@ -14,10 +14,10 @@
 # Output: <SCRATCH>/placo_input_main.tsv, <SCRATCH>/placo_input_extreme_excluded.tsv
 # =====================================================================
 """
-PLACO+输入准备：MDD×PTSD
-- rsID交集 + 等位基因harmonize（a1互换则z取反；palindromic且freq近0.5剔除）
-- 剔除 Z^2>80 的变异（README建议）→ 单独存清单供2-step naive法补充
-- 输出: rsid chr pos z1(MDD) z2(PTSD) p1 p2
+PLACO+ input preparation: MDD x PTSD.
+- rsID intersection + allele harmonisation (z sign flipped on allele swap; palindromic SNPs
+  with freq near 0.5 removed)
+- variants with Z^2 > 80 removed (as recommended by the PLACO authors) and stored separately
 """
 import gzip, os, sys
 
@@ -60,25 +60,25 @@ fe.write('rsid\tchr\tpos\tz1\tz2\tp1\tp2\n')
 for rs in common:
     (c1, p1c, a1m, a2m, fm, bm, sm, pm) = mdd[rs]
     (c2, p2c, a1p, a2p, fp, bp, sp, pp_) = ptsd[rs]
-    # 排除MHC区（chr6:25-35Mb，LD结构复杂，原文与路线图均要求排除）
+    # exclude the MHC region (chr6:25-35 Mb, complex LD structure, required by the reference workflow)
     if c2 == '6' and 25000000 <= int(p2c) <= 35000000:
         continue
     z1 = bm / sm
     z2 = bp / sp
-    # 等位对齐
+    # allele alignment
     if a1m == a1p and a2m == a2p:
         pass
     elif a1m == a2p and a2m == a1p:
         z2 = -z2
         flipped += 1
     else:
-        continue  # 等位不匹配
-    # palindromic 且 freq 接近0.5 → 剔除（方向不可判）
+        continue  # alleles do not match
+    # palindromic with freq near 0.5 -> removed (direction undecidable)
     if ((a1m, a2m) in PALI) and (0.42 <= fm <= 0.58):
         pali_rm += 1
         continue
     row = f'{rs}\t{c2}\t{p2c}\t{z1:.6g}\t{z2:.6g}\t{pm:.6g}\t{pp_:.6g}\n'
-    # Z^2 > 80 剔除（任一性状）
+    # Z^2 > 80 removed (either trait)
     if z1 * z1 > 80 or z2 * z2 > 80:
         fe.write(row)
         extreme += 1

@@ -46,12 +46,12 @@ heads = list(ORDER)
 def pathway(r):
     tags = []
     if r[heads.index('posMapSNPs')] not in ('0', '', 'NA'):
-        tags.append('位置')
+        tags.append('positional')
     if r[heads.index('eqtlMapSNPs')] not in ('0', '', 'NA'):
         tags.append('eQTL')
     if 'yes' in r[heads.index('ciMap')].lower():
-        tags.append('染色质交互')
-    return '+'.join(tags) if tags else '无'
+        tags.append('chromatin')
+    return '+'.join(tags) if tags else 'none'
 
 
 # main table
@@ -64,15 +64,15 @@ with open(out_main, 'w', encoding='utf-8', newline='\n') as fo:
 # annotated table
 out_ann = os.path.join(OUT, 'mapped_genes_FINAL_annotated.tsv')
 with open(out_ann, 'w', encoding='utf-8', newline='\n') as fo:
-    fo.write('\t'.join(heads + ['命中途径', '命中途径数']) + '\n')
+    fo.write('\t'.join(heads + ['mapping_routes', 'n_routes']) + '\n')
     for r in rows:
         p = pathway(r)
-        fo.write('\t'.join(r) + f'\t{p}\t{len(p.split("+")) if p != "无" else 0}\n')
+        fo.write('\t'.join(r) + f'\t{p}\t{len(p.split("+")) if p != "none" else 0}\n')
 
 iT = heads.index('type')
-print(f'总基因={len(rows)}')
-print('类型:', dict(Counter(r[iT] for r in rows).most_common(6)))
-print('命中途径分布:')
+print(f'total genes={len(rows)}')
+print('types:', dict(Counter(r[iT] for r in rows).most_common(6)))
+print('mapping-route distribution:')
 for k, v in Counter(pathway(r) for r in rows).most_common():
     print(f'  {k}: {v}')
 print('protein-coding genes:', sum(1 for r in rows if r[iT] == 'protein_coding'))

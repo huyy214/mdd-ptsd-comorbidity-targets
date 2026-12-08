@@ -23,16 +23,16 @@ SCRATCH <- file.path(P("scratch"), "figures", STEP)     # large intermediates
 dir.create(SCRATCH, recursive = TRUE, showWarnings = FALSE)
 # ---- end of port block ----
 
-# PLACO Q-Q plot (Gong eFigure2 同款，单面板)
+# PLACO Q-Q plot (as Gong eFigure2, single panel).
 # x = -log10(expected uniform quantile), y = -log10(observed p_placo)
-# 红线 y=x；灰带 = 95% CI（有序统计量 beta 分布，粗网格）；标注 lambda_GC
-# 背景抽稀：保留 -log10P>=2 全部 + 2% 抽样（Q-Q 形态由分位数决定，不受影响）
-# 输出：PNG 600dpi + TIFF 300dpi，90 x 90 mm，Arial 8pt
+# red line y=x; grey band = 95% CI (order statistics, beta distribution, coarse grid); lambdaGC annotated.
+# background thinning: keep all -log10P >= 2 plus a 2% sample (the Q-Q shape is set by the quantiles, unaffected).
+# output: PNG 600 dpi + TIFF 300 dpi, 90 x 90 mm, Arial 8 pt.
 library(data.table)
 library(ggplot2)
 
 d <- fread(P("figS_loci.placo_results_full"), select = "p_placo")
-p <- pmax(pmin(d$p_placo, 1 - 1e-300), 1e-300)   # 部分 p 有 >1 溢出，钳制
+p <- pmax(pmin(d$p_placo, 1 - 1e-300), 1e-300)   # a few p overflow above 1, clamp.
 n <- length(p)
 
 # lambda (median chi2 inflation)
@@ -41,11 +41,11 @@ lmb <- median(qchisq(1 - p, 1)) / qchisq(0.5, 1)
 obs <- sort(-log10(pmax(p, 1e-300)))
 exp_ <- -log10(ppoints(n, a = 0.5))
 
-# 抽稀显示（保持排序后取子集，Q-Q 线不变）
+# display thinning (subset after sorting, the Q-Q line is unchanged).
 keep <- obs >= 2 | (seq_len(n) %% 50 == 0)
 dat <- data.table(x = exp_[keep], y = obs[keep])
 
-# 95% CI 粗网格（~500 个 x 位置）
+# 95% CI on a coarse grid (~500 x positions).
 gx <- seq(min(exp_), max(exp_), length.out = 500)
 k <- round((n + 1) * 10^-gx)
 lo <- -log10(qbeta(0.025, k, n + 1 - k))

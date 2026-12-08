@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-# Package the "supplementary data file" workbook referenced by 表 S7/S9/S11.
+# Package the "supplementary data file" workbook referenced by Tables S7/S9/S11.
 import os, sys
 import pandas as pd
 sys.stdout.reconfigure(encoding="utf-8")
 
-G = r"F:\研究生相关数据和资料\朱老师\香榧假种皮精油20261112\gwas"
-OUT = r"F:\研究生相关数据和资料\朱老师\香榧假种皮精油20261112\补充材料\补充材料_随稿数据.xlsx"
+G = r"D:/gwas/gene_attribution"   # set to the folder holding the step 1/2 result tables
+OUT = "supplementary_data_workbook.xlsx"   # written to the current working directory
 
 def load(p, **kw):
     return pd.read_csv(p, sep="\t", **kw)

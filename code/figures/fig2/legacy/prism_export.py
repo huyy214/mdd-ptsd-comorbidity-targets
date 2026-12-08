@@ -47,10 +47,10 @@ def pdisp(p):
 rows = []
 for i, (tag, a, b) in enumerate(want):
     e = est[(est.p1 == a) & (est.p2 == b)].iloc[0]
-    rows.append(dict(面板=tag, 性状对=f"{disp[a]} × {disp[b]}",
+    rows.append(dict(panel=tag, trait_pair=f"{disp[a]} x {disp[b]}",
                      rg=e.rg, SE=e.se, P=pdisp(e.p),
-                     平均χ2_性状1=e.mean_chi2_p1, 平均χ2_性状2=e.mean_chi2_p2,
-                     nSNP_bin数=int(((d.p1 == a) & (d.p2 == b)).sum())))
+                     mean_chi2_trait1=e.mean_chi2_p1, mean_chi2_trait2=e.mean_chi2_p2,
+                     n_bins=int(((d.p1 == a) & (d.p2 == b)).sum())))
 summary = pd.DataFrame(rows)
 
 # ---- univariate QC summary per trait (one run per trait) ----
@@ -63,42 +63,42 @@ uni_rows = {
 uni = []
 for t, e in uni_rows.items():
     p2 = t in ("PTSD", "AMD", "Cataract")
-    uni.append(dict(性状=t,
-                    平均χ2=e.mean_chi2_p2 if p2 else e.mean_chi2_p1,
+    uni.append(dict(trait=t,
+                   mean_chi2=e.mean_chi2_p2 if p2 else e.mean_chi2_p1,
                     λGC=e.lambda_gc_p2 if p2 else e.lambda_gc_p1,
-                    LDSC截距=e.h2_int_p2 if p2 else e.h2_int_p1,
-                    截距SE=e.h2_int_p2_se if p2 else e.h2_int_p1_se))
+                   ldsc_intercept=e.h2_int_p2 if p2 else e.h2_int_p1,
+                   intercept_se=e.h2_int_p2_se if p2 else e.h2_int_p1_se))
 univar = pd.DataFrame(uni)
 
-notes = pd.DataFrame({"说明": [
-    "LDSC 五面板图数据（GraphPad Prism 用）",
+notes = pd.DataFrame({"notes": [
+    "Data for the five-panel LDSC figure (for GraphPad Prism).",
     "",
-    "【画图】每个面板一张 XY 表：X 列 = LD score，Y 列 = Mean z1·z2。",
-    "各面板独立建表（New → XY table），把对应工作表的 X/Y 两列整列复制粘贴进去；",
-    "散点样式建议：灰色实心小圆点；拟合线：Analyze → Regression → Simple linear regression",
-    "（不加权即可，与正式估计的差异可忽略）；参考线 y=0 可用 Draw 菜单加虚线。",
+    "[Plotting] one XY table per panel: X column = LD score, Y column = Mean z1.z2.",
+    "Create each table separately (New -> XY table) and paste the X/Y columns of the matching sheet;",
+    "scatter style: small solid grey dots; fit: Analyze -> Regression -> Simple linear regression",
+    "(unweighted is fine, the difference to the formal estimate is negligible); a dashed y=0 reference line via the Draw menu.",
     "",
-    "【标注】每个面板左上角用 Draw → Text 输入『标注汇总』工作表里的 rg/SE/P 值——",
-    "这些数字来自官方 LDSC 日志（不是 Prism 回归的斜率），论文以它们为准。",
+    "[Annotation] type the rg/SE/P values of the annotations sheet in the top-left of each panel -",
+    "these numbers come from the official LDSC logs (not from the Prism slope); the paper uses them.",
     "",
-    "【口径】100 个等样本量 bin（按 LD 分位数均分 SNP，每 bin 约 1 万个 SNP）；",
-    "Y = 每 bin 的 mean(z1·z2)，已做等位基因对齐与 chi^2<80 截断；",
-    "六对整体 mean(z1·z2) 与日志 Mean z1*z2 全部核对吻合（残差<=0.005）。",
-    "等样本量分箱下简单线性回归（不加权）即可得到清晰趋势线（MDDxPTSD R^2=0.98）。",
+    "[Binning] 100 equal-N bins (SNPs split by LD quantile, about 10k SNPs per bin);",
+    "Y = mean(z1.z2) per bin, after allele alignment and the chi^2<80 truncation;",
+    "the whole-genome mean(z1.z2) of all six pairs matches the log value Mean z1*z2 (residual <= 0.005).",
+    "Under equal-N binning, unweighted simple linear regression gives a clean trend line (MDDxPTSD R^2 = 0.98).",
     "",
-    "『单变量汇总』= 四性状的质控数字（论文 Table 1 / 正文句用）。",
-    "『备查_全部bin明细』= 含 SNP 数权重、单变量 chi^2 列及 AMD×Cataract 备用对。",
+    "univariate_summary = the QC numbers of the four traits (paper Table 1 / main-text sentences).",
+    "all_bins_detail = per-bin SNP weights, univariate chi^2 columns and the spare AMD x Cataract pair.",
 ]})
 
 with pd.ExcelWriter(OUT, engine="openpyxl") as xw:
-    notes.to_excel(xw, sheet_name="说明", index=False)
-    summary.to_excel(xw, sheet_name="标注汇总", index=False)
+    notes.to_excel(xw, sheet_name="notes", index=False)
+    summary.to_excel(xw, sheet_name="annotations", index=False)
     for tag, a, b in want:
         s = d[(d.p1 == a) & (d.p2 == b)][["ldscore", "mean_z1z2"]].reset_index(drop=True)
         s.columns = ["LD score (X)", "Mean z1·z2 (Y)"]
         s.round(6).to_excel(xw, sheet_name=f"{tag}_{disp[a]}x{disp[b]}", index=False)
-    univar.round(4).to_excel(xw, sheet_name="单变量汇总", index=False)
-    d.round(6).to_excel(xw, sheet_name="备查_全部bin明细", index=False)
+    univar.round(4).to_excel(xw, sheet_name="univariate_summary", index=False)
+    d.round(6).to_excel(xw, sheet_name="all_bins_detail", index=False)
 
 # tidy column widths
 import openpyxl

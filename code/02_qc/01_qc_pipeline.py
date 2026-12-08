@@ -11,11 +11,11 @@
 # Paper: Methods 2.1, Table S1 (variant counts raw -> after QC -> HapMap3)
 # =====================================================================
 """
-统一质控管线（路线图①→②层）
-将4种不同格式的GWAS汇总数据统一为: rsid chr pos a1 a2 freq beta se p (tsv.gz)
-过滤: 双等位(A/C/G/T) | freq有效且MAF>=0.01 | se>0 | p∈[0,1] | rsID去重
-注: MHC排除与1000G交集留到下游（MDD无坐标，需先与参考面板对齐后统一排除）
-用法: python qc_pipeline.py [mdd|amd|cat|ptsd|all]
+Unified quality-control pipeline.
+Brings the four GWAS summary files (different formats) to: rsid chr pos a1 a2 freq beta se p (tsv.gz).
+Filters: biallelic (A/C/G/T) | valid freq and MAF >= 0.01 | se > 0 | p in [0,1] | rsid deduplicated.
+Note: the MHC exclusion and the 1000 Genomes intersection are deferred to the downstream steps
+(MDD has no coordinates, so the exclusion happens after alignment to the reference panel).
 """
 import gzip
 import os
@@ -43,12 +43,12 @@ def opengz(path):
     return open(path, encoding='utf-8', errors='replace')
 
 def split_line(ln):
-    """自适应分隔: 优先tab, 无tab则按空白"""
+    """Adaptive separator: tab if present, otherwise whitespace."""
     ln = ln.rstrip('\n').rstrip('\r')
     return ln.split('\t') if '\t' in ln else ln.split()
 
 def qc(reader, idx, label, outname):
-    """idx: dict映射到统一字段的列下标; None=该字段缺失"""
+    """idx: column indices mapped to the unified fields; None = field absent."""
     stats = {'total': 0, 'kept': 0, 'bad_allele': 0, 'bad_maf': 0, 'bad_stat': 0, 'dup': 0, 'no_rsid': 0}
     seen = set()
     outp = os.path.join(QC_DIR, outname)
@@ -90,7 +90,7 @@ def qc(reader, idx, label, outname):
             stats['kept'] += 1
             if stats['total'] % 4000000 == 0:
                 print(f'  [{label}] {stats["total"]:,} read, {stats["kept"]:,} kept', flush=True)
-    print(f'[{label}] 完成: {stats}', flush=True)
+    print(f'[{label}] done: {stats}', flush=True)
     SUMMARY.append((label, outname, stats))
     return stats
 
@@ -105,7 +105,7 @@ def run_mdd():
     qc(f, idx, 'MDD', 'MDD.qc.tsv.gz')
 
 def _gc_hm(cols):
-    """GWAS Catalog harmonised列名定位"""
+    """Locate the GWAS Catalog harmonised columns."""
     def find(*names):
         for n in names:
             if n in cols:
@@ -121,7 +121,7 @@ def run_amd():
     f = opengz(os.path.join(BASE, INPUTS['AMD']))
     cols = split_line(f.readline())
     idx = _gc_hm(cols)
-    print('AMD列映射:', idx, flush=True)
+    print('AMD column mapping:', idx, flush=True)
     assert None not in idx.values()
     qc(f, idx, 'AMD', 'AMD.qc.tsv.gz')
 
@@ -129,15 +129,15 @@ def run_cat():
     f = opengz(os.path.join(BASE, INPUTS['Cataract']))
     cols = split_line(f.readline())
     idx = _gc_hm(cols)
-    print('Cataract列映射:', idx, flush=True)
+    print('Cataract column mapping:', idx, flush=True)
     assert None not in idx.values()
     qc(f, idx, 'CATARACT', 'Cataract.qc.tsv.gz')
 
 def run_ptsd():
-    """PTSD Freeze 3 EUR case-control（PGC列式sumstats: #CHROM ID POS A1 A2 FREQ BETA SE P ...）"""
+    """PTSD Freeze 3 EUR case-control (PGC column-style sumstats: #CHROM ID POS A1 A2 FREQ BETA SE P ...)"""
     src = os.path.join(BASE, INPUTS['PTSD'])
     if not os.path.exists(src):
-        print('PTSD文件尚未就绪:', src)
+        print('PTSD file not ready yet:', src)
         return
     f = opengz(src)
     header = ''
@@ -151,7 +151,7 @@ def run_ptsd():
     idx = {'rsid': cols.index('ID'), 'chr': cols.index('CHROM'), 'pos': cols.index('POS'),
            'a1': cols.index('A1'), 'a2': cols.index('A2'), 'freq': cols.index('FREQ'),
            'beta': cols.index('BETA'), 'se': cols.index('SE'), 'p': cols.index('P')}
-    print('PTSD列映射:', idx, flush=True)
+    print('PTSD column mapping:', idx, flush=True)
     qc(f, idx, 'PTSD', 'PTSD.qc.tsv.gz')
 
 if __name__ == '__main__':

@@ -35,8 +35,8 @@ os.makedirs(SCRATCH, exist_ok=True)
 import os, subprocess, pandas as pd
 
 OUT = FIGOUT  # (original: <project>/fig/PLACO)
-PLINK = P("fig3.plink_exe")  # PLINK 1.9 (original: <project>/辅助数据/plink_win64_20250819/plink.exe)
-BFILE = P("ld_panel_prefix")  # 1000 Genomes phase 3 EUR (original: <project>/辅助数据/1kg.v3/EUR)
+PLINK = P("fig3.plink_exe")  # PLINK 1.9 (original: the tools folder of the project)
+BFILE = P("ld_panel_prefix")  # 1000 Genomes phase 3 EUR reference panel
 TMP = os.path.join(SCRATCH, "lc_tmp")  # (original: C:/gpa_run/_lc_tmp)
 os.makedirs(TMP, exist_ok=True)
 

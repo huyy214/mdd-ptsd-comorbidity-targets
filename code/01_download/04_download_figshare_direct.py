@@ -1,10 +1,10 @@
 # -*- coding: utf-8 -*-
-"""通过代理分块下载 ptsd2024 的两个EUR文件 + README"""
+"""Download the two EUR files of ptsd2024 and the README from figshare, in chunks, through the proxy."""
 import os, re, subprocess, sys, time
 
 PROXY = 'http://127.0.0.1:7890'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
-HERE = r'F:\研究生相关数据和资料\朱老师\香榧假种皮精油20261112\gwas'
+HERE = r'D:/gwas_data'   # set to your GWAS data folder
 FILES = [
     ('https://ndownloader.figshare.com/files/52065146', 'PTSD_2024_Freeze3_EUR_casecontrol.vcf.gz', 152400000),
     ('https://ndownloader.figshare.com/files/47850151', 'PTSD_2024_Freeze3_EUR_pcs.vcf.gz', 254036468),
@@ -27,7 +27,7 @@ for url, name, expected in FILES:
     out = os.path.join(HERE, name)
     total = get_total(url)
     if not total:
-        print('[%s] 无法获取大小，跳过分块，直接整下' % name[:30])
+        print('[%s] could not get the size, skipping chunks and downloading whole file' % name[:30])
         r = run(['-o', out], '1800')
         print('  done', r.stdout)
         continue
@@ -44,7 +44,7 @@ for url, name, expected in FILES:
                 break
             time.sleep(2)
         if not ok:
-            print('[%s] 分块%d失败' % (name[:30], i))
+            print('[%s] chunk %d failed' % (name[:30], i))
             sys.exit(1)
         parts.append(part)
         start = end + 1

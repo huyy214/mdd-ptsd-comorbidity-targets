@@ -10,7 +10,7 @@
 # (file names and the sample size N of each GWAS) are unchanged.
 # Output: <work_dir>/munge_in/{MDD,PTSD,AMD,CATARACT}_forMunge.sumstats
 # =====================================================================
-"""QC文件 -> munge_sumstats.py要求的格式（SNP A1 A2 BETA SE P N），流式转换"""
+"""QC files -> the format required by munge_sumstats.py (SNP A1 A2 BETA SE P N), streamed."""
 import gzip, os, sys
 
 _here = os.path.dirname(os.path.abspath(__file__))
@@ -25,7 +25,7 @@ OUT = os.path.join(WORK, 'munge_in')
 os.makedirs(OUT, exist_ok=True)
 
 JOBS = [
-    ('qc/MDD.qc.tsv.gz', 'MDD_forMunge.sumstats', 500190),      # Howard 2019 excl23andMe 总N
+    ('qc/MDD.qc.tsv.gz', 'MDD_forMunge.sumstats', 500190),      # Howard 2019 excl 23andMe, total N
     ('qc/PTSD.qc.tsv.gz', 'PTSD_forMunge.sumstats', 1235102),   # Freeze3 EUR case-control NTOT
     ('qc/AMD.qc.tsv.gz', 'AMD_forMunge.sumstats', 105248),      # 14034+91214
     ('qc/Cataract.qc.tsv.gz', 'CATARACT_forMunge.sumstats', 491877),  # 39519+452358

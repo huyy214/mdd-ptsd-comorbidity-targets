@@ -8,7 +8,7 @@
 # and the JSON is written to results/03_ldsc instead of next to the logs.
 # Needs pandas-free Python 3. Output: <OUT>/_ldsc_parsed.json
 # =====================================================================
-"""从6个LDSC log提取全部精确数字，输出结构化结果"""
+"""Extract all exact numbers from the six LDSC logs into a structured result."""
 import re, os, json, sys
 
 _here = os.path.dirname(os.path.abspath(__file__))

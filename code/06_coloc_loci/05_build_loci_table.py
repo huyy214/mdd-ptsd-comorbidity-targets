@@ -54,7 +54,7 @@ for _, L in LOC.iterrows():
     s = s.iloc[0]
     cl = COLOC[COLOC["locus"] == f"{L['chr']}:{L['start']}-{L['end']}"]
     h3 = float(cl["PP.H3"].iloc[0]); h4 = float(cl["PP.H4"].iloc[0])
-    status = "共定位" if h4 > 0.7 else ("连锁、因果变异不同" if h3 > 0.7 else "证据不足")
+    status = "colocalized" if h4 > 0.7 else ("distinct causal variants" if h3 > 0.7 else "insufficient evidence")
     d = DRAFT[DRAFT["LeadSNV"] == lead].iloc[0]
     rows.append({
         "No.": int(L["GenomicLocus"]),

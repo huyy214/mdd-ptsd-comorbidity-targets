@@ -26,14 +26,14 @@ dir.create(SCRATCH, recursive = TRUE, showWarnings = FALSE)
 # ---- end of port block ----
 
 # =====================================================================
-#  FigS_QQ 分面板导出（补充材料）：5 张 Q-Q
+#  FigS_QQ panel exports (supplementary material): five Q-Q panels.
 #    A GWAS of MDD | B PLACO | C GWAS of PTSD | D GWAS of AMD | E GWAS of Cataract
-#  四个 GWAS 面板用 munged sumstats（Z→p），n 与 λ 与 Table 1 完全对得上；
-#  PLACO 面板用 placo_results_full 的 p_placo（6.27M，另算）
-#  统一坐标（x 0-7 / y 0-30）便于跨面板直接比较；AMD 最强信号超出 30（图注声明）
-#  字体（2026-11-27 按绘图标准复核）：全图 Arial 8 pt（含 "n = …" 一行，原 7 pt）；
-#    每面板 55 × 50 mm，PNG 600 dpi（散点太多，SVG 单张 5–30 MB 不可用，同曼哈顿轨的处理）
-#  运行目录：fig/placo
+#  The four GWAS panels use the munged sumstats (Z -> p); n and lambda match Table S2 of the paper.
+#  The PLACO panel uses p_placo of the full results (6.27M, computed separately).
+#  Shared axes (x 0-7 / y 0-30) for cross-panel comparison; the strongest AMD signal exceeds 30 (stated in the caption).
+#  Fonts (checked 2026-11-27 against the plotting standard): Arial 8 pt throughout (including the "n = ..." line, formerly 7 pt);
+#    each panel 55 x 50 mm, PNG 600 dpi (too many points for SVG, as with the Manhattan tracks).
+#  Run from this folder.
 # =====================================================================
 library(data.table)
 library(ggplot2)
@@ -68,8 +68,8 @@ theme_qq <- theme_classic(base_size = FS_BODY, base_family = "Arial") +
 
 XLIM <- 7; YLIM <- 30
 
-# λGC 显示值统一为 Table 1（LDSC 日志）数值，避免两套口径并存的脚注负担；
-# PLACO 面板 Table 1 无此值，沿用本数据集计算值（0.914）。
+# lambdaGC display values follow Table S2 (the LDSC logs) to avoid a second set of numbers;
+# the PLACO panel has no Table S2 entry and keeps the value computed here (0.914).
 T1_LAMBDA <- c("GWAS of MDD" = 1.467, "GWAS of PTSD" = 1.432,
                "GWAS of AMD" = 1.028, "GWAS of Cataract" = 1.121)
 
@@ -81,7 +81,7 @@ mkqq <- function(p, ttl, col, setseed = 1) {
   set.seed(setseed)
   keep <- obs >= 2 | runif(n) < 0.02
   gg <- data.table(ex = ex[keep], obs = obs[keep])
-  # 95% 二项置信带
+  # 95% binomial confidence band
   xs <- c(seq(0, 2, by = 0.1), seq(2.2, XLIM, by = 0.2))
   pe <- 10^(-xs)
   band <- data.table(exp = xs,

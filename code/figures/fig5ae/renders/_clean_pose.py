@@ -1,10 +1,10 @@
-# Vina pose / 受体 pdbqt 清洗 -> 标准 PDB
-# 用法: python _clean_pose.py <in.pdbqt> <out.pdb> [--sort] [model_no]
-#   默认: 取 MODEL 1(最佳构象), 删 Q 原子(ROOT/BRANCH/TORSDOF 等控制行不写), 适合配体
-#   --sort: 按残基成组重排 —— 受体必加!
-#          meeko 导出的受体原子是按原子类型排的(所有 C 在前、所有 O 在后...),
-#          PyMOL 默认原子按残基连续, 不重排会把链切碎 -> 二级结构全丢、卡通成碎段
-# 原子行原样保留(列不动), 仅调整行顺序; 链之间插 TER
+# Convert Vina pose / receptor pdbqt to standard PDB.
+# Usage: python _clean_pose.py <in.pdbqt> <out.pdb> [--sort] [model_no]
+#   Default: take MODEL 1 (best conformation), drop Q atoms (control lines ROOT/BRANCH/TORSDOF are not written); suits ligands.
+#   --sort: reorder atoms grouped by residue - required for receptors!
+#          meeko writes receptor atoms grouped by atom type (all C first, then all O, ...);
+#          PyMOL expects atoms of a residue to be contiguous, otherwise chains shatter and the cartoon breaks.
+# Atom lines are kept verbatim (columns untouched), only the order changes; TER between chains.
 import sys
 
 src, dst = sys.argv[1], sys.argv[2]
@@ -27,12 +27,12 @@ for line in open(src):
         continue
     if in_model and cur != want:
         continue
-    t = line[77:79].strip()          # pdbqt 原子类型: C / A(芳香碳) / OA / NA / HD / Cl ...
-    if t == "Q":                     # Q = 可旋转键电荷位点, 不是真实原子
+    t = line[77:79].strip()          # pdbqt atom type: C / A (aromatic carbon) / OA / NA / HD / Cl ...
+    if t == "Q":                     # Q = rotatable-bond charge site, not a real atom
         continue
     el = "C" if t == "A" else (t[:2] if len(t) > 1 and t[1].islower() else t[:1])
-    # 71 列以后重写成标准 PDB: 71-76 留空(形式电荷位), 77-78 放元素符号
-    # meeko 把部分电荷写在 71-76, PyMOL 读到后会把每个残基判成"不完整" -> 二级结构全丢
+    # rewrite columns past 71 as standard PDB: 71-76 blank (formal charge), 77-78 element symbol.
+    # meeko stores partial charges in 71-76; PyMOL then calls every residue incomplete and the cartoon breaks.
     out.append(line.rstrip("\r\n")[:70].ljust(76) + el.rjust(2))
 if do_sort:
     def key(l):
@@ -41,7 +41,7 @@ if do_sort:
         except ValueError:
             num = 0
         return (l[21], num, l[26])
-    out.sort(key=key)         # 稳定排序, 残基内原子顺序不变
+    out.sort(key=key)         # stable sort: atom order within a residue is preserved.
     grouped, last = [], None
     for l in out:
         ch = l[21]

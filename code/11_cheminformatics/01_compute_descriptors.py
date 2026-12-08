@@ -4,7 +4,7 @@
 # with RDKit and re-apply the published BOILED-Egg thresholds, then compare
 # with Table S13 (data/11_cheminformatics/S13_compound_properties_bbb.tsv).
 # Original basis: the archived table of 2026-11-28 in the project folder
-# (辅助数据/SwissADME_8成分_20261128), whose WLOGP values are the
+# of 2026-11-28, whose WLOGP values are the
 # Wildman-Crippen logP that both RDKit (Crippen.MolLogP) and SwissADME use.
 # Descriptors: MW, WLOGP, TPSA, H-bond donors/acceptors, rotatable bonds.
 # BOILED-Egg (published thresholds, Daina & Zoete ChemMedChem 2016):

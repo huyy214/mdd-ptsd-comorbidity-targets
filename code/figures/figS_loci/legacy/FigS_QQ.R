@@ -24,12 +24,12 @@ dir.create(SCRATCH, recursive = TRUE, showWarnings = FALSE)
 # ---- end of port block ----
 
 # =====================================================================
-#  FigS_QQ  PLACO Q-Q 图（Gong eFigure2 对应）
-#  三面板：A GWAS of MDD (p1) | B PLACO (p_placo) | C GWAS of PTSD (p2)
-#  x = Expected -log10(P)，y = Observed -log10(P)，灰带 = 逐点 95% 置信带
-#  λGC（基因组控制因子）用全量 6,272,634 SNP 计算，与显示抽稀无关
-#  Arial(sans) 8 pt；183 × 68 mm；PNG 600 dpi + TIFF 300 dpi
-#  运行目录：fig/PLACO（中文路径 GBK 坑，一律相对路径）
+#  FigS_QQ: PLACO Q-Q plot (counterpart of Gong eFigure2).
+#  Three panels: A GWAS of MDD (p1) | B PLACO (p_placo) | C GWAS of PTSD (p2).
+#  x = Expected -log10(P), y = Observed -log10(P), grey band = pointwise 95% band.
+#  lambdaGC computed on all 6,272,634 SNPs, independent of the display thinning.
+#  Arial (sans) 8 pt; 183 x 68 mm; PNG 600 dpi + TIFF 300 dpi.
+#  Run with relative paths (non-ASCII paths break under a GBK-locale Rscript).
 # =====================================================================
 library(data.table)
 library(ggplot2)
@@ -58,14 +58,14 @@ theme_qq <- theme_classic(base_size = 8, base_family = "sans") +
                                   margin = margin(b = 1, unit = "mm")),
         plot.margin = margin(2, 2.5, 2, 2.5, "mm"))
 
-# 置信带：按期望 -log10P 网格，用二项分位数算（比 Beta 分位数数值稳定）
+# confidence band: binomial quantiles on a grid of expected -log10P (numerically more stable than beta quantiles)
 xs <- c(seq(0, 2, by = 0.1), seq(2.2, 5, by = 0.2))
 pe <- 10^(-xs)
 band <- data.table(
   exp = xs,
   lo  = -log10(pmax(qbinom(0.975, n, pe), 1) / (n + 1)),
   hi  = -log10(pmax(qbinom(0.025, n, pe), 1) / (n + 1)))
-# 带的上沿要画在"观测"侧，取较大者为上
+# the upper edge of the band belongs to the "observed" side: take the larger of the two
 band[, `:=`(ylo = pmin(lo, hi), yhi = pmax(lo, hi))]
 
 mkqq <- function(p, ttl, col) {
@@ -73,7 +73,7 @@ mkqq <- function(p, ttl, col) {
   obs <- -log10(pmax(o, 1e-300))
   ex  <- -log10(seq_len(n) / (n + 1))
   set.seed(1)
-  keep <- obs >= 2 | runif(n) < 0.02          # 信号点全留 + 2% 背景（显示用）
+  keep <- obs >= 2 | runif(n) < 0.02          # keep all signal points + 2% background (display only)
   gg <- data.table(ex = ex[keep], obs = obs[keep])
   ggplot(gg, aes(ex, obs)) +
     geom_ribbon(data = band, aes(x = exp, ymin = ylo, ymax = yhi),

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""通过本地代理(127.0.0.1:7890)从figshare下载 ptsd2024 (PTSD Freeze 3) 欧洲祖源汇总数据"""
+"""Download the ptsd2024 (PTSD Freeze 3) European-ancestry summary statistics from figshare"""
 import json, os, re, subprocess, sys, time
 
 PROXY = 'http://127.0.0.1:7890'
@@ -11,19 +11,19 @@ def run_curl(args, timeout='120'):
     return subprocess.run(['curl', '-s', '-L', '--max-time', timeout, '-A', UA, '-x', PROXY] + args,
                           capture_output=True)
 
-# 1. 检查代理
+# 1. check the proxy
 r = run_curl(['-o', os.devnull, '-w', '%{http_code}', API])
 code = (r.stdout or b'').decode(errors='replace').strip()
 if code != '200':
-    print('代理不通(HTTP %s)，请确认Clash已开、端口7890' % code)
+    print('proxy not reachable (HTTP %s); make sure Clash is running on port 7890' % code)
     sys.exit(1)
-print('[OK] 代理可用')
+print('[OK] proxy available')
 
-# 2. 文件列表
+# 2. list the files
 r = run_curl([API])
 meta = json.loads(r.stdout.decode('utf-8'))
 files = meta.get('files', [])
-print('ptsd2024 共 %d 个文件:' % len(files))
+print('ptsd2024 has %d files:' % len(files))
 for i, f in enumerate(files):
     print('  [%d] %-55s %8.1f MB' % (i, f['name'], f['size'] / 1e6))
 
@@ -38,11 +38,11 @@ def get_total(url):
 def chunked_download(url, outpath, label):
     total = get_total(url)
     if not total:
-        print(label, '无法获取大小，改用整文件下载')
+        print(label, 'could not get the size, falling back to a whole-file download')
         r = run_curl(['-o', outpath, '-w', '%{http_code}'], '3600')
         print(label, 'done', r.stdout)
         return
-    print('%s 总大小 %.1f MB' % (label, total / 1e6))
+    print('%s total size %.1f MB' % (label, total / 1e6))
     chunk = 8 * 1024 * 1024
     start, i, parts = 0, 0, []
     while start < total:
@@ -57,13 +57,13 @@ def chunked_download(url, outpath, label):
                 break
             time.sleep(3)
         if not ok:
-            print(label, '分块失败 chunk', i)
+            print(label, 'chunk failed:', i)
             sys.exit(1)
         parts.append(part)
         start = end + 1
         i += 1
         if i % 5 == 0:
-            print('%s 进度 %d/%d (%d%%)' % (label, start, total, start * 100 // total))
+            print('%s progress %d/%d (%d%%)' % (label, start, total, start * 100 // total))
     with open(outpath, 'wb') as fo:
         for p in parts:
             fo.write(open(p, 'rb').read())
@@ -71,15 +71,15 @@ def chunked_download(url, outpath, label):
         os.remove(p)
     print('%s DONE %.1f MB' % (label, os.path.getsize(outpath) / 1e6))
 
-# 3. 选择目标文件：欧洲祖源 + README
+# 3. pick the target files: European ancestry + README
 targets = [f for f in files if any(k in f['name'].lower() for k in ('eur', '_ea', 'european'))]
 targets += [f for f in files if 'readme' in f['name'].lower() and f not in targets]
 if not targets:
-    print('!! 未识别出EUR文件名特征，请人工查看上面列表后手动下载')
+    print('!! could not recognise the EUR file name pattern; inspect the list above and download manually')
     sys.exit(1)
 
 for f in targets:
     out = os.path.join(HERE, f['name'])
-    print('-> 下载', f['name'])
+    print('-> downloading', f['name'])
     chunked_download(f['download_url'], out, '[' + f['name'][:20] + ']')
-print('全部完成')
+print('all done')

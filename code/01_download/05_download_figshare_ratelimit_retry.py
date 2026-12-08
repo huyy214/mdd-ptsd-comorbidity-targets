@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""低频探测figshare恢复 + 恢复后自动下载PTSD两个EUR文件和README（串行、块间1秒，避免再触发限流）"""
+"""Poll figshare at low frequency until the rate limit clears, then download the two EUR files"""
 import json, os, re, subprocess, sys, time
 
 PROXY = 'http://127.0.0.1:7890'
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'
-HERE = r'F:\研究生相关数据和资料\朱老师\香榧假种皮精油20261112\gwas'
-PROBE_URL = 'https://ndownloader.figshare.com/files/52065149'   # README(最小文件)
+HERE = r'D:/gwas_data'   # set to your GWAS data folder
+PROBE_URL = 'https://ndownloader.figshare.com/files/52065149'   # README (smallest file)
 FILES = [
     ('https://ndownloader.figshare.com/files/52065149', 'ptsd2024_sumstats_readme.pdf'),
     ('https://ndownloader.figshare.com/files/52065146', 'PTSD_2024_Freeze3_EUR_casecontrol.vcf.gz'),
@@ -22,17 +22,17 @@ def probe():
     ok = ('206' in head or '302' in head) and '403' not in head
     return ok
 
-# 1) 轮询等待恢复：最多90分钟，每90秒一次
-print('等待figshare解除限流...', flush=True)
+# 1) poll until the rate limit clears: at most 90 minutes, every 90 seconds
+print('waiting for the figshare rate limit to clear...', flush=True)
 recovered = False
 for i in range(60):
     if probe():
         recovered = True
-        print(f'第{i+1}次探测：已恢复', flush=True)
+        print(f'probe {i+1}: recovered', flush=True)
         break
     time.sleep(90)
 if not recovered:
-    print('90分钟仍未恢复。建议：1)浏览器直接下载 2)更换Clash节点后重跑本脚本', flush=True)
+    print('still limited after 90 minutes. Options: 1) download in a browser 2) switch the proxy node and retry', flush=True)
     sys.exit(1)
 
 def get_total(url):
@@ -47,8 +47,8 @@ def get_total(url):
 def chunked(url, outpath, label):
     total = get_total(url)
     if not total:
-        print(label, 'get_total失败，退出（稍后重跑续传）'); sys.exit(1)
-    print('%s 总大小 %.1f MB' % (label, total/1e6), flush=True)
+        print(label, 'get_total failed, exiting (re-run later to resume)'); sys.exit(1)
+        print('%s total size %.1f MB' % (label, total/1e6), flush=True)
     chunk = 8*1024*1024
     start, i, parts = 0, 0, []
     while start < total:
@@ -60,16 +60,16 @@ def chunked(url, outpath, label):
             if (r.stdout or '').strip() == '206' and os.path.exists(part) and os.path.getsize(part) == end-start+1:
                 ok = True; break
             if '403' in (r.stdout or ''):
-                print(label, '又被限流，冷却300秒...', flush=True)
+                print(label, 'rate-limited again, cooling down 300 s...', flush=True)
                 time.sleep(300)
                 continue
             time.sleep(5)
         if not ok:
-            print(label, '分块%d失败' % i); sys.exit(1)
+            print(label, 'chunk %d failed' % i); sys.exit(1)
         parts.append(part); start = end+1; i += 1
         if i % 4 == 0:
             print('%s %d%%' % (label, start*100//total), flush=True)
-        time.sleep(1)  # 限速
+        time.sleep(1)  # throttled
     with open(outpath, 'wb') as fo:
         for p in parts: fo.write(open(p, 'rb').read())
     for p in parts: os.remove(p)
@@ -78,6 +78,6 @@ def chunked(url, outpath, label):
 for url, name in FILES:
     out = os.path.join(HERE, name)
     if os.path.exists(out) and os.path.getsize(out) > 1000:
-        print('已存在，跳过', name); continue
+        print('already exists, skipping', name); continue
     chunked(url, out, '[' + name[:28] + ']')
 print('ALL DONE', flush=True)

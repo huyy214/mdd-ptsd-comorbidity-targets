@@ -1,17 +1,17 @@
 # -*- coding: utf-8 -*-
 """
-通用GWAS分块下载器（MDD/AMD/白内障实际使用的版本）
-原理：HTTP Range分块（4MB/块）+ 每块重试，绕开慢速国际链路的整文件超时问题
-用法：修改下方JOBS列表后运行  python download_MDD_AMD_chunked.py
-依赖：系统curl（Windows 10+自带）
+# Generic chunked GWAS downloader (the version actually used for MDD / AMD / cataract).
+# HTTP Range requests in 4 MB chunks with per-chunk retries, to survive slow international
+# links where a whole-file download would time out.
+# Usage: adapt the JOBS list below, then  python 01_download_mdd_amd_cataract.py
 """
 import subprocess, os, sys, re, time
 
-BASE = r'F:\研究生相关数据和资料\朱老师\香榧假种皮精油20261112\gwas'
+BASE = r'D:/gwas_data'   # set to your GWAS data folder
 UA = 'Mozilla/5.0'
 
 JOBS = [
-    # (URL, 输出文件名)
+    # (URL, output file name)
     ('https://datashare.ed.ac.uk/bitstreams/4fb97b79-f7fa-42d4-8b5c-7c88f003a550/download',
      'MDD_2019_Howard_PGC_UKB_excl23andMe.txt'),
     ('https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST010001-GCST011000/GCST010723/harmonised/32843070-GCST010723-EFO_0001365.h.tsv.gz',
@@ -21,7 +21,7 @@ JOBS = [
 ]
 
 def get_total(url):
-    """Range 0-0 探测总大小"""
+    """Probe the total size with a Range 0-0 request."""
     for _ in range(5):
         r = subprocess.run(['curl', '-s', '-L', '--max-time', '60', '-A', UA,
                             '-H', 'Range: bytes=0-0', '-o', os.devnull, '-D', '-', url],
@@ -34,8 +34,8 @@ def get_total(url):
 def chunked_download(url, outpath, label, chunk=4*1024*1024):
     total = get_total(url)
     if not total:
-        print(label, 'ERROR: 无法获取文件大小'); sys.exit(1)
-    print(f'{label} 总大小 {total/1e6:.1f} MB', flush=True)
+        print(label, 'ERROR: could not determine the file size'); sys.exit(1)
+    print(f'{label} total size {total/1e6:.1f} MB', flush=True)
     start, i, parts = 0, 0, []
     while start < total:
         end = min(start + chunk - 1, total - 1)
@@ -49,11 +49,11 @@ def chunked_download(url, outpath, label, chunk=4*1024*1024):
                 ok = True; break
             time.sleep(2)
         if not ok:
-            print(f'{label} 分块{i}失败（已重试10次）'); sys.exit(1)
+            print(f'{label} chunk {i} failed after 10 retries'); sys.exit(1)
         parts.append(part)
         start = end + 1; i += 1
         if i % 10 == 0:
-            print(f'{label} 进度 {start*100//total}%', flush=True)
+            print(f'{label} progress {start*100//total}%', flush=True)
     with open(outpath, 'wb') as fo:
         for p in parts:
             fo.write(open(p, 'rb').read())
@@ -65,6 +65,6 @@ if __name__ == '__main__':
     for url, name in JOBS:
         out = os.path.join(BASE, name)
         if os.path.exists(out):
-            print('已存在，跳过:', name)
+            print('already exists, skipping:', name)
             continue
         chunked_download(url, out, f'[{name[:20]}]')

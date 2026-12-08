@@ -10,7 +10,7 @@
 # Input : <SCRATCH>/placo_results_full.tsv   (02_run_PLACO.R)
 # Output: <OUT>/placo_significant_snvs.tsv, <OUT>/placo_by_chr.tsv
 # =====================================================================
-"""PLACO+结果初览：显著SNV按染色体分布 + top信号"""
+"""First look at the PLACO+ results: significant SNVs per chromosome + top signals."""
 import gzip, os, sys
 
 _here = os.path.dirname(os.path.abspath(__file__))
@@ -52,7 +52,7 @@ print('\ntop 20:')
 for rs, c, pos, pv in sig[:20]:
     print(f'  {rs}  chr{c}:{pos}  p={pv:.3e}')
 
-# 输出显著清单
+# write the significant list
 out = os.path.join(OUT, 'placo_significant_snvs.tsv')
 with open(out, 'w', encoding='utf-8', newline='\n') as fo:
     fo.write('rsid\tchr\tpos\tp_placo\n')

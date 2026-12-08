@@ -1,6 +1,6 @@
 import subprocess, os, sys, re
 
-base = r'F:\研究生相关数据和资料\朱老师\香榧假种皮精油20261112\gwas'
+base = r'D:/gwas_data'   # set to your GWAS data folder
 ua = 'Mozilla/5.0'
 
 def get_total(url):
