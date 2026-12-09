@@ -20,4 +20,5 @@ The molecular dynamics results (Methods 2.11, Fig 5F-K) were verified by the aut
 | 10_string_network | 2.7, 3.5, Tables S10, S11 | identical |
 | 11_cheminformatics | 2.8, 2.9, 3.6, Tables S12, S13 | 56/56 checks match |
 | 12_docking | 2.10, 3.7, Fig 5E | all 8 scores identical |
+| 13_md | 2.11, 3.8, Fig 5F to 5K | simulations run and checked by the authors; code ported, not re-run |
 | figures | Figs 2-5, S1-S9 | fig5 A-E and figS3-S9 verified; fig2/3/4, figS1-S2 panels ported, not yet re-run |

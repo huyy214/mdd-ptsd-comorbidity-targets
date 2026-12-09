@@ -33,7 +33,8 @@ R 4.6.0 (2026-04-24, UCRT).
 | PLACO+ | v0.2.0 (source script `PLACO_v0.2.0.R`, not an installed package) | pleiotropic variants |
 | AutoDock Vina | 1.2.7 | molecular docking |
 | meeko | 0.7.1 | receptor and ligand preparation |
-| RDKit | 2024.09 | WLOGP, TPSA, molecular weight |
+| RDKit | 2026.03.6 | WLOGP, TPSA, molecular weight |
+| GROMACS | 2026.3 | molecular dynamics (AMBER14SB, GAFF2 via ACPYPE, TIP3P) |
 | python-pptx + PowerPoint COM | | figure boards and TIFF export (Windows only) |
 
 Web services used with the settings documented in the step READMEs: FUMA (https://fuma.ctglab.nl),

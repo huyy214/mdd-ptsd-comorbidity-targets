@@ -29,6 +29,7 @@ docs/reproducibility/   per-step record of how outputs were checked against the 
 | `10_string_network` | 2.7 | 3.5, Tables S10, S11, Fig 5A to 5D |
 | `11_cheminformatics` | 2.8, 2.9 | 3.6, Tables S12, S13 |
 | `12_docking` | 2.10 | 3.7, Fig 5E |
+| `13_md` | 2.11 | 3.8, Fig 5F to 5K |
 
 
 ## Scripts

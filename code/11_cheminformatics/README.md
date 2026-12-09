@@ -27,9 +27,7 @@ Table S13. Paper values: MW 136.2 to 222.4, WLOGP 2.69 to 4.89, TPSA at most 20.
 
 ## Notes
 
-* RDKit version: the paper cites v2024.09; the re-run used the installed 2026.03.6.
-  The Wildman-Crippen logP and TPSA implementations are unchanged between these versions
-  and every recomputed value matches Table S13, so the version difference does not affect
-  any reported number.
+* RDKit version: the paper states v2026.03.6, the version installed here; every recomputed
+  value matches Table S13.
 * The GC-MS relative contents (Table S12) come from the instrument; no raw chromatograms
   are redistributed.

@@ -45,6 +45,7 @@ results/        outputs of your re-runs (git-ignored)
 | `10_string_network` | 2.7 | Results 3.5, Tables S10, S11, Fig 5A-D |
 | `11_cheminformatics` | 2.8, 2.9 | Results 3.6, Tables S12, S13 |
 | `12_docking` | 2.10 | Results 3.7, Fig 5E |
+| `13_md` | 2.11 | Results 3.8, Fig 5F to 5K |
 
 Getting started: copy `config/config.example.json` to `config/config.json`, set the paths,
 then follow the README of each step folder. Software versions: `docs/environment.md`.
