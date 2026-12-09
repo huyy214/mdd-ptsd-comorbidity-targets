@@ -7,8 +7,11 @@ INDIR <- file.path(REPO, "data", "figures", "fig5ae")
 # -------------------------------------------------------------------
 # =====================================================================
 #  Fig5-E  SLC12A5 x 8 constituents: one-row heatmap strip (binding energy)
-#  8 tiles ordered by binding strength (most negative first). Colour = the
-#  blue->coral gradient used in the docking heatmap (coral = stronger).
+#  8 tiles ordered by binding strength (most negative first). Tile fill = the
+#  coral-to-teal docking-score gradient; the gradient legend bar sits below the
+#  strip on the board (the colour encodes the binding energy).
+#  2026-12-09: axis expansion fixed (add = 0.5) so the end tile and its label
+#  are no longer clipped; the phase bands in panels G/J were removed.
 #  Output: Fig5_E_dockstrip.svg (svglite, Arial) + PNG, 157 x 16 mm
 #  The 8 PyMOL renders are inserted separately below the strip (python-pptx),
 #  aligned tile-by-tile to the heatmap columns.
@@ -33,7 +36,7 @@ p <- ggplot(d, aes(lig, fill = dg)) +
                        midpoint = -5.25, limits = c(-7, -3.5),
                        oob = scales::squish, na.value = "grey90",
                        guide = "none") +
-  scale_x_discrete(expand = c(0, 0)) +
+  scale_x_discrete(expand = expansion(mult = 0, add = 0.5)) +   # flush tiles, end labels inboard
   scale_y_continuous(limits = c(0, 1), expand = c(0, 0)) +
   labs(x = NULL, y = NULL) +
   theme_minimal(base_size = 8, base_family = "Arial") +

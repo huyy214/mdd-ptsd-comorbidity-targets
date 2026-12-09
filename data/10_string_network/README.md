@@ -24,3 +24,5 @@ Community numbers: 1 TMEM106B (9 genes), 2 CNTF (16), 3 BAG5 (17), 4 CD40 and TR
 
 The archived network lets `code/10_string_network/02_network_analysis.R` be run without the
 STRING API (`string.edge_list` in `config/extra/10_string_network.json`).
+
+Note: node symbols follow HGNC current names (B3GLCT; GTEx v8 uses the former symbol B3GALTL).
