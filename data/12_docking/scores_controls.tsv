@@ -1,0 +1,4 @@
+ligand	role	best_affinity_kcal_mol	best_pose_heavy_rmsd_A
+JUX	co-crystal ligand of 9RNJ (redocking validation)	-6.428	4.61
+CLP257	KCC2 enhancer (positive control)	-8.128	
+CLP290	KCC2 enhancer prodrug (positive control)	-8.543	
