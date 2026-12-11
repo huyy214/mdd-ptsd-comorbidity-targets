@@ -47,6 +47,12 @@ results/        outputs of your re-runs (git-ignored)
 | `12_docking` | 2.10 | Results 3.7, Fig 5E |
 | `13_md` | 2.11 | Results 3.8, Fig 5F to 5K |
 
+Note on `data/08_eqtl_mr/eqtl_mr_full_results.tsv`: the leave-one-out columns (`LOO_min_b`,
+`LOO_max_b`, `LOO_min_p`) come from `mr_leaveoneout()` of TwoSampleMR (v0.7.9), which runs a
+genuine leave-one-out only when a pair has more than two instruments; for pairs with one or two
+instruments it returns the full-sample estimate, so for those pairs these columns equal the
+primary (IVW / Wald ratio) estimate. Instruments per pair are given in the `nSNP` column.
+
 Getting started: copy `config/config.example.json` to `config/config.json`, set the paths,
 then follow the README of each step folder. Software versions: `docs/environment.md`.
 What was re-run, how, and how it compares with the printed numbers:
