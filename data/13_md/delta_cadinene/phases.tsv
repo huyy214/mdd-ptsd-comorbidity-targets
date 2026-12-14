@@ -1,0 +1,4 @@
+phase	t_start_ns	t_end_ns
+docked_pocket	0	6.4
+surface_migration	6.4	17.5
+final_groove	17.5	50.0

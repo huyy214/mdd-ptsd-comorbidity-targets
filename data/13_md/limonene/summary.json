@@ -1,0 +1,90 @@
+{
+ "contact_cutoff_nm": 0.5,
+ "occupancy_threshold": 0.5,
+ "plateau_reference_window_ns": [
+  30.0,
+  50.0
+ ],
+ "frames": 501,
+ "docked_pocket_residues": [
+  "LEU182",
+  "TYR185",
+  "LEU186",
+  "VAL519",
+  "PHE521",
+  "LEU522",
+  "LEU540",
+  "ILE544",
+  "ILE628",
+  "TYR631"
+ ],
+ "docked_pose_contact_residues": [
+  "LEU182",
+  "TYR185",
+  "LEU186",
+  "VAL519",
+  "PHE521",
+  "LEU522",
+  "ILE544",
+  "ILE628"
+ ],
+ "final_site_residues": [
+  "LEU182",
+  "TYR185",
+  "LEU186",
+  "PHE521",
+  "LEU522",
+  "LEU540",
+  "ILE544"
+ ],
+ "final_site_occupancy": {
+  "LEU182": 1.0,
+  "TYR185": 1.0,
+  "LEU186": 1.0,
+  "PHE521": 1.0,
+  "LEU522": 1.0,
+  "LEU540": 1.0,
+  "ILE544": 1.0
+ },
+ "t_docked_phase_end_ns": 50.0,
+ "t_first_final_site_contact_ns": 0.0,
+ "t_residence_from_ns": 50.0,
+ "t_last_docked_pose_contact_ns": 50.0,
+ "pocket_distance_plateau_nm": 1.03,
+ "min_dist_nm": {
+  "min": 0.3036,
+  "max": 0.4265,
+  "mean": 0.3516
+ },
+ "min_dist_no_pbc_nm": {
+  "min": 0.3036,
+  "max": 0.4265,
+  "n_frames_over_1nm": 0
+ },
+ "dist_to_pocket_nm": {
+  "t0": 0.261,
+  "residence_mean": 0.367,
+  "residence_sd": 0.0,
+  "max": 1.482
+ },
+ "lig_rmsd_internal_nm": {
+  "max": 0.142,
+  "mean": 0.062
+ },
+ "rmsd_ca_nm": {
+  "min": 0.0,
+  "mean": 0.0491,
+  "max": 0.053
+ },
+ "rmsd_backbone_nm": {
+  "min": 0.0,
+  "mean": 0.0577,
+  "max": 0.0631
+ },
+ "n_res_contacts": {
+  "min": 4,
+  "max": 11,
+  "docked_mean": 7.86,
+  "residence_mean": 7.0
+ }
+}

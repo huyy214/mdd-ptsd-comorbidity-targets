@@ -1,0 +1,100 @@
+{
+ "contact_cutoff_nm": 0.5,
+ "occupancy_threshold": 0.5,
+ "plateau_reference_window_ns": [
+  30.0,
+  50.0
+ ],
+ "frames": 501,
+ "docked_pocket_residues": [
+  "ARG292",
+  "ASP332",
+  "GLU333",
+  "TYR334",
+  "ILE368",
+  "LEU379",
+  "ASP381",
+  "THR383",
+  "PRO384",
+  "ILE385",
+  "HIS389",
+  "TYR391",
+  "PHE393"
+ ],
+ "docked_pose_contact_residues": [
+  "ARG292",
+  "ASP332",
+  "GLU333",
+  "TYR334",
+  "ILE368",
+  "LEU379",
+  "ASP381",
+  "THR383",
+  "PRO384",
+  "ILE385",
+  "HIS389",
+  "TYR391",
+  "PHE393"
+ ],
+ "final_site_residues": [
+  "GLU201",
+  "LEU204",
+  "ALA205",
+  "GLU222",
+  "ALA223",
+  "MET226",
+  "LEU227",
+  "MET230"
+ ],
+ "final_site_occupancy": {
+  "GLU201": 0.856,
+  "LEU204": 0.908,
+  "ALA205": 0.877,
+  "GLU222": 0.503,
+  "ALA223": 0.706,
+  "MET226": 0.979,
+  "LEU227": 0.62,
+  "MET230": 0.764
+ },
+ "t_docked_phase_end_ns": 6.4,
+ "t_first_final_site_contact_ns": 14.7,
+ "t_residence_from_ns": 17.5,
+ "t_last_docked_pose_contact_ns": 14.5,
+ "pocket_distance_plateau_nm": 2.725,
+ "min_dist_nm": {
+  "min": 0.2951,
+  "max": 0.4127,
+  "mean": 0.3477
+ },
+ "min_dist_no_pbc_nm": {
+  "min": 0.2951,
+  "max": 0.4127,
+  "n_frames_over_1nm": 0
+ },
+ "dist_to_pocket_nm": {
+  "t0": 0.264,
+  "residence_mean": 2.735,
+  "residence_sd": 0.095,
+  "max": 2.969
+ },
+ "lig_rmsd_internal_nm": {
+  "max": 0.047,
+  "mean": 0.025
+ },
+ "rmsd_ca_nm": {
+  "min": 0.0,
+  "mean": 0.0493,
+  "max": 0.0534
+ },
+ "rmsd_backbone_nm": {
+  "min": 0.0,
+  "mean": 0.0572,
+  "max": 0.0622
+ },
+ "n_res_contacts": {
+  "min": 3,
+  "max": 13,
+  "docked_mean": 10.06,
+  "residence_mean": 8.37
+ }
+}
