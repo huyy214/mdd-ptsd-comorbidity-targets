@@ -1,0 +1,473 @@
+query_rs	accession	pubmed	author	pvalue	gws	efo_traits	reported_trait
+rs10131184	GCST90131901	35835914	Watanabe K	5e-08	0	MONDO_0013600:insomnia	Insomnia
+rs1019307	GCST90565841	40374629	Schoeler T	3e-08	1	EFO_0009098:cognitive domain measurement	Symbol digit substitution test performance (baseline)
+rs1019307	GCST90435412	39134668	Shi S	3e-08	1	OBA_VT0001253:body height	Height
+rs10281425	GCST90479632	39024449	Verma A	3e-12	1	EFO_0004612:high density lipoprotein cholesterol measurement	high density lipoprotein cholesterol (HDLC, mean, inv-norm transformed)
+rs1028746	GCST90503952	40360795	Sadhu N	1e-05	0	EFO_0800971:mannonate measurement	Mannonate levels
+rs1041073	GCST006574	30038396	Lee JJ	1e-09	1	EFO_0004875:mathematical ability	Highest math class taken
+rs10483522	GCST90841196	42009823	Cheng FF	2e-37	1	MONDO_0004892:refractive error	Refractive error
+rs10483522	GCST90841193	42009823	Cheng FF	3e-38	1	MONDO_0004892:refractive error	Refractive error
+rs1054169	GCST90020227	34045744	Levey DF	2e-15	1	MONDO_0002009:major depressive disorder	Major depressive disorder
+rs10891564	GCST006475	29942085	Nagel M	2e-09	1	MONDO_0005371:mood disorder|MONDO_0002009:major depressive disorder	Depressed affect
+rs10950391	GCST90449005	37985818	Dahl A	8e-10	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs10950393	GCST012355	33859377	Thorp JG	3e-22	1	MONDO_0002009:major depressive disorder	Depression
+rs10950393	GCST006475	29942085	Nagel M	2e-11	1	MONDO_0005371:mood disorder|MONDO_0002009:major depressive disorder	Depressed affect
+rs10950394	GCST90134603	35851147	Adewuyi EO	2e-06	0	MONDO_0004975:Alzheimer disease|MONDO_0007186:gastroesophageal reflux disease	Alzheimer's disease or gastroesophageal reflux disease
+rs10950397	GCST91007323	42951976	Uffelmann E	1e-19	1	MONDO_0004975:Alzheimer disease	Alzheimer's disease
+rs10950397	GCST91007322	42951976	Uffelmann E	9e-22	1	MONDO_0004975:Alzheimer disease|EFO_0009268:family history of Alzheimer’s disease	Alzheimer's disease or parental history of Alzheimer's disease
+rs10950397	GCST91007320	42951976	Uffelmann E	5e-20	1	MONDO_0004975:Alzheimer disease	Alzheimer's disease
+rs10950397	GCST91006198	42951976	Uffelmann E	5e-23	1	MONDO_0004975:Alzheimer disease|EFO_0009268:family history of Alzheimer’s disease	Alzheimer's disease or parental history of Alzheimer's disease
+rs10950398	GCST006585	30072576	Emilsson V	6e-27	1	OBA_VT0005416:blood protein amount	Blood protein levels
+rs10950398	GCST005839	29700475	Wray NR	3e-08	1	MONDO_0002009:major depressive disorder	Depression
+rs1111177	GCST90480753	39024449	Verma A	3e-12	1	MONDO_0005618:anxiety disorder	Anxiety disorder (PheCode 300.1)
+rs1111179	GCST90451637	39301620	Tesfaye M	5e-08	0	EFO_0009863:anxiety measurement	Anxiety score
+rs1111179	GCST007340	30643256	Baselmans BML	3e-08	1	EFO_0007006:depressive symptom measurement	Depressive symptoms
+rs1111179	GCST007339	30643256	Baselmans BML	3e-08	1	EFO_0007660:neuroticism measurement	Neuroticism
+rs11157241	GCST90480750	39024449	Verma A	8e-13	1	MONDO_0002050:depressive disorder	Depression (PheCode 296.2)
+rs11157241	GCST90319327	37464041	Als TD	2e-16	1	MONDO_0002009:major depressive disorder	Depression
+rs11157247	GCST90446168	39242605	Li M	1e-09	1	EFO_0008354:cognitive function measurement	Cognitive processing speed
+rs11160706	GCST90056182	34469753	Kachuri L	3e-19	1	EFO_0008447:neutrophil-to-lymphocyte ratio	Neutrophil-to-lymphocyte ratio
+rs11160706	GCST90002320	32888493	Chen MH	1e-38	1	EFO_0004587:lymphocyte count	Lymphocyte count
+rs11214629	GCST90449009	37985818	Dahl A	2e-12	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs11214629	GCST90449008	37985818	Dahl A	5e-12	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs11214629	GCST90449007	37985818	Dahl A	9e-10	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs11214629	GCST90449006	37985818	Dahl A	1e-09	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs11214629	GCST90448999	37985818	Dahl A	1e-11	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (SoftImpute)
+rs11214629	GCST007709	30867560	Hill WD	3e-09	1	EFO_0007660:neuroticism measurement	General factor of neuroticism
+rs11214629	GCST006476	29942085	Nagel M	3e-11	1	EFO_0007660:neuroticism measurement	Neuroticism
+rs1131877	GCST008129	29273807	Turcot V	2e-16	1	EFO_0004340:body mass index	Body mass index
+rs1137567	GCST90091206	34387878	Kim KY	4e-06	0	MONDO_0043693:alcoholic liver disease	Alcohol-associated liver disease in non drinkers
+rs11509137	GCST90832990	38640244	Peruchet-Noray L	5e-12	1	EFO_0801227:body shape measurement	Body shape phenotype PC2
+rs11509137	GCST007841	30595370	Kichaev G	3e-12	1	OBA_VT0001253:body height	Height
+rs11509153	GCST004291	28441426	White CC	9e-06	0	EFO_0022597:aging|EFO_0003925:cognition	Residual cognition
+rs11628299	GCST90627736	38637617	Nievergelt CM	1e-08	1	MONDO_0005146:post-traumatic stress disorder	Post-traumatic stress disorder
+rs11628299	GCST90627735	38637617	Nievergelt CM	1e-08	1	MONDO_0005146:post-traumatic stress disorder	Post-traumatic stress disorder
+rs11629241	GCST90480703	39024449	Verma A	9e-24	1	EFO_0009282:sodium measurement	Sodium (mean, inv-norm transformed)
+rs11629241	GCST90451690	39294497	Friligkou E	3e-08	1	MONDO_0005618:anxiety disorder	Anxiety disorder
+rs11974335	GCST90468060	39789286	Loya H	4e-13	1	EFO_0004533:alkaline phosphatase measurement	Alkaline phosphatase (UKB data field 30610)
+rs12431444	GCST90704953	41057643	Lai D	5e-10	1	MONDO_0002494:substance-related disorder	Substance use disorder
+rs12624433	GCST90449009	37985818	Dahl A	1e-08	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs12624433	GCST90449008	37985818	Dahl A	1e-08	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs12624433	GCST90449007	37985818	Dahl A	2e-08	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs12624433	GCST90449001	37985818	Dahl A	3e-08	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (AutoComplete Impute)
+rs12624433	GCST90239706	34924174	Mitchell BL	2e-09	1	MONDO_0002009:major depressive disorder	Depression
+rs12624433	GCST90026672	34282934	Fan W	2e-06	0	EFO_0011013:vaginal microbiome measurement	Vaginal microbiome presence (c_Actinobacteria)
+rs12624433	GCST012088	33479212	Yao X	5e-10	1	MONDO_0007743:attention deficit-hyperactivity disorder|MONDO_0005258:autism spectrum disorder|MONDO_0004985:bipolar disorder|MONDO_0002009:major depressive disorder|MONDO_0005090:schizophrenia	Neuropsychiatric disorders
+rs12624433	GCST007342	30718901	Howard DM	2e-14	1	MONDO_0002009:major depressive disorder	Depression
+rs12624433	GCST007340	30643256	Baselmans BML	2e-11	1	EFO_0007006:depressive symptom measurement	Depressive symptoms
+rs12624433	GCST007339	30643256	Baselmans BML	2e-11	1	EFO_0007660:neuroticism measurement	Neuroticism
+rs12624433	GCST006569	30038396	Lee JJ	4e-10	1	EFO_0004875:mathematical ability	Self-reported math ability (MTAG)
+rs12699323	GCST90501191	41044249	Zoodsma M	5e-11	1	EFO_0020946:Phospholipids:total lipids ratio	Phospholipids to Total Lipids in Medium HDL percentage
+rs12699323	GCST90328131	38177345	Meng X	2e-16	1	MONDO_0002009:major depressive disorder	Major depressive disorder (broad)
+rs13037326	GCST90627735	38637617	Nievergelt CM	1e-08	1	MONDO_0005146:post-traumatic stress disorder	Post-traumatic stress disorder
+rs13037326	GCST90570210	40262193	Shigesi N	4e-11	1	MONDO_0005301:multiple sclerosis	Multiple sclerosis (MTAG)
+rs13037326	GCST90026672	34282934	Fan W	6e-06	0	EFO_0011013:vaginal microbiome measurement	Vaginal microbiome presence (c_Actinobacteria)
+rs13037326	GCST012090	33479212	Yao X	2e-12	1	MONDO_0002009:major depressive disorder	Major depressive disorder (MTAG)
+rs13041203	GCST90308759	37340002	Sato G	1e-08	1	MONDO_0018908:non-Hodgkin lymphoma	Non-Hodgkin's lymphoma
+rs13229988	GCST90859957	42097137	Koprulu M	4e-12	1	OBA_2051070:amount of aminopeptidase N in blood	Circulating ANPEP levels
+rs13229988	GCST90011900	33547301	Chen VL	4e-09	1	EFO_0004533:alkaline phosphatase measurement	Serum alkaline phosphatase levels
+rs13230513	GCST90444487	39349817	Park S	3e-17	1	EFO_0000195:metabolic syndrome	Metabolic syndrome
+rs13234969	GCST90480696	39024449	Verma A	4e-11	1	MONDO_0100081:sleep disorder	Feeling unsatisfied or not rested by your night's sleep
+rs13234969	GCST90728576	37612147	Campbell ML	2e-08	1	OBA_2045249:corpus callosum volume	Total corpus callosum volume
+rs13234969	GCST90449001	37985818	Dahl A	1e-15	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (AutoComplete Impute)
+rs13234969	GCST90448999	37985818	Dahl A	1e-12	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (SoftImpute)
+rs13237518	GCST90999840	40903904	Levey D	2e-11	1	EFO_0007011:SSRI use measurement	Selective serotonin reuptake inhibitor use
+rs13237518	GCST90627736	38637617	Nievergelt CM	5e-08	0	MONDO_0005146:post-traumatic stress disorder	Post-traumatic stress disorder
+rs13237518	GCST90627735	38637617	Nievergelt CM	6e-07	0	MONDO_0005146:post-traumatic stress disorder	Post-traumatic stress disorder
+rs13237518	GCST90301303	37198259	Lake J	2e-08	1	MONDO_0004975:Alzheimer disease	Alzheimer's disease
+rs13237518	GCST90399479	37985413	Dalmasso MC	4e-07	0	MONDO_0004975:Alzheimer disease	Alzheimer's disease
+rs13237518	GCST90027158	35379992	Bellenguez C	5e-11	1	MONDO_0004975:Alzheimer disease	Alzheimer's disease
+rs13237518	GCST010555	32541925	Vujkovic M	8e-10	1	MONDO_0005148:type 2 diabetes mellitus	Type 2 diabetes
+rs13237518	GCST010557	32541925	Vujkovic M	2e-13	1	MONDO_0005148:type 2 diabetes mellitus	Type 2 diabetes
+rs1468804	GCST91000488	41208712	Godrich D	7e-11	1	MONDO_0021179:proteostasis deficiencies	Transactive response deoxyribonucleic acid-binding protein 43 kilodalton (TDP-43) proteinopathy
+rs1548884	GCST90090262	35078996	Gudjonsson A	1e-42	1	OBA_VT0005416:blood protein amount	Serum levels of protein TMEM106B
+rs1569723	GCST90627745	41644669	White SL	1e-17	1	MONDO_0005364:Graves disease	Graves' disease
+rs1569723	GCST90469205	39789286	Loya H	9e-17	1	EFO_0801598:Fc receptor-like protein 1 measurement	FCRL1 protein levels
+rs1569723	GCST90315943	38412862	Suhre K	5e-26	1	OBA_2052997:TRAF2/WWP2 protein amount ratio in blood	TRAF2/WWP2 protein level ratio
+rs1569723	GCST90313831	38412862	Suhre K	0	1	OBA_2054220:CD40/VSIR protein amount ratio in blood	CD40/VSIR protein level ratio
+rs1569723	GCST90313830	38412862	Suhre K	0	1	OBA_2054219:CD40/TNFRSF14 protein amount ratio in blood	CD40/TNFRSF14 protein level ratio
+rs1569723	GCST90313827	38412862	Suhre K	2e-101	1	OBA_2054216:CD40LG/TNFSF14 protein amount ratio in blood	CD40LG/TNFSF14 protein level ratio
+rs1569723	GCST90313826	38412862	Suhre K	1e-143	1	OBA_2054215:CD40LG/SERPINE1 protein amount ratio in blood	CD40LG/SERPINE1 protein level ratio
+rs1569723	GCST90313825	38412862	Suhre K	3e-91	1	OBA_2054214:CD40LG/MPIG6B protein amount ratio in blood	CD40LG/MPIG6B protein level ratio
+rs1569723	GCST90313824	38412862	Suhre K	3e-63	1	OBA_2054213:CD40LG/LYN protein amount ratio in blood	CD40LG/LYN protein level ratio
+rs1569723	GCST90313823	38412862	Suhre K	2e-116	1	OBA_2054212:CD40LG/LAT protein amount ratio in blood	CD40LG/LAT protein level ratio
+rs1569723	GCST90313822	38412862	Suhre K	3e-84	1	OBA_2054211:CD40LG/GP6 protein amount ratio in blood	CD40LG/GP6 protein level ratio
+rs1569723	GCST90313821	38412862	Suhre K	9e-76	1	OBA_2054210:CD40LG/FIS1 protein amount ratio in blood	CD40LG/FIS1 protein level ratio
+rs1569723	GCST90313820	38412862	Suhre K	3e-112	1	OBA_2054209:CD40LG/EREG protein amount ratio in blood	CD40LG/EREG protein level ratio
+rs1569723	GCST90313819	38412862	Suhre K	5e-108	1	OBA_2054208:CD40LG/EGF protein amount ratio in blood	CD40LG/EGF protein level ratio
+rs1569723	GCST90313816	38412862	Suhre K	0	1	OBA_2054205:CD40/ITGB5 protein amount ratio in blood	CD40/ITGB5 protein level ratio
+rs1569723	GCST90313815	38412862	Suhre K	0	1	OBA_2054204:CD40/IGSF8 protein amount ratio in blood	CD40/IGSF8 protein level ratio
+rs1569723	GCST90313814	38412862	Suhre K	0	1	OBA_2054203:CD40/GLOD4 protein amount ratio in blood	CD40/GLOD4 protein level ratio
+rs1569723	GCST90313812	38412862	Suhre K	0	1	OBA_2054201:CD40/F11R protein amount ratio in blood	CD40/F11R protein level ratio
+rs1569723	GCST90313811	38412862	Suhre K	0	1	OBA_2054200:CD40/CRELD2 protein amount ratio in blood	CD40/CRELD2 protein level ratio
+rs1569723	GCST90313810	38412862	Suhre K	0	1	OBA_2054199:CD40/CD40LG protein amount ratio in blood	CD40/CD40LG protein level ratio
+rs1569723	GCST90313783	38412862	Suhre K	2e-25	1	OBA_2055296:CD2AP/TRAF2 protein amount ratio in blood	CD2AP/TRAF2 protein level ratio
+rs1569723	GCST90313699	38412862	Suhre K	3e-73	1	OBA_2054709:CCL5/CD40LG protein amount ratio in blood	CCL5/CD40LG protein level ratio
+rs1569723	GCST90313319	38412862	Suhre K	2e-142	1	OBA_2055180:APP/CD40LG protein amount ratio in blood	APP/CD40LG protein level ratio
+rs1569723	GCST90454588	38154582	Wang BR	8e-10	1	MONDO_0004985:bipolar disorder|MONDO_0005011:Crohn disease	Bipolar disorder or Crohn's disease (MTAG)
+rs1569723	GCST90454586	38154582	Wang BR	1e-09	1	MONDO_0004985:bipolar disorder|MONDO_0005265:inflammatory bowel disease	Bipolar disorder or inflammatory bowel disease (MTAG)
+rs1569723	GCST009731	28369058	Folkersen L	2e-121	1	EFO_0010607:tumor necrosis factor, receptor superfamily, member 5 measurement	Blood protein levels in cardiovascular risk
+rs1569723	GCST90018847	34594039	Sakaue S	2e-12	1	MONDO_0005364:Graves disease	Graves' disease
+rs1569723	GCST90018627	34594039	Sakaue S	1e-08	1	MONDO_0005364:Graves disease	Graves' disease
+rs1569723	GCST90013683	32514122	Ishigaki K	4e-09	1	MONDO_0005364:Graves disease	Graves' disease
+rs1569723	GCST006568	30038396	Lee JJ	3e-14	1	EFO_0004875:mathematical ability	Highest math class taken (MTAG)
+rs1569723	GCST006574	30038396	Lee JJ	9e-09	1	EFO_0004875:mathematical ability	Highest math class taken
+rs1569723	GCST004131	28067908	de Lange KM	2e-06	0	MONDO_0005265:inflammatory bowel disease	Inflammatory bowel disease
+rs1569723	GCST004132	28067908	de Lange KM	2e-07	0	MONDO_0005011:Crohn disease	Crohn's disease
+rs1569723	GCST001725	23128233	Jostins L	1e-13	1	MONDO_0005265:inflammatory bowel disease	Inflammatory bowel disease
+rs1569723	GCST001456	22446961	Lee YC	6e-09	1	MONDO_0012727:Kawasaki disease	Kawasaki disease
+rs1763259	GCST90448856	37985223	Archer DB	3e-06	0	EFO_0004874:memory performance	Memory performance (excluding comorbidities)
+rs1763259	GCST90448855	37985223	Archer DB	1e-05	0	EFO_0004874:memory performance	Memory performance
+rs17781288	GCST90480751	39024449	Verma A	1e-13	1	MONDO_0005371:mood disorder	Mood disorders (PheCode 296)
+rs17781288	GCST90480749	39024449	Verma A	1e-13	1	MONDO_0002009:major depressive disorder	Major depressive disorder (PheCode 296.22)
+rs1825714	GCST90448856	37985223	Archer DB	4e-06	0	EFO_0004874:memory performance	Memory performance (excluding comorbidities)
+rs1883832	GCST90860114	42097137	Koprulu M	0	1	EFO_0010586:CD40 measurement	Circulating CD40 levels (id: OID00781_OID20724)
+rs1883832	GCST90859894	42097137	Koprulu M	0	1	EFO_0010586:CD40 measurement	Circulating CD40 levels (id: OID00542_OID20724)
+rs1883832	GCST90016610	33686288	Peyrot WJ	9e-15	1	MONDO_0008383:rheumatoid arthritis|MONDO_0005011:Crohn disease	Crohn's disease vs rheumatoid arthritis (ordinary least squares (OLS))
+rs1883832	GCST90446793	37156999	Liu Z	3e-08	1	MONDO_0005011:Crohn disease	Crohn's disease
+rs1883832	GCST90446792	37156999	Liu Z	1e-13	1	MONDO_0005011:Crohn disease	Crohn's disease
+rs1883832	GCST90292538	37156999	Liu Z	3e-09	1	MONDO_0005265:inflammatory bowel disease	Inflammatory bowel disease
+rs1883832	GCST90274772	37563310	Zhao JH	3e-282	1	EFO_0010586:CD40 measurement	CD40L receptor levels
+rs1883832	GCST90132226	36333501	Ishigaki K	3e-13	1	MONDO_0008383:rheumatoid arthritis|EFO_0007837:anti-citrullinated protein antibody seropositivity|EFO_0007791:rheumatoid factor seropositivity measurement	Rheumatoid arthritis (rheumatoid factor and/or anti-cyclic citrullinated peptide seropositive)
+rs1883832	GCST90132225	36333501	Ishigaki K	1e-17	1	MONDO_0008383:rheumatoid arthritis|EFO_0007837:anti-citrullinated protein antibody seropositivity|EFO_0007791:rheumatoid factor seropositivity measurement	Rheumatoid arthritis (rheumatoid factor and/or anti-cyclic citrullinated peptide seropositive)
+rs1883832	GCST90132224	36333501	Ishigaki K	9e-10	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs1883832	GCST90132223	36333501	Ishigaki K	3e-12	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs1883832	GCST90132222	36333501	Ishigaki K	4e-21	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs1883832	GCST90131901	35835914	Watanabe K	8e-10	1	MONDO_0013600:insomnia	Insomnia
+rs1883832	GCST90131438	35470158	Saevarsdottir S	1e-08	1	EFO_0009459:ACPA-positive rheumatoid arthritis|EFO_0007791:rheumatoid factor seropositivity measurement|MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis (rheumatoid factor and/or anti-cyclic citrullinated peptide seropositive)
+rs1883832	GCST90131437	35470158	Saevarsdottir S	6e-06	0	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs1883832	GCST90001808	32929287	Orru V	3e-118	1	OBA_VT0005416:blood protein amount	CD27 on switched memory B cell
+rs1883832	GCST90001805	32929287	Orru V	2e-87	1	OBA_VT0005416:blood protein amount	CD27 on memory B cell
+rs1883832	GCST90001804	32929287	Orru V	6e-147	1	OBA_VT0005416:blood protein amount	CD27 on IgD- CD38dim B cell
+rs1883832	GCST90001803	32929287	Orru V	4e-08	1	OBA_VT0005416:blood protein amount	CD27 on IgD- CD38+ B cell
+rs1883832	GCST90001802	32929287	Orru V	4e-75	1	OBA_VT0005416:blood protein amount	CD27 on IgD- CD38- B cell
+rs1883832	GCST90001800	32929287	Orru V	3e-83	1	OBA_VT0005416:blood protein amount	CD27 on IgD+ CD24+ B cell
+rs1883832	GCST90001798	32929287	Orru V	8e-120	1	OBA_VT0005416:blood protein amount	CD27 on CD24+ CD27+ B cell
+rs1883832	GCST90001786	32929287	Orru V	3e-19	1	OBA_VT0005416:blood protein amount	CD25 on IgD- CD27- B cell
+rs1883832	GCST90001754	32929287	Orru V	5e-13	1	OBA_VT0005416:blood protein amount	CD20 on IgD- CD27- B cell
+rs1883832	GCST90013534	33310728	Ha E	1e-16	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs1883832	GCST010979	33106546	Johnson TA	2e-13	1	MONDO_0012727:Kawasaki disease	Kawasaki disease
+rs1883832	GCST006048	24532676	Kim K	2e-13	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis (ACPA-positive)
+rs1883832	GCST005537	26974007	Ellinghaus D	4e-12	1	MONDO_0005306:ankylosing spondylitis|MONDO_0005011:Crohn disease|MONDO_0005083:psoriasis|MONDO_0018646:sclerosing cholangitis|MONDO_0005101:ulcerative colitis	Chronic inflammatory diseases (ankylosing spondylitis, Crohn's disease, psoriasis, primary sclerosing cholangitis, ulcerative colitis) (pleiotropy)
+rs1883832	GCST002879	25802187	Jiang DK	3e-15	1	MONDO_0005366:chronic hepatitis B virus infection	Chronic hepatitis B infection
+rs1924817	GCST012464	34002096	Mullins N	4e-08	1	EFO_0009963:bipolar I disorder	Bipolar I disorder
+rs1950829	GCST90624566	36137488	Ding H	2e-12	1	EFO_0007634:major depressive episode|MONDO_0005351:anorexia nervosa|MONDO_0011122:obesity disorder|MONDO_0008114:obsessive-compulsive disorder	Obesity class II and Anorexia nervosa or Major depressive disorder or Obsesive-compulsive disorder
+rs1950829	GCST90058037	34586374	Giannakopoulou O	8e-11	1	MONDO_0002009:major depressive disorder	Depression
+rs1950829	GCST90085697	34634379	Mei L	3e-08	1	HP_0000739:Anxiety|MONDO_0002009:major depressive disorder|EFO_0010098:stress-related disorder	Major depressive disorder or stress-related disorder
+rs1950829	GCST90085695	34634379	Mei L	8e-09	1	MONDO_0002009:major depressive disorder	Major depressive disorder
+rs1950829	GCST90020227	34045744	Levey DF	3e-16	1	MONDO_0002009:major depressive disorder	Major depressive disorder
+rs1950829	GCST012090	33479212	Yao X	1e-11	1	MONDO_0002009:major depressive disorder	Major depressive disorder (MTAG)
+rs1950829	GCST009600	31835028	Cross-Disorder Group of the Psychiatric Genomics Consortium	2e-08	1	MONDO_0005351:anorexia nervosa|MONDO_0007743:attention deficit-hyperactivity disorder|MONDO_0005258:autism spectrum disorder|MONDO_0004985:bipolar disorder|MONDO_0008114:obsessive-compulsive disorder|MONDO_0005090:schizophrenia|MONDO_0007661:Tourette syndrome|MONDO_0002009:major depressive disorder	Anorexia nervosa, attention-deficit/hyperactivity disorder, autism spectrum disorder, bipolar disorder, major depression, obsessive-compulsive disorder, schizophrenia, or Tourette syndrome (pleiotropy)
+rs1950835	GCST007338	30643256	Baselmans BML	4e-08	1	EFO_0007869:wellbeing measurement	Positive affect
+rs1950835	GCST007341	30643256	Baselmans BML	2e-08	1	EFO_0007869:wellbeing measurement	Well-being spectrum (multivariate analysis)
+rs1990620	GCST90018942	34594039	Sakaue S	4e-09	1	EFO_0004533:alkaline phosphatase measurement	Serum alkaline phosphatase levels
+rs1990621	GCST90565840	40374629	Schoeler T	4e-09	1	EFO_0009098:cognitive domain measurement	Number of puzzles correctly solved (baseline)
+rs1990622	GCST90455657	40195560	Lee DSM	7e-10	1	MONDO_0005252:heart failure	Heart failure
+rs1990622	GCST90239652	34887591	Graham SE	2e-11	1	EFO_0004612:high density lipoprotein cholesterol measurement	High density lipoprotein cholesterol levels
+rs1990622	GCST008795	28330615	Rhinn H	3e-23	1	EFO_0022597:aging|OBA_2045210:brain attribute	Differential aging in older adults (frontal cortex)
+rs1990622	GCST008800	28330615	Rhinn H	2e-19	1	EFO_0022597:aging|OBA_2045210:brain attribute	Differential aging (frontal cortex)
+rs1995970	GCST90246632	34648354	Pietzner M	0	1	EFO_0802310:beta-1,3-glucosyltransferase measurement	Beta-1,3-glucosyltransferase levels
+rs1995970	GCST90089173	35078996	Gudjonsson A	2e-32	1	OBA_VT0005416:blood protein amount	Serum levels of protein B3GLCT
+rs2024568	GCST90277988	37085903	Alemany S	2e-10	1	MONDO_0005052:irritable bowel syndrome	Irritable bowel syndrome (MTAG)
+rs2024568	GCST006442	30038396	Lee JJ	2e-09	1	EFO_0004784:self reported educational attainment	Educational attainment (years of education)
+rs2024568	GCST006570	30038396	Lee JJ	4e-09	1	EFO_0008354:cognitive function measurement	Cognitive performance (MTAG)
+rs2024568	GCST006571	30038396	Lee JJ	6e-13	1	EFO_0004784:self reported educational attainment	Educational attainment (MTAG)
+rs2043539	GCST90856808	39379761	Shade LMP	6e-11	1	EFO_0920145:limbic-predominant age-related TDP-43 encephalopathy neuropathologic change	Limbic-predominant age-related TDP-43 encephalopathy neuropathologic change (LATE-NC)
+rs2043539	GCST90310232	37390107	Baltramonaityte V	1e-08	1	MONDO_0005010:coronary artery disorder|MONDO_0005148:type 2 diabetes mellitus|MONDO_0002009:major depressive disorder	Psycho-cardiometabolic multimorbidity (multivariate analysis)
+rs2043539	GCST90239706	34924174	Mitchell BL	3e-16	1	MONDO_0002009:major depressive disorder	Depression
+rs2043539	GCST90094831	35585065	May-Wilson S	2e-08	1	EFO_0010155:taste liking measurement	F-sauces liking (derived food-liking factor)
+rs2043539	GCST90094785	35585065	May-Wilson S	2e-08	1	EFO_0010155:taste liking measurement	F-highly palatable foods liking (derived food-liking factor)
+rs2043539	GCST90094754	35585065	May-Wilson S	1e-09	1	EFO_0010155:taste liking measurement	F-dessert liking (derived food-liking factor)
+rs2043539	GCST007342	30718901	Howard DM	8e-24	1	MONDO_0002009:major depressive disorder	Depression
+rs2103928	GCST90468093	39789286	Loya H	3e-17	1	EFO_0007990:neutrophil percentage of leukocytes	Neutrophill percentage (UKB data field 30200)
+rs2103928	GCST90468083	39789286	Loya H	1e-28	1	EFO_0007993:lymphocyte percentage of leukocytes	Lymphocyte percentage (UKB data field 30180)
+rs2121708	GCST90277988	37085903	Alemany S	8e-10	1	MONDO_0005052:irritable bowel syndrome	Irritable bowel syndrome (MTAG)
+rs2224234	GCST004627	27863252	Astle WJ	5e-15	1	EFO_0004587:lymphocyte count	Lymphocyte count
+rs2296483	GCST90624563	36137488	Ding H	7e-10	1	MONDO_0007743:attention deficit-hyperactivity disorder|EFO_0007634:major depressive episode|MONDO_0011122:obesity disorder|MONDO_0008114:obsessive-compulsive disorder	Obesity class II and Attention deficit hyperactivity disorder or Major depressive disorder or Obsesive-compulsive disorder
+rs2296483	GCST007340	30643256	Baselmans BML	1e-12	1	EFO_0007006:depressive symptom measurement	Depressive symptoms
+rs2296483	GCST007338	30643256	Baselmans BML	6e-09	1	EFO_0007869:wellbeing measurement	Positive affect
+rs2403203	GCST90841193	42009823	Cheng FF	2e-10	1	MONDO_0004892:refractive error	Refractive error
+rs2425752	GCST90726344	41233554	Shorter JR	2e-08	1	MONDO_0002009:major depressive disorder	Major depressive disorder
+rs2425752	GCST90451690	39294497	Friligkou E	3e-08	1	MONDO_0005618:anxiety disorder	Anxiety disorder
+rs2425752	GCST90270074	37365406	Hindley G	1e-08	1	EFO_0007660:neuroticism measurement|EFO_0008354:cognitive function measurement	Personality traits or cognitive traits (multivariate analysis)
+rs2425752	GCST90026672	34282934	Fan W	6e-06	0	EFO_0011013:vaginal microbiome measurement	Vaginal microbiome presence (c_Actinobacteria)
+rs2425752	GCST008718	31407831	Din L	1e-07	0	MONDO_0018906:follicular lymphoma|MONDO_0005301:multiple sclerosis	Follicular lymphoma or multiple sclerosis
+rs2425752	GCST008723	31407831	Din L	1e-07	0	MONDO_0017604:marginal zone lymphoma|MONDO_0005301:multiple sclerosis	Marginal zone lymphoma or multiple sclerosis
+rs2425752	GCST008722	31407831	Din L	5e-09	1	MONDO_0018905:diffuse large B-cell lymphoma|MONDO_0005301:multiple sclerosis	Diffuse large B-cell lymphoma or multiple sclerosis
+rs2425752	GCST007084	30595370	Kichaev G	2e-09	1	EFO_0007660:neuroticism measurement	Neuroticism
+rs2425752	GCST007062	30194254	Sud A	2e-08	1	MONDO_0004952:Hodgkins lymphoma	Hodgkin's lymphoma
+rs2425752	GCST006476	29942085	Nagel M	5e-13	1	EFO_0007660:neuroticism measurement	Neuroticism
+rs2425752	GCST001198	21833088	Sawcer S	5e-10	1	MONDO_0005301:multiple sclerosis	Multiple sclerosis
+rs28483070	GCST90480702	39024449	Verma A	5e-12	1	EFO_0009282:sodium measurement	sodium (maximum, inv-norm transformed)
+rs28538732	GCST90448856	37985223	Archer DB	4e-06	0	EFO_0004874:memory performance	Memory performance (excluding comorbidities)
+rs28538732	GCST90448855	37985223	Archer DB	1e-05	0	EFO_0004874:memory performance	Memory performance
+rs2868764	GCST90245848	36224396	Yengo L	1e-37	1	OBA_VT0001253:body height	Height
+rs2868764	GCST90243985	36477530	Saunders GRB	8e-16	1	EFO_0005670:smoking initiation	Smoking initiation
+rs2868764	GCST90026672	34282934	Fan W	1e-05	0	EFO_0011013:vaginal microbiome measurement	Vaginal microbiome presence (c_Actinobacteria)
+rs2896489	GCST90841196	42009823	Cheng FF	1e-10	1	MONDO_0004892:refractive error	Refractive error
+rs3092502	GCST90444487	39349817	Park S	3e-10	1	EFO_0000195:metabolic syndrome	Metabolic syndrome
+rs3173615	GCST90255621	36581621	Huang J	2e-10	1	EFO_0004340:body mass index	Body mass index
+rs3173615	GCST006611	30275531	Klarin D	2e-09	1	EFO_0004612:high density lipoprotein cholesterol measurement	HDL cholesterol
+rs3173615	GCST006613	30275531	Klarin D	7e-09	1	EFO_0004530:triglyceride measurement	Triglycerides
+rs34217772	GCST010002	32231278	Hysi PG	1e-39	1	HP_0000539:Abnormality of refraction	Refractive error
+rs34217772	GCST003997	27182965	Pickrell JK	2e-16	1	HP_0000545:Myopia	Myopia
+rs34512536	GCST90832185	41238566	Luben RN	2e-13	1	MONDO_0001868:primary angle-closure glaucoma	Primary angle-closure glaucoma (MTAG)
+rs35175715	GCST90502554	40545721	Sun Y	3e-09	1	EFO_0022302:polyunsaturated fatty acids to monounsaturated fatty acids ratio	Polyunsaturated fatty acids to monounsaturated fatty acids ratio
+rs35175715	GCST90502372	40545721	Sun Y	1e-09	1	OBA_VT0010046:fatty acid amount	Monounsaturated fatty acids to total fatty acids percentage
+rs35175715	GCST90269734	36764567	Davyson E	7e-21	1	EFO_0022279:free cholesterol to total lipids in large HDL percentage	Free cholesterol to total lipids in large HDL percentage (UKB data field 23637)
+rs35175715	GCST90269653	36764567	Davyson E	1e-19	1	EFO_0022273:free cholesterol in very large HDL measurement	Free cholesterol in very large HDL (UKB data field 23556)
+rs36024104	GCST006291	29808027	Tedja MS	1e-19	1	HP_0000545:Myopia|MONDO_0004892:refractive error|EFO_0004847:age at onset	Spherical equivalent or myopia (age of diagnosis)
+rs36024104	GCST006290	29808027	Tedja MS	8e-17	1	HP_0000545:Myopia|EFO_0004847:age at onset	Myopia (age of diagnosis)
+rs3746821	GCST90470955	39789286	Loya H	1e-14	1	OBA_2051177:amount of TNF receptor-associated factor 2 in blood	TRAF2 protein levels
+rs3807865	GCST90480718	39024449	Verma A	2e-12	1	EFO_0004530:triglyceride measurement	triglyceride (mean, inv-norm transformed)
+rs3807865	GCST90480717	39024449	Verma A	5e-13	1	EFO_0004530:triglyceride measurement	triglyceride (maximum, inv-norm transformed)
+rs3807865	GCST90860335	42097137	Koprulu M	3e-13	1	OBA_2051072:amount of sialomucin core protein 24 in blood	Circulating CD164 levels
+rs3807865	GCST90018944	34594039	Sakaue S	9e-11	1	EFO_0004736:aspartate aminotransferase measurement	Aspartate aminotransferase levels
+rs3807865	GCST012090	33479212	Yao X	9e-12	1	MONDO_0002009:major depressive disorder	Major depressive disorder (MTAG)
+rs3807865	GCST005902	29662059	Howard DM	7e-12	1	MONDO_0002009:major depressive disorder	Depression (broad)
+rs3807866	GCST90309338	38965376	Carey CE	4e-09	1	EFO_0007795:anxiety disorder measurement|EFO_0007006:depressive symptom measurement	Clinical anxiety and depression (confirmatory factor analysis Factor 3)
+rs3807866	GCST90449009	37985818	Dahl A	6e-18	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs3807866	GCST90449008	37985818	Dahl A	2e-16	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs3807866	GCST90449007	37985818	Dahl A	3e-15	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs3807866	GCST90449004	37985818	Dahl A	9e-13	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs3807866	GCST90449002	37985818	Dahl A	2e-15	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (AutoComplete Impute and observed)
+rs3807866	GCST90449000	37985818	Dahl A	6e-14	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (SoftImpute and observed)
+rs3807866	GCST90281043	36750733	Silveira PP	3e-11	1	MONDO_0002009:major depressive disorder	Depression (broad)
+rs3807866	GCST90270074	37365406	Hindley G	1e-13	1	EFO_0007660:neuroticism measurement|EFO_0008354:cognitive function measurement	Personality traits or cognitive traits (multivariate analysis)
+rs3807866	GCST009979	31969693	Coleman JRI	1e-07	0	MONDO_0002009:major depressive disorder	Major depressive disorder
+rs3807866	GCST010011	32231276	Cai N	5e-13	1	MONDO_0002009:major depressive disorder	Help-seeking from a GP
+rs3807866	GCST009575	31748690	Purves KL	5e-08	0	MONDO_0005618:anxiety disorder	Lifetime anxiety disorder
+rs3823612	GCST010647	32606422	Wu Y	5e-11	1	EFO_0007006:depressive symptom measurement	Depressive symptoms
+rs3823612	GCST010642	32606422	Wu Y	5e-11	1	EFO_0007006:depressive symptom measurement	Depressive symptoms (MTAG)
+rs3823612	GCST006477	29942085	Nagel M	5e-11	1	MONDO_0002009:major depressive disorder	Depression
+rs3827066	GCST90475986	39024449	Verma A	7e-12	1	MONDO_0003718:occlusion precerebral artery	Occlusion and stenosis of precerebral arteries (PheCode 433.1)
+rs3827066	GCST90475936	39024449	Verma A	5e-16	1	MONDO_0021661:coronary atherosclerosis	Coronary atherosclerosis (PheCode 411.4)
+rs3827066	GCST90480206	39024449	Verma A	5e-16	1	EFO_0009659:aneurysm	Other aneurysm (PheCode 442)
+rs3827066	GCST90480203	39024449	Verma A	2e-17	1	MONDO_0005160:aortic aneurysm	Aortic aneurysm (PheCode 442.1)
+rs3827066	GCST90432152	37845353	Roychowdhury T	1e-48	1	MONDO_0005350:abdominal aortic aneurysm	Abdominal aortic aneurysm
+rs3827066	GCST005195	29212778	van der Harst P	4e-09	1	MONDO_0005010:coronary artery disorder	Coronary artery disease
+rs3827066	GCST005196	29212778	van der Harst P	3e-09	1	MONDO_0005010:coronary artery disorder	Coronary artery disease
+rs4239702	GCST90944165	42054495	Western D	1e-74	1	EFO_0010586:CD40 measurement	Cerebrospinal fluid protein CD40 levels
+rs4239702	GCST90860194	42097137	Koprulu M	5e-15	1	OBA_2051177:amount of TNF receptor-associated factor 2 in blood	Circulating TRAF2 levels
+rs4239702	GCST90470920	39789286	Loya H	2e-14	1	OBA_2050216:tumor necrosis factor ligand superfamily member 13B amount	TNFSF13B protein levels
+rs4239702	GCST90248232	34648354	Pietzner M	2e-13	1	EFO_0008210:low affinity immunoglobulin epsilon Fc receptor measurement	Low affinity immunoglobulin epsilon Fc receptor levels
+rs4239702	GCST90001401	32929287	Orru V	2e-27	1	EFO_0004587:lymphocyte count	IgD- CD27- B cell Absolute Count
+rs4239702	GCST90000451	32641083	Hillary RF	7e-15	1	EFO_0010586:CD40 measurement	CD40 levels
+rs4239702	GCST006959	30423114	Laufer VA	3e-14	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs4239702	GCST006959	30423114	Laufer VA	4e-14	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs4239702	GCST002318	24390342	Okada Y	1e-16	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs4239702	GCST002318	24390342	Okada Y	4e-18	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs4444269	GCST90131901	35835914	Watanabe K	9e-16	1	MONDO_0013600:insomnia	Insomnia
+rs4455229	GCST90179147	36376304	Koskeridis F	4e-10	1	EFO_0004612:high density lipoprotein cholesterol measurement	High-density lipoprotein levels (MTAG)
+rs4464019	GCST90267280	37106081	Schoeler T	4e-08	1	EFO_0004784:self reported educational attainment	Age when finished full-time education (standard GWA)
+rs4578918	GCST90998902	42521668	Bright U	4e-09	1	MONDO_0005546:fibromyalgia	Fibromyalgia (MTAG)
+rs4578918	GCST90559230	40050429	Roselli C	4e-08	1	MONDO_0004981:atrial fibrillation	Atrial fibrillation
+rs4578918	GCST90624412	40645996	Yuan S	9e-09	1	MONDO_0004981:atrial fibrillation	Atrial fibrillation
+rs4578918	GCST90624411	40645996	Yuan S	8e-09	1	MONDO_0004981:atrial fibrillation	Atrial fibrillation
+rs4578918	GCST90328131	38177345	Meng X	1e-08	1	MONDO_0002009:major depressive disorder	Major depressive disorder (broad)
+rs4578918	GCST90244554	36207451	Gaddis N	1e-05	0	MONDO_0005530:opiate dependence	Opioid addiction
+rs4578918	GCST006940	29500382	Nagel M	1e-10	1	EFO_0007660:neuroticism measurement	Neurociticism
+rs4578918	GCST006475	29942085	Nagel M	1e-11	1	MONDO_0005371:mood disorder|MONDO_0002009:major depressive disorder	Depressed affect
+rs4578918	GCST006944	29500382	Nagel M	1e-09	1	EFO_0008475:mood instability measurement	Experiencing mood swings
+rs4719302	GCST90243985	36477530	Saunders GRB	3e-11	1	EFO_0005670:smoking initiation	Smoking initiation
+rs4719302	GCST90243968	36477530	Saunders GRB	6e-10	1	EFO_0005670:smoking initiation	Smoking initiation
+rs4721057	GCST010416	31926635	Coleman JRI	7e-11	1	MONDO_0004985:bipolar disorder|MONDO_0002009:major depressive disorder	Bipolar disorder or major depressive disorder
+rs4721058	GCST91000487	41208712	Godrich D	2e-15	1	MONDO_0005544:hippocampal sclerosis of aging	Hippocampal sclerosis
+rs4721058	GCST90095484	34859065	Zhang F	2e-09	1	MONDO_0002009:major depressive disorder|MONDO_0005098:stroke disorder	Major depressive disorder or stroke (pleiotropy)
+rs4721059	GCST90492734	38374256	Suzuki K	3e-09	1	MONDO_0005148:type 2 diabetes mellitus	Type 2 diabetes
+rs4721060	GCST90239649	34887591	Graham SE	3e-15	1	EFO_0004612:high density lipoprotein cholesterol measurement	High density lipoprotein cholesterol levels
+rs4721061	GCST90860464	42097137	Koprulu M	7e-27	1	OBA_2052086:amount of dipeptidyl peptidase 4 (human) in blood	Circulating DPP4 levels
+rs4721061	GCST90131901	35835914	Watanabe K	2e-12	1	MONDO_0013600:insomnia	Insomnia
+rs4721064	GCST90728575	37612147	Campbell ML	5e-08	0	OBA_2045249:corpus callosum volume	Corpus callosum posterior subregion volume
+rs4721064	GCST90103931	35181757	Wendt FR	2e-09	1	MONDO_0005146:post-traumatic stress disorder	Post-traumatic stress disorder (phenotype risk score)
+rs4810485	GCST000679	20453842	Stahl EA	3e-09	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs4810485	GCST90277765	38565889	Kalnapenkis A	6e-16	1	EFO_0010607:tumor necrosis factor, receptor superfamily, member 5 measurement	CD40 protein levels
+rs4810485	GCST90274884	28915241	Ahsan M	5e-19	1	EFO_0010586:CD40 measurement	CD40 levels
+rs4810485	GCST90001806	32929287	Orru V	6e-78	1	OBA_VT0005416:blood protein amount	CD27 on unswitched memory B cell
+rs4810485	GCST90001433	32929287	Orru V	5e-33	1	EFO_0004587:lymphocyte count	IgD- CD27- B cell %lymphocyte
+rs4810485	GCST90001399	32929287	Orru V	7e-50	1	EFO_0004587:lymphocyte count	IgD- CD27- B cell %B cell
+rs4810485	GCST90012065	33067605	Folkersen L	0	1	EFO_0010607:tumor necrosis factor, receptor superfamily, member 5 measurement	Tumor necrosis factor receptor superfamily member 5 levels
+rs4810485	GCST005752	28714469	Langefeld CD	1e-08	1	MONDO_0007915:systemic lupus erythematosus	Systemic lupus erythematosus
+rs4810485	GCST005531	24076602	Beecham AH	8e-16	1	MONDO_0005301:multiple sclerosis	Multiple sclerosis
+rs4810485	GCST005568	23143596	Eyre S	9e-11	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis (ACPA-positive)
+rs4810485	GCST005569	23143596	Eyre S	2e-07	0	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs4810485	GCST000232	18794853	Raychaudhuri S	8e-09	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis
+rs4813002	GCST90860114	42097137	Koprulu M	2e-296	1	EFO_0010586:CD40 measurement	Circulating CD40 levels (id: OID00781_OID20724)
+rs4813002	GCST90859894	42097137	Koprulu M	0	1	EFO_0010586:CD40 measurement	Circulating CD40 levels (id: OID00542_OID20724)
+rs4813003	GCST001455	22446962	Onouchi Y	5e-08	0	MONDO_0012727:Kawasaki disease	Kawasaki disease
+rs4900589	GCST90131903	35835914	Watanabe K	8e-11	1	MONDO_0013600:insomnia	Insomnia
+rs4906274	GCST90627736	38637617	Nievergelt CM	3e-08	1	MONDO_0005146:post-traumatic stress disorder	Post-traumatic stress disorder
+rs4906349	GCST90328131	38177345	Meng X	4e-16	1	MONDO_0002009:major depressive disorder	Major depressive disorder (broad)
+rs4906349	GCST012088	33479212	Yao X	3e-08	1	MONDO_0007743:attention deficit-hyperactivity disorder|MONDO_0005258:autism spectrum disorder|MONDO_0004985:bipolar disorder|MONDO_0002009:major depressive disorder|MONDO_0005090:schizophrenia	Neuropsychiatric disorders
+rs4906349	GCST005902	29662059	Howard DM	5e-07	0	MONDO_0002009:major depressive disorder	Depression (broad)
+rs4936277	GCST012354	33859377	Thorp JG	2e-07	0	EFO_0009863:anxiety measurement	Anxiety
+rs4936277	GCST008259	30940813	Kranzler HR	1e-13	1	MONDO_0007079:alcohol dependence|EFO_0009458:alcohol use disorder measurement	Alcohol use disorder
+rs4936277	GCST008259	30940813	Kranzler HR	3e-11	1	MONDO_0007079:alcohol dependence|EFO_0009458:alcohol use disorder measurement	Alcohol use disorder
+rs4936277	GCST007709	30867560	Hill WD	3e-12	1	EFO_0007660:neuroticism measurement	General factor of neuroticism
+rs4936277	GCST007340	30643256	Baselmans BML	2e-09	1	EFO_0007006:depressive symptom measurement	Depressive symptoms
+rs4936277	GCST007339	30643256	Baselmans BML	9e-10	1	EFO_0007660:neuroticism measurement	Neuroticism
+rs4936277	GCST006571	30038396	Lee JJ	7e-12	1	EFO_0004784:self reported educational attainment	Educational attainment (MTAG)
+rs4938044	GCST90859695	42097137	Koprulu M	0	1	OBA_2052820:amount of transmembrane protease serine 5 (human) in blood	Circulating TMPRSS5 levels
+rs5011432	GCST005904	29662059	Howard DM	2e-08	1	MONDO_0002009:major depressive disorder	Major depressive disorder (probable)
+rs5011434	GCST90249753	34648354	Pietzner M	6e-59	1	EFO_0004747:protein measurement	Transmembrane protein 106B levels
+rs5011436	GCST90662897	40436827	Jee YH	9e-14	1	EFO_0004736:aspartate aminotransferase measurement	Aspartate aminotransferase levels
+rs5011436	GCST90044699	34493870	Wightman DP	3e-09	1	EFO_1001870:late-onset Alzheimer's disease	Late-onset Alzheimer's disease
+rs5011438	GCST90704648	42237039	EADB	5e-06	0	MONDO_0004975:Alzheimer disease	Alzheimer's disease
+rs5011438	GCST90704647	42237039	EADB	3e-13	1	MONDO_0004975:Alzheimer disease|MONDO_0001627:dementia	Alzheimer's disease or related dementias
+rs5011438	GCST90449006	37985818	Dahl A	4e-09	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (MTAG)
+rs5011439	GCST90704648	42237039	EADB	3e-06	0	MONDO_0004975:Alzheimer disease	Alzheimer's disease
+rs5011439	GCST90704647	42237039	EADB	3e-13	1	MONDO_0004975:Alzheimer disease|MONDO_0001627:dementia	Alzheimer's disease or related dementias
+rs5011439	GCST90704646	42237039	EADB	1e-13	1	MONDO_0001627:dementia|MONDO_0004975:Alzheimer disease|EFO_0009268:family history of Alzheimer’s disease	Alzheimer's disease, proxy Alzheimer's disease or related dementias
+rs5011439	GCST90239664	34887591	Graham SE	4e-08	1	EFO_0004530:triglyceride measurement	Triglyceride levels
+rs5011439	GCST90095131	34910505	van der Meer D	1e-09	1	EFO_0004840:cortical thickness	Vertex-wise cortical thickness
+rs5011439	GCST90091061	34560273	Shadrin AA	5e-11	1	EFO_0004840:cortical thickness	Cortical thickness
+rs57521303	GCST90085815	34469753	Kachuri L	8e-18	1	EFO_0004587:lymphocyte count	Lymphocyte count
+rs58749629	GCST90470262	39789286	Loya H	5e-65	1	OBA_2050826:amount of phospholipid transfer protein in blood	PLTP protein levels
+rs58749629	GCST003877	27899403	Jones GT	2e-17	1	MONDO_0005350:abdominal aortic aneurysm	Abdominal aortic aneurysm
+rs6017733	GCST90243968	36477530	Saunders GRB	2e-13	1	EFO_0005670:smoking initiation	Smoking initiation
+rs6017734	GCST90468073	39789286	Loya H	3e-14	1	EFO_0004348:hematocrit	Haematocrit percentage (UKB data field 30030)
+rs6032660	GCST90860092	42097137	Koprulu M	5e-54	1	OBA_2052305:amount of CD40 ligand (human) in blood	Circulating CD40LG levels (id: OID00756_OID20616)
+rs6032660	GCST90859744	42097137	Koprulu M	2e-63	1	OBA_2052305:amount of CD40 ligand (human) in blood	Circulating CD40LG levels (id: OID00382_OID20616)
+rs6032660	GCST90627736	38637617	Nievergelt CM	9e-09	1	MONDO_0005146:post-traumatic stress disorder	Post-traumatic stress disorder
+rs6032660	GCST90627735	38637617	Nievergelt CM	1e-08	1	MONDO_0005146:post-traumatic stress disorder	Post-traumatic stress disorder
+rs6032660	GCST90468632	39789286	Loya H	1e-55	1	EFO_0004790:CD40 ligand measurement	CD40LG protein levels
+rs6032660	GCST90001432	32929287	Orru V	7e-09	1	EFO_0004587:lymphocyte count	Unswitched memory B cell %lymphocyte
+rs6032662	GCST91000613	42706309	Zeng L	2e-14	1	MONDO_0005301:multiple sclerosis	Multiple sclerosis
+rs6032662	GCST009597	31604244	International Multiple Sclerosis Genetics Consortium	5e-19	1	MONDO_0005301:multiple sclerosis	Multiple sclerosis
+rs6032662	GCST005568	23143596	Eyre S	1e-09	1	MONDO_0008383:rheumatoid arthritis	Rheumatoid arthritis (ACPA-positive)
+rs6032664	GCST91000630	42706308	Fujimoto R	3e-18	1	MONDO_0005301:multiple sclerosis	Multiple sclerosis
+rs6032664	GCST90860062	42097137	Koprulu M	5e-17	1	OBA_2050948:amount of T-cell leukemia/lymphoma protein 1A in blood	Circulating TCL1A levels
+rs6032664	GCST005014	28928442	Tian C	7e-12	1	EFO_0007924:tonsillectomy risk measurement	Tonsillectomy
+rs6032664	GCST003995	27182965	Pickrell JK	7e-12	1	EFO_0007924:tonsillectomy risk measurement	Tonsillectomy
+rs6065926	GCST90627744	41644669	White SL	9e-11	1	MONDO_0005364:Graves disease	Graves' disease
+rs6065926	GCST90859962	42097137	Koprulu M	3e-16	1	OBA_2052722:amount of tumor necrosis factor ligand superfamily member 13B (human) in blood	Circulating TNFSF13B levels
+rs6065926	GCST90860667	42097137	Koprulu M	1e-41	1	OBA_2052561:amount of low affinity immunoglobulin epsilon Fc receptor (human) in blood	Circulating FCER2 levels
+rs6065926	GCST90860334	42097137	Koprulu M	4e-17	1	OBA_2052564:amount of Fc receptor-like protein 1 (human) in blood	Circulating FCRL1 levels
+rs6065926	GCST90470817	39789286	Loya H	1e-16	1	OBA_2050948:amount of T-cell leukemia/lymphoma protein 1A in blood	TCL1A protein levels
+rs6065926	GCST90469199	39789286	Loya H	1e-41	1	EFO_0008210:low affinity immunoglobulin epsilon Fc receptor measurement	FCER2 protein levels
+rs6065926	GCST90468610	39789286	Loya H	6e-28	1	OBA_2045350:amount of B-cell receptor CD22	CD22 protein levels
+rs6065926	GCST90085714	35264221	Caron B	1e-10	1	EFO_0010586:CD40 measurement	CD40 plasma levels
+rs6065926	GCST90128471	35396580	Trubetskoy V	2e-06	0	MONDO_0005090:schizophrenia	Schizophrenia
+rs6065926	GCST90132190	35545683	Sorosina M	9e-09	1	MONDO_0005301:multiple sclerosis	Multiple sclerosis
+rs6074013	GCST90828018	39091897	Farashi S	8e-20	1	EFO_0022298:phospholipids in very large HDL measurement	Phospholipids in very large HDL
+rs6074013	GCST90828016	39091897	Farashi S	5e-20	1	EFO_0022312:total lipids in very large HDL measurement	Total lipids in very large HDL
+rs6074013	GCST90828012	39091897	Farashi S	1e-21	1	EFO_0022273:free cholesterol in very large HDL measurement	Free cholesterol in very large HDL
+rs6074013	GCST90828007	39091897	Farashi S	1e-20	1	EFO_0022229:cholesterol in very large HDL measurement	Cholesterol in very large HDL
+rs6074013	GCST90269726	36764567	Davyson E	3e-13	1	EFO_0020946:Phospholipids:total lipids ratio	Phospholipids to total lipids in very large HDL percentage (UKB data field 23629)
+rs6074013	GCST90269660	36764567	Davyson E	4e-15	1	EFO_0022157:free cholesterol in large HDL measurement	Free cholesterol in large HDL (UKB data field 23563)
+rs6074013	GCST90269652	36764567	Davyson E	5e-19	1	EFO_0010351:cholesteryl ester measurement	Cholesteryl esters in very large HDL (UKB data field 23555)
+rs6074013	GCST90269651	36764567	Davyson E	2e-19	1	EFO_0022229:cholesterol in very large HDL measurement	Cholesterol in very large HDL (UKB data field 23554)
+rs6074013	GCST90269650	36764567	Davyson E	3e-18	1	EFO_0022298:phospholipids in very large HDL measurement	Phospholipids in very large HDL (UKB data field 23553)
+rs6074013	GCST90269649	36764567	Davyson E	1e-18	1	EFO_0022312:total lipids in very large HDL measurement	Total lipids in very large HDL (UKB data field 23552)
+rs6074013	GCST90269648	36764567	Davyson E	5e-17	1	EFO_0004612:high density lipoprotein cholesterol measurement	Concentration of very large HDL particles (UKB data field 23551)
+rs6074013	GCST90269530	36764567	Davyson E	8e-16	1	OBA_2050115:HDL particle size	Average diameter for HDL particles (UKB data field 23433)
+rs6074013	GCST006475	29942085	Nagel M	1e-09	1	MONDO_0005371:mood disorder|MONDO_0002009:major depressive disorder	Depressed affect
+rs6074022	GCST91000632	42706308	Fujimoto R	2e-19	1	MONDO_0005301:multiple sclerosis	Multiple sclerosis
+rs6074022	GCST90662895	40436827	Jee YH	9e-16	1	EFO_0004574:total cholesterol measurement	Total cholesterol levels
+rs6074022	GCST90662892	40436827	Jee YH	4e-13	1	EFO_0004611:low density lipoprotein cholesterol measurement	Low-density lipoprotein levels
+rs6074022	GCST003044	26192919	Liu JZ	3e-12	1	MONDO_0005011:Crohn disease	Crohn's disease
+rs6074022	GCST003043	26192919	Liu JZ	8e-11	1	MONDO_0005265:inflammatory bowel disease	Inflammatory bowel disease
+rs6074022	GCST001341	22190364	Patsopoulos NA	5e-06	0	MONDO_0005301:multiple sclerosis	Multiple sclerosis
+rs6074022	GCST000425	19525955	Bahlo M	1e-07	0	MONDO_0005301:multiple sclerosis	Multiple sclerosis
+rs6104456	GCST90243985	36477530	Saunders GRB	6e-16	1	EFO_0005670:smoking initiation	Smoking initiation
+rs6131010	GCST90319327	37464041	Als TD	2e-13	1	MONDO_0002009:major depressive disorder	Depression
+rs6131010	GCST90281043	36750733	Silveira PP	9e-07	0	MONDO_0002009:major depressive disorder	Depression (broad)
+rs6131010	GCST90026672	34282934	Fan W	2e-06	0	EFO_0011013:vaginal microbiome measurement	Vaginal microbiome presence (c_Actinobacteria)
+rs6131010	GCST90105038	35361970	Okbay A	6e-10	1	EFO_0011015:educational attainment	Educational attainment
+rs6131010	GCST90018860	34594039	Sakaue S	4e-08	1	MONDO_0004425:hyperthyroidism	Hyperthyroidism
+rs6131010	GCST007341	30643256	Baselmans BML	1e-11	1	EFO_0007869:wellbeing measurement	Well-being spectrum (multivariate analysis)
+rs6131010	GCST005902	29662059	Howard DM	7e-08	0	MONDO_0002009:major depressive disorder	Depression (broad)
+rs61687445	GCST90704954	41057643	Lai D	1e-27	1	MONDO_0002494:substance-related disorder	Substance use disorder
+rs61687445	GCST90704952	41057643	Lai D	3e-27	1	MONDO_0002494:substance-related disorder	Substance use disorder
+rs61687445	GCST90301660	37282553	Kember RL	1e-11	1	EFO_0009458:alcohol use disorder measurement	Alcohol use disorder
+rs61687445	GCST90301659	37282553	Kember RL	5e-16	1	EFO_0009458:alcohol use disorder measurement	Alcohol use disorder
+rs61687445	GCST007341	30643256	Baselmans BML	2e-13	1	EFO_0007869:wellbeing measurement	Well-being spectrum (multivariate analysis)
+rs61687445	GCST006476	29942085	Nagel M	2e-13	1	EFO_0007660:neuroticism measurement	Neuroticism
+rs61687445	GCST006475	29942085	Nagel M	4e-10	1	MONDO_0005371:mood disorder|MONDO_0002009:major depressive disorder	Depressed affect
+rs61990288	GCST90328131	38177345	Meng X	6e-18	1	MONDO_0002009:major depressive disorder	Major depressive disorder (broad)
+rs61990288	GCST90239706	34924174	Mitchell BL	3e-14	1	MONDO_0002009:major depressive disorder	Depression
+rs61990288	GCST010416	31926635	Coleman JRI	2e-10	1	MONDO_0004985:bipolar disorder|MONDO_0002009:major depressive disorder	Bipolar disorder or major depressive disorder
+rs61990288	GCST007342	30718901	Howard DM	2e-31	1	MONDO_0002009:major depressive disorder	Depression
+rs61990289	GCST90704949	41057643	Lai D	3e-09	1	MONDO_0002494:substance-related disorder	Substance use disorder
+rs6460895	GCST90245848	36224396	Yengo L	1e-79	1	OBA_VT0001253:body height	Height
+rs6460895	GCST007340	30643256	Baselmans BML	2e-14	1	EFO_0007006:depressive symptom measurement	Depressive symptoms
+rs6460898	GCST90013406	33972514	Pazoki R	6e-14	1	EFO_0004533:alkaline phosphatase measurement	Liver enzyme levels (alkaline phosphatase)
+rs6460901	GCST90469325	39789286	Loya H	1e-28	1	EFO_0020404:glial fibrillary acidic protein measurement	GFAP protein levels
+rs6460902	GCST90131902	35835914	Watanabe K	5e-09	1	MONDO_0013600:insomnia	Insomnia
+rs6460905	GCST90319327	37464041	Als TD	7e-16	1	MONDO_0002009:major depressive disorder	Depression
+rs6575932	GCST90328131	38177345	Meng X	5e-09	1	MONDO_0002009:major depressive disorder	Major depressive disorder (broad)
+rs6589386	GCST90704953	41057643	Lai D	2e-26	1	MONDO_0002494:substance-related disorder	Substance use disorder
+rs6589386	GCST90704949	41057643	Lai D	1e-25	1	MONDO_0002494:substance-related disorder	Substance use disorder
+rs6589386	GCST90320053	37985822	Levey DF	2e-12	1	MONDO_0005689:cannabis dependence	Cannabis use disorder (MTAG)
+rs6589386	GCST90274724	37250466	Hatoum AS	3e-12	1	MONDO_0002494:substance-related disorder	Addiction risk factors
+rs6589386	GCST010545	32451486	Zhou H	7e-12	1	EFO_0009458:alcohol use disorder measurement	Alcohol use disorder
+rs6589386	GCST010544	32451486	Zhou H	3e-18	1	OBA_1000840:alcohol consumption characteristic|EFO_0009458:alcohol use disorder measurement	Problematic alcohol use (MTAG)
+rs66970053	GCST90239649	34887591	Graham SE	2e-16	1	EFO_0004612:high density lipoprotein cholesterol measurement	High density lipoprotein cholesterol levels
+rs67505447	GCST90999840	40903904	Levey D	2e-12	1	EFO_0007011:SSRI use measurement	Selective serotonin reuptake inhibitor use
+rs67505447	GCST90271325	36753304	Gong W	3e-09	1	MONDO_0005052:irritable bowel syndrome|MONDO_0002009:major depressive disorder	Irritable bowel syndrome or major depressive disorder (pleiotropy)
+rs685149	GCST007097	27841878	Hoffmann TJ	4e-06	0	EFO_0005763:pulse pressure measurement	Pulse pressure
+rs685149	GCST007095	27841878	Hoffmann TJ	1e-06	0	EFO_0006335:systolic blood pressure	Systolic blood pressure
+rs685149	GCST007095	27841878	Hoffmann TJ	5e-07	0	EFO_0006335:systolic blood pressure	Systolic blood pressure
+rs685149	GCST007096	27841878	Hoffmann TJ	1e-11	1	EFO_0005763:pulse pressure measurement	Pulse pressure
+rs685149	GCST007099	27841878	Hoffmann TJ	2e-13	1	EFO_0006335:systolic blood pressure	Systolic blood pressure
+rs6966915	GCST90479633	39024449	Verma A	6e-14	1	EFO_0004612:high density lipoprotein cholesterol measurement	high density lipoprotein cholesterol (HDLC, minimm, inv-norm transformed)
+rs6966915	GCST90245846	36224396	Yengo L	4e-09	1	OBA_VT0001253:body height	Height
+rs7125588	GCST90999840	40903904	Levey D	9e-10	1	EFO_0007011:SSRI use measurement	Selective serotonin reuptake inhibitor use
+rs7125588	GCST90239692	36324656	Baselmans B	2e-09	1	EFO_0007860:ADHD symptom measurement|OBA_1000376:aggressive behavior characteristic	Disruptive behavior (multivariate analysis)
+rs7125588	GCST90105038	35361970	Okbay A	4e-21	1	EFO_0011015:educational attainment	Educational attainment
+rs7125588	GCST012355	33859377	Thorp JG	6e-22	1	MONDO_0002009:major depressive disorder	Depression
+rs7125588	GCST007463	30643251	Liu M	1e-12	1	EFO_0006525:cigarettes per day measurement	Cigarettes smoked per day (MTAG)
+rs7125588	GCST007459	30643251	Liu M	7e-12	1	EFO_0006525:cigarettes per day measurement	Smoking behaviour (cigarettes smoked per day)
+rs7146581	GCST90480704	39024449	Verma A	2e-19	1	EFO_0009282:sodium measurement	sodium (minimum, inv-norm transformed)
+rs7146581	GCST012090	33479212	Yao X	2e-08	1	MONDO_0002009:major depressive disorder	Major depressive disorder (MTAG)
+rs7151954	GCST90104714	35224516	Thibord F	3e-06	0	MONDO_0100096:COVID-19	COVID-19
+rs7155889	GCST90243985	36477530	Saunders GRB	1e-16	1	EFO_0005670:smoking initiation	Smoking initiation
+rs7157267	GCST90468082	39789286	Loya H	4e-35	1	EFO_0004587:lymphocyte count	Lymphocyte count (UKB data field 30120)
+rs7157267	GCST90002389	32888494	Vuckovic D	3e-28	1	EFO_0007993:lymphocyte percentage of leukocytes	Lymphocyte percentage of white cells
+rs7157267	GCST90002316	32888493	Chen MH	2e-40	1	EFO_0004587:lymphocyte count	Lymphocyte count
+rs7158901	GCST90243985	36477530	Saunders GRB	1e-17	1	EFO_0005670:smoking initiation	Smoking initiation
+rs7270354	GCST90860247	42097137	Koprulu M	6e-23	1	OBA_2050705:amount of integrin alpha-11 in blood	Circulating ITGA11 levels
+rs729437	GCST90134330	35764056	Rao S	8e-10	1	MONDO_0007743:attention deficit-hyperactivity disorder|MONDO_0005258:autism spectrum disorder|EFO_0004337:intelligence	Attention deficit hyperactivity disorder or autism spectrum disorder or intelligence (pleiotropy)
+rs729437	GCST006250	29942086	Savage JE	4e-10	1	EFO_0004337:intelligence	Intelligence
+rs729437	GCST006568	30038396	Lee JJ	5e-09	1	EFO_0004875:mathematical ability	Highest math class taken (MTAG)
+rs7334101	GCST90319327	37464041	Als TD	9e-10	1	MONDO_0002009:major depressive disorder	Depression
+rs7339288	GCST90281043	36750733	Silveira PP	2e-07	0	MONDO_0002009:major depressive disorder	Depression (broad)
+rs7339288	GCST90058037	34586374	Giannakopoulou O	2e-10	1	MONDO_0002009:major depressive disorder	Depression
+rs74174999	GCST90313813	38412862	Suhre K	1e-318	1	OBA_2054202:CD40/FIS1 protein amount ratio in blood	CD40/FIS1 protein level ratio
+rs76854159	GCST90058037	34586374	Giannakopoulou O	2e-09	1	MONDO_0002009:major depressive disorder	Depression
+rs7781670	GCST90565843	40374629	Schoeler T	2e-08	1	OBA_VT0001253:body height	Height (baseline)
+rs7785087	GCST90281045	36750733	Silveira PP	2e-06	0	MONDO_0002009:major depressive disorder	Depression (broad)
+rs7791726	GCST006148	29724592	Pottier C	2e-14	1	MONDO_0017276:frontotemporal dementia	Frontotemporal dementia with GRN mutation
+rs7791726	GCST006154	29724592	Pottier C	4e-16	1	MONDO_0017276:frontotemporal dementia	Frontotemporal dementia
+rs7805419	GCST90856807	39379761	Shade LMP	3e-13	1	MONDO_0005544:hippocampal sclerosis of aging	Hippocampal sclerosis of aging
+rs7805419	GCST90861031	42736378	Thomassen JQ	2e-12	1	MONDO_0004975:Alzheimer disease	Alzheimer's disease in APOE e33 or e44 or e43 genotype
+rs7805419	GCST90861029	42736378	Thomassen JQ	4e-15	1	MONDO_0004975:Alzheimer disease	Alzheimer's disease in APOE e33 genotype
+rs7805419	GCST90859909	42097137	Koprulu M	9e-14	1	EFO_0010761:adenosine deaminase measurement	Circulating ADA levels (id: OID00560_OID20645)
+rs7805419	GCST007709	30867560	Hill WD	1e-08	1	EFO_0007660:neuroticism measurement	General factor of neuroticism
+rs7805419	GCST007341	30643256	Baselmans BML	9e-13	1	EFO_0007869:wellbeing measurement	Well-being spectrum (multivariate analysis)
+rs7928017	GCST90451690	39294497	Friligkou E	9e-12	1	MONDO_0005618:anxiety disorder	Anxiety disorder
+rs7928017	GCST90243987	36477530	Saunders GRB	2e-17	1	EFO_0006525:cigarettes per day measurement	Cigarettes smoked per day
+rs7928017	GCST90243976	36477530	Saunders GRB	3e-18	1	EFO_0006525:cigarettes per day measurement	Cigarettes smoked per day
+rs7928017	GCST90179151	36376304	Koskeridis F	4e-10	1	EFO_0006525:cigarettes per day measurement	Cigarettes smoked per day (MTAG)
+rs7928017	GCST006442	30038396	Lee JJ	1e-11	1	EFO_0004784:self reported educational attainment	Educational attainment (years of education)
+rs7933981	GCST90480767	39024449	Verma A	5e-16	1	HP_0030955:Addictive alcohol use	Alcoholism (PheCode 317.1)
+rs7933981	GCST90480254	39024449	Verma A	1e-11	1	MONDO_0005002:chronic obstructive pulmonary disease	Chronic airway obstruction (PheCode 496)
+rs7933981	GCST90128471	35396580	Trubetskoy V	1e-11	1	MONDO_0005090:schizophrenia	Schizophrenia
+rs8008502	GCST90002399	32888494	Vuckovic D	9e-17	1	EFO_0007990:neutrophil percentage of leukocytes	Neutrophil percentage of white cells
+rs8009571	GCST90480756	39024449	Verma A	3e-13	1	MONDO_0005618:anxiety disorder	Anxiety disorders (PheCode 300)
+rs8009571	GCST90270074	37365406	Hindley G	3e-15	1	EFO_0007660:neuroticism measurement|EFO_0008354:cognitive function measurement	Personality traits or cognitive traits (multivariate analysis)
+rs8013266	GCST90468159	39789286	Loya H	2e-12	1	EFO_0007777:base metabolic rate measurement	Basal metabolic rate (UKB data field 23105)
+rs8124182	GCST90432175	38072966	Al-Ali AK	1e-06	0	MONDO_0005068:myocardial infarction	Myocardial infarction
+rs8124182	GCST90132314	36474045	Aragam KG	4e-12	1	MONDO_0005010:coronary artery disorder	Coronary artery disease
+rs8124182	GCST011365	33532862	Hartiala JA	6e-07	0	MONDO_0005068:myocardial infarction	Myocardial infarction
+rs8124182	GCST010866	33020668	Koyama S	7e-11	1	MONDO_0005010:coronary artery disorder	Coronary artery disease
+rs9074	GCST90999840	40903904	Levey D	4e-09	1	EFO_0007011:SSRI use measurement	Selective serotonin reuptake inhibitor use
+rs9074	GCST90449002	37985818	Dahl A	2e-09	1	MONDO_0002009:major depressive disorder	Lifetime major depressive disorder (AutoComplete Impute and observed)
+rs9074	GCST90319682	38296975	Ishikawa Y	2e-08	1	MONDO_0005100:systemic sclerosis	Systemic sclerosis
+rs9074	GCST90026672	34282934	Fan W	6e-06	0	EFO_0011013:vaginal microbiome measurement	Vaginal microbiome presence (c_Actinobacteria)
+rs9530139	GCST90277988	37085903	Alemany S	2e-08	1	MONDO_0005052:irritable bowel syndrome	Irritable bowel syndrome (MTAG)
+rs9530139	GCST005902	29662059	Howard DM	3e-09	1	MONDO_0002009:major depressive disorder	Depression (broad)
+rs9544399	GCST006585	30072576	Emilsson V	2e-19	1	OBA_VT0005416:blood protein amount	Blood protein levels
+rs9544436	GCST007066	30595370	Kichaev G	3e-08	1	EFO_0009270:heel bone mineral density	Heel bone mineral density
+rs9671376	GCST90319327	37464041	Als TD	4e-10	1	MONDO_0002009:major depressive disorder	Depression
+rs9671376	GCST90061435	34446935	Karlsson Linner R	9e-13	1	OBA_1000278:social inhibition characteristic|MONDO_0002491:substance abuse|MONDO_0007743:attention deficit-hyperactivity disorder	Externalizing behaviour (multivariate analysis)

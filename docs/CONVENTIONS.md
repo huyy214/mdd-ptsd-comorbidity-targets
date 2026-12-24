@@ -24,7 +24,7 @@ docs/reproducibility/   per-step record of how outputs were checked against the 
 | `05_fuma` | 2.4, 2.5 | 3.2, 3.3, Tables S3 to S5 |
 | `06_coloc_loci` | 2.4 | 3.2, Tables S4 to S6, Fig 3D to 3K, Fig S2 |
 | `07_eqtl_coloc` | 2.5 | 3.3, Tables S7, S8, Fig 4A, 4B |
-| `08_eqtl_mr` | 2.6 | 3.4, Table S9, Fig 4C |
+| `08_eqtl_mr` | 2.6 | 3.4, Tables 2-3, S10, S11, S25, Fig 4C |
 | `09_enrichment` | 2.5, 2.7 | 3.3, Fig 4D, 4E, Table S11, Fig S3 to S9 |
 | `10_string_network` | 2.7 | 3.5, Tables S10, S11, Fig 5A to 5D |
 | `11_cheminformatics` | 2.8, 2.9 | 3.6, Tables S12, S13 |

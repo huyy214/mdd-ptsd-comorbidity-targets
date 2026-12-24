@@ -14,10 +14,13 @@ whether the main constituents of the essential oil are plausible actives on the 
 2. **Gene layer** - gene attribution by eQTL colocalization across 13 GTEx v8 brain regions,
    two-sample Mendelian randomization (GTEx v8 cis-eQTL instruments, disease outcomes),
    Enrichr GO/KEGG enrichment, STRING network with Louvain communities and betweenness
-   ranking. The top target is **SLC12A5**.
-3. **Compound layer** - GC-MS composition of the oil, RDKit/SwissADME descriptors with the
-   published BOILED-Egg blood-brain-barrier criteria, and AutoDock Vina docking of the eight
-   major compounds against SLC12A5 (PDB 9RNJ chain A).
+   ranking. Four targets pass the MR step in at least one brain region: **LRFN5, CD40, CNTF
+   and B3GLCT**.
+3. **Compound layer** - GC-MS composition of the oil, SwissADME descriptors with the
+   BOILED-Egg blood-brain-barrier criterion, fpocket pocket detection on the four targets,
+   AutoDock Vina docking of the six most abundant BBB-permeant compounds, and 50-ns molecular
+   dynamics (three independent replicates) of (+)-limonene and δ-cadinol in the top pocket of
+   B3GLCT.
 
 
 ## Layout
@@ -40,18 +43,17 @@ results/        outputs of your re-runs (git-ignored)
 | `05_fuma` | 2.4, 2.5 | Results 3.2, 3.3, Tables S3-S5 |
 | `06_coloc_loci` | 2.4 | Results 3.2, Tables S4-S6, Fig 3D-K, Fig S2 |
 | `07_eqtl_coloc` | 2.5 | Results 3.3, Tables S7, S8, Table 1, Fig 4A/B |
-| `08_eqtl_mr` | 2.6 | Results 3.4, Table S9, Fig 4C |
+| `08_eqtl_mr` | 2.6 | Results 3.4, Tables 2-3, S10, S11, S25, Fig 4C |
 | `09_enrichment` | 2.5, 2.7 | Results 3.3, Fig 4D/E, Table S11 |
 | `10_string_network` | 2.7 | Results 3.5, Tables S10, S11, Fig 5A-D |
 | `11_cheminformatics` | 2.8, 2.9 | Results 3.6, Tables S12, S13 |
 | `12_docking` | 2.10 | Results 3.7, Fig 5E |
 | `13_md` | 2.11 | Results 3.8, Fig 5F to 5K |
 
-Note on `data/08_eqtl_mr/eqtl_mr_full_results.tsv`: the leave-one-out columns (`LOO_min_b`,
-`LOO_max_b`, `LOO_min_p`) come from `mr_leaveoneout()` of TwoSampleMR (v0.7.9), which runs a
-genuine leave-one-out only when a pair has more than two instruments; for pairs with one or two
-instruments it returns the full-sample estimate, so for those pairs these columns equal the
-primary (IVW / Wald ratio) estimate. Instruments per pair are given in the `nSNP` column.
+Note on `data/08_eqtl_mr`: since 2026-12-25 the MR step is the **recomputation of 2026-12-18**
+(one gene × one brain region, 24 tests), which is the data of record for the revised manuscript;
+the earlier first-pass tables were removed (git history) and the superseded 2026-12-17 tables used
+by the comparison are kept in `data/08_eqtl_mr/previous_2026-12-17/`.
 
 Getting started: copy `config/config.example.json` to `config/config.json`, set the paths,
 then follow the README of each step folder. Software versions: `docs/environment.md`.

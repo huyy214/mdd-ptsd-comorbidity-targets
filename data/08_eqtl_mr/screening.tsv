@@ -1,0 +1,39 @@
+unit	instrument	group_size	F	n_proxies_r2_0.8	risk_factor_hits	n_risk_factor_traits	other_GWS_traits_self	decision
+CD40_Amygdala	rs13041203	19	25.16	18		0	non-Hodgkin lymphoma	kept
+CD40_Anterior_cingulate_cortex_BA24	rs1883832	10	22.96	10	insomnia [sleep and insomnia; itself; P=8e-10; GCST90131901]; self reported educational attainment [educational attainment; proxy r2=0.99; P=6e-13; GCST006571]	2	ACPA-positive rheumatoid arthritis; CD40 measurement; Crohn disease; Kawasaki disease; ankylosing spondylitis; anti-citrullinated protein antibody seropositivity; blood protein amount; chronic hepatitis B virus infection; inflammatory bowel disease; psoriasis; rheumatoid arthritis; rheumatoid factor seropositivity measurement; sclerosing cholangitis; ulcerative colitis	excluded
+CD40_Cerebellar_Hemisphere	rs6104456	64	32.89	11	smoking initiation [smoking; itself; P=6e-16; GCST90243985]	1		excluded
+CD40_Cerebellar_Hemisphere	rs4810486	3	19.82	3		0		kept
+CD40_Cerebellum	rs4810486	40	37.12	3		0		kept
+CD40_Cerebellum	rs2425751	13	25.94	11	smoking initiation [smoking; proxy r2=1.00; P=6e-16; GCST90243985]	1		excluded
+CD40_Cortex	rs1883832	29	27.15	10	insomnia [sleep and insomnia; itself; P=8e-10; GCST90131901]; self reported educational attainment [educational attainment; proxy r2=0.99; P=6e-13; GCST006571]	2	ACPA-positive rheumatoid arthritis; CD40 measurement; Crohn disease; Kawasaki disease; ankylosing spondylitis; anti-citrullinated protein antibody seropositivity; blood protein amount; chronic hepatitis B virus infection; inflammatory bowel disease; psoriasis; rheumatoid arthritis; rheumatoid factor seropositivity measurement; sclerosing cholangitis; ulcerative colitis	excluded
+CD40_Frontal_Cortex_BA9	rs1883832	10	21.75	10	insomnia [sleep and insomnia; itself; P=8e-10; GCST90131901]; self reported educational attainment [educational attainment; proxy r2=0.99; P=6e-13; GCST006571]	2	ACPA-positive rheumatoid arthritis; CD40 measurement; Crohn disease; Kawasaki disease; ankylosing spondylitis; anti-citrullinated protein antibody seropositivity; blood protein amount; chronic hepatitis B virus infection; inflammatory bowel disease; psoriasis; rheumatoid arthritis; rheumatoid factor seropositivity measurement; sclerosing cholangitis; ulcerative colitis	excluded
+CD40_Hippocampus	rs1883832	11	20.65	10	insomnia [sleep and insomnia; itself; P=8e-10; GCST90131901]; self reported educational attainment [educational attainment; proxy r2=0.99; P=6e-13; GCST006571]	2	ACPA-positive rheumatoid arthritis; CD40 measurement; Crohn disease; Kawasaki disease; ankylosing spondylitis; anti-citrullinated protein antibody seropositivity; blood protein amount; chronic hepatitis B virus infection; inflammatory bowel disease; psoriasis; rheumatoid arthritis; rheumatoid factor seropositivity measurement; sclerosing cholangitis; ulcerative colitis	excluded
+SLC12A5_Caudate_basal_ganglia	rs4578918	13	20.14	5	educational attainment [educational attainment; proxy r2=0.97; P=6e-10; GCST90105038]	1	atrial fibrillation; fibromyalgia; major depressive disorder; mood disorder; mood instability measurement; neuroticism measurement	excluded
+SLC12A5_Hippocampus	rs9074	19	36.16	5	educational attainment [educational attainment; proxy r2=1.00; P=6e-10; GCST90105038]	1	SSRI use measurement; major depressive disorder; systemic sclerosis	excluded
+SLC12A5_Hippocampus	rs3091412	1	25.90	3		0		kept
+SLC12A5_Putamen_basal_ganglia	rs12624433	10	36.03	5	educational attainment [educational attainment; proxy r2=0.93; P=6e-10; GCST90105038]	1	attention deficit-hyperactivity disorder; autism spectrum disorder; bipolar disorder; depressive symptom measurement; major depressive disorder; mathematical ability; neuroticism measurement; schizophrenia	excluded
+SLC12A5_Putamen_basal_ganglia	rs8124182	2	19.47	5		0	coronary artery disorder	kept
+DRD2_Cerebellar_Hemisphere	rs7928017	5	24.76	7	cigarettes per day measurement [smoking; itself; P=3e-18; GCST90243976]; self reported educational attainment [educational attainment; itself; P=1e-11; GCST006442]; educational attainment [educational attainment; proxy r2=0.99; P=4e-21; GCST90105038]; alcohol consumption characteristic [alcohol and cannabis; proxy r2=0.99; P=3e-18; GCST010544]; alcohol use disorder measurement [alcohol and cannabis; proxy r2=0.99; P=3e-18; GCST010544]; Addictive alcohol use [alcohol and cannabis; proxy r2=0.99; P=5e-16; GCST90480767]; alcohol dependence [alcohol and cannabis; proxy r2=0.94; P=1e-13; GCST008259]; cannabis dependence [alcohol and cannabis; proxy r2=0.99; P=2e-12; GCST90320053]	8	anxiety disorder	excluded
+DRD2_Cerebellar_Hemisphere	rs138178647	18	18.93	81		0		kept
+DRD2_Cerebellar_Hemisphere	rs75255377	7	17.82	40		0		kept
+DRD2_Cerebellar_Hemisphere	rs11214758	1	17.12	3		0		kept
+DRD2_Cerebellum	rs4938044	18	22.15	0		0	amount of transmembrane protease serine 5 (human) in blood	kept
+DRD2_Cerebellum	rs10891564	2	21.23	1		0	major depressive disorder; mood disorder	kept
+DRD2_Cerebellum	rs10789980	1	17.74	3		0		kept
+TRAF3_Hypothalamus	rs6575932	126	36.15	59	smoking initiation [smoking; proxy r2=0.99; P=1e-17; GCST90243985]; body mass index [body mass index and body shape; proxy r2=0.99; P=2e-16; GCST008129]	2	major depressive disorder	excluded
+TRAF3_Spinal_cord_cervical_c-1	rs6575933	24	22.99	58	smoking initiation [smoking; proxy r2=1.00; P=1e-17; GCST90243985]; body mass index [body mass index and body shape; proxy r2=1.00; P=2e-16; GCST008129]	2		excluded
+LRFN5_Cerebellar_Hemisphere	rs11628299	324	120.52	10		0	post-traumatic stress disorder	kept
+LRFN5_Cerebellar_Hemisphere	rs34009991	10	18.48	41		0		kept
+LRFN5_Cerebellar_Hemisphere	rs12880177	39	16.27	124		0		kept
+LRFN5_Cerebellar_Hemisphere	rs55741516	1	15.14	3		0		kept
+LRFN5_Cerebellum	rs61990289	242	83.57	37		0	substance-related disorder	kept
+LRFN5_Cerebellum	rs7142150	3	18.41	9		0		kept
+LRFN5_Cerebellum	rs1374754	1	16.28	0		0		kept
+LRFN5_Cerebellum	rs146461395	1	15.90	0		0		kept
+TMEM106B_Cerebellum	rs5011432	132	29.28	101	insomnia [sleep and insomnia; proxy r2=0.97; P=2e-12; GCST90131901]; body shape measurement [body mass index and body shape; proxy r2=0.95; P=5e-12; GCST90832990]; sleep disorder [sleep and insomnia; proxy r2=0.91; P=4e-11; GCST90480696]; body mass index [body mass index and body shape; proxy r2=0.97; P=2e-10; GCST90255621]	4	major depressive disorder	excluded
+TMEM106B_Cortex	rs6460903	80	20.72	23	smoking initiation [smoking; proxy r2=0.95; P=3e-11; GCST90243985]	1		excluded
+BAG5_Cerebellum	rs28798508	74	26.20	64	insomnia [sleep and insomnia; proxy r2=1.00; P=9e-16; GCST90131901]; self reported educational attainment [educational attainment; proxy r2=0.99; P=4e-08; GCST90267280]	2		excluded
+BAG5_Hypothalamus	rs861544	56	26.42	29	insomnia [sleep and insomnia; proxy r2=0.93; P=8e-11; GCST90131903]	1		excluded
+B3GALTL_Cortex	rs877103	55	31.83	50		0		kept
+CNTF_Cortex	rs685149	35	19.77	0		0	pulse pressure measurement; systolic blood pressure	kept
+MED19_Cerebellar_Hemisphere	rs11601607	5	21.99	0		0		kept
