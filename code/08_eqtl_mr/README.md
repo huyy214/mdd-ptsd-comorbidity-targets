@@ -3,8 +3,7 @@
 Mendelian randomization of brain gene expression on MDD and PTSD, **recomputed per gene × brain region
 (2026-12-18)**. This recomputation is the data of record for the revised manuscript; it replaces the
 first-pass pipeline that was committed earlier (see git history) and the revision preparation of
-2026-12-17 (removed with the same commit). The superseded tables needed by the comparison of script 04
-are kept under `data/08_eqtl_mr/previous_2026-12-17/`.
+2026-12-17 (removed with the same commit). The superseded 2026-12-17 tables and the old-vs-new comparison were removed on 2026-12-27.
 
 Unit of analysis: **one gene in one brain region** — the 23 units from the eQTL colocalization of step 07
 (PP.H4 > 0.7, 10 protein-coding genes after removing the non-protein-coding transcript AC110781.3). Each
@@ -24,7 +23,6 @@ without TwoSampleMR.
 python 01_preprocess.py          # steps 1-7 below, one audit file per unit in results/08_eqtl_mr/units/
 python 02_screen.py              # risk-factor screening, needs the GWAS Catalog REST API
 Rscript 03_mr.R                  # TwoSampleMR 0.7.9
-python 04_power_check_report.py  # optional audit: comparison with 2026-12-17 (its power output mr_power.tsv is no longer part of the data of record)
 python 05_workbook.py out.xlsx   # one sheet per question
 ```
 
@@ -117,6 +115,5 @@ agree to 6 significant digits (`check_main.tsv`).
 
 `preprocess_summary.tsv` (one row per unit), `units/<unit>.snps.tsv` (fate of every variant),
 `candidates.tsv`, `screening.tsv`, `instruments_final.tsv`, `mr_results.tsv`, `mr_harmonised.tsv`,
-`comparison_with_previous.tsv`, `check_main.tsv`, `unit_report.tsv`,
+`check_main.tsv`, `unit_report.tsv`,
 `gwascat_associations.tsv`, `proxies.tsv`, `ld/` (PLINK matrices and `--clump` output),
-`previous_2026-12-17/` (superseded tables read by script 04; see `data/08_eqtl_mr/README.md`).

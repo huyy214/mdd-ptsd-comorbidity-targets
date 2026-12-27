@@ -56,8 +56,8 @@ original draft; the current correspondence is maintained per step, notably `data
 
 Note on `data/08_eqtl_mr`: since 2026-12-25 the MR step is the **recomputation of 2026-12-18**
 (one gene × one brain region, 24 tests), which is the data of record for the revised manuscript;
-the earlier first-pass tables were removed (git history) and the superseded 2026-12-17 tables used
-by the comparison are kept in `data/08_eqtl_mr/previous_2026-12-17/`.
+the earlier first-pass tables were removed (git history); the superseded 2026-12-17 tables and the
+old-vs-new comparison table were removed on 2026-12-27.
 
 Getting started: copy `config/config.example.json` to `config/config.json`, set the paths,
 then follow the README of each step folder. Software versions: `docs/environment.md`.

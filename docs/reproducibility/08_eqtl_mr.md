@@ -12,10 +12,9 @@ can be run). Every variant of every unit has a recorded fate (`units/<unit>.snps
 estimates were recomputed a second time without TwoSampleMR (`check_main.tsv`: 24 of 24 agree to
 6 significant digits). Differences from the pipeline of 2026-12-17 are documented in
 `code/08_eqtl_mr/README.md` (LRFN5 cerebellum grouping rule, variants absent from the LD panel
-counted, PTSD sample size in Steiger/power). Two tables of that earlier revision are kept under
-`data/08_eqtl_mr/previous_2026-12-17/` for the comparison (`comparison_with_previous.tsv`).
+counted, PTSD sample size in Steiger/power). The old-vs-new comparison tables of that earlier revision were removed on 2026-12-27.
 
-Scripts 01, 02, 03 and 04 were run once more from the repository folder after the move
+Scripts 01, 02 and 03 were run once more from the repository folder after the move
 (TwoSampleMR 0.7.9, PLINK 1.9, 1000 Genomes EUR panel, GTEx v8 brain eQTL files); the re-run
 tables are byte-identical to the committed ones under `data/08_eqtl_mr/`. Script 02 re-used the
 GWAS Catalog downloads of 2026-12-17 for the variants fetched then and fetched 10 new ones.

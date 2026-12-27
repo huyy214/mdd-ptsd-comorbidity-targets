@@ -36,8 +36,7 @@ def rd(name):
 
 _power_path = os.path.join(HERE, 'mr_power.tsv')
 powr = rd('mr_power.tsv') if os.path.exists(_power_path) else None   # power (S11) dropped from the data of record 2026-12-26
-summ, scr, res, comp, chk = rd('preprocess_summary.tsv'), rd('screening.tsv'), rd('mr_results.tsv'), rd(
-    'comparison_with_previous.tsv'), rd('check_main.tsv')
+summ, scr, res, chk = rd('preprocess_summary.tsv'), rd('screening.tsv'), rd('mr_results.tsv'), rd('check_main.tsv')
 ins = rd('instruments_final.tsv')
 ins = ins[ins['outcome'] == 'MDD'].copy()
 ins_k = ins[ins['decision'] == 'kept'].copy()                # the 22 instrument x unit records that enter the MR
@@ -154,14 +153,6 @@ if powr is not None:
 else:
     s6 = None
 
-# ---------------------------------------------------------------- 7 comparison
-s7 = pd.DataFrame([{
-    '单位': r.unit, '疾病': r.outcome,
-    '旧流程工具变量': r.old_instruments, '重算工具变量': r.new_instruments, '工具变量是否相同': '是' if r.same_instruments == 'yes' else '否',
-    '旧 OR': float(r.old_OR), '新 OR': float(r.new_OR), '旧 P': float(r.old_P), '新 P': float(r.new_P),
-    '旧校正 P': float(r.old_BH_P), '新校正 P': float(r.new_BH_P), '旧 OR80': float(r.old_OR80), '新 OR80': float(r.new_OR80),
-} for r in comp.itertuples()])
-
 # ---------------------------------------------------------------- 8 fate of every variant
 ST = {'representative': '代表（各组 P 最小的 SNP）', 'in_group': '组内成员（并入所在组的代表）',
       'palindromic': '回文变异，剔除', 'not_in_panel': '不在参照面板，无法评价连锁不平衡，未纳入分组',
@@ -224,26 +215,18 @@ notes = [
                'OR 为该脑区表达每升高 1 个标准单位的优势比。校正 P 为全部 %d 个检验的 Benjamini–Hochberg 校正值。' % (2 * n_an)),
     ('敏感性分析', '全部检验做 Steiger 检验（暴露侧用实际解释的表达方差，结局侧按病例数、对照数和患病率换算，患病率取 MDD 14.6%%、PTSD 6.1%%）；'
                    '工具变量不少于 2 个时做 Cochran Q 检验和留一法；不少于 3 个时再做加权中位数、加权模式、MR-Egger 回归及其截距检验。未做 MR-PRESSO。'),
-    ('与旧流程的差别 1', '旧流程直接取 PLINK --clump 的索引变量作为分组结果。LRFN5 小脑中 rs7157532 与 rs61990289 相距 189 kb、r² 等于 0.104，'
-                         '按方法属于同一组，不应单独作为代表；--clump 却把它留成了索引。重算后该单位的工具变量由 rs7157532 换成 rs7142150，'
-                         'MDD 的 P 由 8.1×10⁻¹⁰ 变为 1.1×10⁻⁶，PTSD 的 P 由 7.2×10⁻⁶ 变为 2.6×10⁻⁵，校正后仍均显著。其余 22 个检验的工具变量和结果与旧流程完全相同。'),
-    ('与旧流程的差别 2', '旧流程没有说明参照面板里找不到的变异去了哪里：共 168 条（插入缺失变异 148 条、SNP 20 条），另有 14 条 SNP 的 rs 编号与面板不一致、'
-                         '这次按位置找回并参与了分组。它们都没有成为代表，所以不影响工具变量的选择。'),
-    ('与旧流程的差别 3', '旧脚本做 Steiger 检验和效力计算时，PTSD 的样本量用的是 1,235,102（该数据集中逐个变异的最大样本量）；'
-                         '这次按方法所写的 137,136 例病例加 1,085,746 例对照，即 1,222,882。两者相差 1.0%%。'),
     ('独立复核', 'Wald 比值法和逆方差加权法另外用一段不依赖 TwoSampleMR 的代码重算了一遍，%d 个检验的 OR 和 P 与 TwoSampleMR 的结果一致到 6 位有效数字（表 9）。' % len(s9)),
     ('基因名', 'GTEx v8 与分析文件中 B3GLCT 写作旧名 B3GALTL。'),
     ('各表说明', '表 1：23 个单位的总览；表 2：最终工具变量；表 3：前处理各步被剔除的代表 SNP；表 4：主分析；表 5：敏感性分析；'
-                 '表 7：与旧流程逐项对比；表 8：进入分析的每个变异的去向（共 %d 行）；表 9：独立复核；表 10：筛查用到的 GWAS Catalog 关联；表 11：代理变异。' % len(s8)),
-    ('复现', '脚本 01_preprocess.py、02_screen.py、03_mr.R 与各步输出文件在同目录的 scripts 文件夹；运行顺序即编号顺序。'
-             '04_power_check_report.py 仅用于生成与旧流程的对比审计（comparison_with_previous.tsv）；其功效输出（mr_power.tsv，原 S11 表）自 2026-12-26 起不属于数据记录，已从 data/ 移除。'),
+                 '表 8：进入分析的每个变异的去向（共 %d 行）；表 9：独立复核；表 10：筛查用到的 GWAS Catalog 关联；表 11：代理变异。' % len(s8)),
+    ('复现', '脚本 01_preprocess.py、02_screen.py、03_mr.R 与各步输出文件在同目录的 scripts 文件夹；运行顺序即编号顺序。'),
 ]
 sn = pd.DataFrame(notes, columns=['项目', '内容'])
 
 sheets = [('说明', sn), ('表1_单位总览', s1), ('表2_工具变量', s2), ('表3_被剔除的候选', s3), ('表4_主分析', s4), ('表5_敏感性分析', s5)]
 if s6 is not None:
     sheets.append(('表6_统计效力', s6))
-sheets += [('表7_与旧流程对比', s7), ('表8_每个变异的去向', s8), ('表9_独立复核', s9),
+sheets += [('表8_每个变异的去向', s8), ('表9_独立复核', s9),
            ('表10_GWAS Catalog 关联', s10), ('表11_代理变异', s11)]
 with pd.ExcelWriter(OUT, engine='xlsxwriter', datetime_format='yyyy-mm-dd') as xw:
     for name, df in sheets:
