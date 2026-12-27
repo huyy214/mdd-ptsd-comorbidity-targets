@@ -8,7 +8,7 @@ CD40_Frontal_Cortex_BA9	CD40	Frontal_Cortex_BA9	175	11	0	1	10	10	0	0	1	10	1	1	ye
 CD40_Hippocampus	CD40	Hippocampus	165	12	0	1	11	11	0	0	1	11	1	1	yes	rs1883832			1	rs1883832
 SLC12A5_Caudate_basal_ganglia	SLC12A5	Caudate_basal_ganglia	194	13	0	0	13	13	0	0	1	13	1	1	yes	rs4578918			1	rs4578918
 SLC12A5_Hippocampus	SLC12A5	Hippocampus	165	23	0	3	20	20	0	0	2	19;1	2	2	yes	rs9074;rs3091412			2	rs9074;rs3091412
-SLC12A5_Putamen_basal_ganglia	SLC12A5	Putamen_basal_ganglia	184	13	0	1	12	12	0	0	2	10;2	2	2	yes	rs12624433;rs8124182			2	rs12624433;rs8124182
+SLC12A5_Putamen_basal_ganglia	SLC12A5	Putamen_basal_ganglia	170	13	0	1	12	12	0	0	2	10;2	2	2	yes	rs12624433;rs8124182			2	rs12624433;rs8124182
 DRD2_Cerebellar_Hemisphere	DRD2	Cerebellar_Hemisphere	175	36	0	3	33	31	0	2	4	5;18;7;1	4	4	yes	rs7928017;rs138178647;rs75255377;rs11214758			4	rs7928017;rs138178647;rs75255377;rs11214758
 DRD2_Cerebellum	DRD2	Cerebellum	209	35	0	8	27	21	0	6	3	18;2;1	3	3	yes	rs4938044;rs10891564;rs10789980			3	rs4938044;rs10891564;rs10789980
 TRAF3_Hypothalamus	TRAF3	Hypothalamus	170	160	0	26	134	126	0	8	1	126	1	1	yes	rs6575932			1	rs6575932

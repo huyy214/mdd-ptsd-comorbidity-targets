@@ -39,7 +39,7 @@ HERE = OUT                                   # results/08_eqtl_mr
 PREV = in_path("previous_2026-12")           # extra/08_eqtl_mr.json: superseded 2026-12-17 tables for comparison
 ND = statistics.NormalDist()
 Z975, Z80 = ND.inv_cdf(0.975), ND.inv_cdf(0.80)
-GWAS = {'MDD': (500190, 118811), 'PTSD': (1222882, 137136)}      # (total, cases) as in Methods 2.1
+GWAS = {'MDD': (500199, 170756), 'PTSD': (1222882, 137136)}      # (total, cases) as in Methods 2.1
 
 
 def rd(name, base=HERE):

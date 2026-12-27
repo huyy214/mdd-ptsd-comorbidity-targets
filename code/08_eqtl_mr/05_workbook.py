@@ -34,7 +34,9 @@ def rd(name):
     return pd.read_csv(os.path.join(HERE, name), sep='\t', dtype=str, keep_default_na=False)
 
 
-summ, scr, res, powr, comp, chk = rd('preprocess_summary.tsv'), rd('screening.tsv'), rd('mr_results.tsv'), rd('mr_power.tsv'), rd(
+_power_path = os.path.join(HERE, 'mr_power.tsv')
+powr = rd('mr_power.tsv') if os.path.exists(_power_path) else None   # power (S11) dropped from the data of record 2026-12-26
+summ, scr, res, comp, chk = rd('preprocess_summary.tsv'), rd('screening.tsv'), rd('mr_results.tsv'), rd(
     'comparison_with_previous.tsv'), rd('check_main.tsv')
 ins = rd('instruments_final.tsv')
 ins = ins[ins['outcome'] == 'MDD'].copy()
@@ -142,12 +144,15 @@ s5 = pd.DataFrame([{
     'MR-Egger 截距检验 P': f(r.Egger_int_p),
 } for r in res.sort_values(['unit', 'outcome']).itertuples()])
 
-# ---------------------------------------------------------------- 6 power
-s6 = pd.DataFrame([{
-    '基因': gene_cn(r.unit), '脑区': region_cn(r.unit), '单位': r.unit, '疾病': r.outcome, '工具变量数': int(r.n_instruments),
-    'eQTL 样本量': int(r.N_eqtl), '结局 GWAS 样本量 N': int(r.N_outcome), '病例数': int(r.cases), '病例比例 P': float(r.case_fraction),
-    '工具变量合计解释的表达方差 R²': float(r.sum_R2), 'OR80': float(r.OR80), '实际 OR': float(r.OR), '实际 P': float(r.P),
-} for r in powr.sort_values(['unit', 'outcome']).itertuples()])
+# ---------------------------------------------------------------- 6 power (S11 dropped 2026-12-26; sheet kept only when an audit mr_power.tsv exists)
+if powr is not None:
+    s6 = pd.DataFrame([{
+        '基因': gene_cn(r.unit), '脑区': region_cn(r.unit), '单位': r.unit, '疾病': r.outcome, '工具变量数': int(r.n_instruments),
+        'eQTL 样本量': int(r.N_eqtl), '结局 GWAS 样本量 N': int(r.N_outcome), '病例数': int(r.cases), '病例比例 P': float(r.case_fraction),
+        '工具变量合计解释的表达方差 R²': float(r.sum_R2), 'OR80': float(r.OR80), '实际 OR': float(r.OR), '实际 P': float(r.P),
+    } for r in powr.sort_values(['unit', 'outcome']).itertuples()])
+else:
+    s6 = None
 
 # ---------------------------------------------------------------- 7 comparison
 s7 = pd.DataFrame([{
@@ -219,8 +224,6 @@ notes = [
                'OR 为该脑区表达每升高 1 个标准单位的优势比。校正 P 为全部 %d 个检验的 Benjamini–Hochberg 校正值。' % (2 * n_an)),
     ('敏感性分析', '全部检验做 Steiger 检验（暴露侧用实际解释的表达方差，结局侧按病例数、对照数和患病率换算，患病率取 MDD 14.6%%、PTSD 6.1%%）；'
                    '工具变量不少于 2 个时做 Cochran Q 检验和留一法；不少于 3 个时再做加权中位数、加权模式、MR-Egger 回归及其截距检验。未做 MR-PRESSO。'),
-    ('统计效力', 'OR80 为 80%% 功效、双侧 α 等于 0.05 时可检出的最小 OR：exp[(z0.975 + z0.80) / sqrt(N·P·(1−P)·ΣR²)]。'
-                 'N 与 P 取结局 GWAS 的样本量与病例比例：MDD 500,190（病例 118,811），PTSD 1,222,882（病例 137,136）。'),
     ('与旧流程的差别 1', '旧流程直接取 PLINK --clump 的索引变量作为分组结果。LRFN5 小脑中 rs7157532 与 rs61990289 相距 189 kb、r² 等于 0.104，'
                          '按方法属于同一组，不应单独作为代表；--clump 却把它留成了索引。重算后该单位的工具变量由 rs7157532 换成 rs7142150，'
                          'MDD 的 P 由 8.1×10⁻¹⁰ 变为 1.1×10⁻⁶，PTSD 的 P 由 7.2×10⁻⁶ 变为 2.6×10⁻⁵，校正后仍均显著。其余 22 个检验的工具变量和结果与旧流程完全相同。'),
@@ -230,16 +233,18 @@ notes = [
                          '这次按方法所写的 137,136 例病例加 1,085,746 例对照，即 1,222,882。两者相差 1.0%%。'),
     ('独立复核', 'Wald 比值法和逆方差加权法另外用一段不依赖 TwoSampleMR 的代码重算了一遍，%d 个检验的 OR 和 P 与 TwoSampleMR 的结果一致到 6 位有效数字（表 9）。' % len(s9)),
     ('基因名', 'GTEx v8 与分析文件中 B3GLCT 写作旧名 B3GALTL。'),
-    ('各表说明', '表 1：23 个单位的总览；表 2：最终工具变量；表 3：前处理各步被剔除的代表 SNP；表 4：主分析；表 5：敏感性分析；表 6：统计效力；'
+    ('各表说明', '表 1：23 个单位的总览；表 2：最终工具变量；表 3：前处理各步被剔除的代表 SNP；表 4：主分析；表 5：敏感性分析；'
                  '表 7：与旧流程逐项对比；表 8：进入分析的每个变异的去向（共 %d 行）；表 9：独立复核；表 10：筛查用到的 GWAS Catalog 关联；表 11：代理变异。' % len(s8)),
-    ('复现', '脚本 01_preprocess.py、02_screen.py、03_mr.R、04_power_check_report.py 与各步输出文件在同目录的 scripts 文件夹；'
-             '运行顺序即编号顺序。'),
+    ('复现', '脚本 01_preprocess.py、02_screen.py、03_mr.R 与各步输出文件在同目录的 scripts 文件夹；运行顺序即编号顺序。'
+             '04_power_check_report.py 仅用于生成与旧流程的对比审计（comparison_with_previous.tsv）；其功效输出（mr_power.tsv，原 S11 表）自 2026-12-26 起不属于数据记录，已从 data/ 移除。'),
 ]
 sn = pd.DataFrame(notes, columns=['项目', '内容'])
 
-sheets = [('说明', sn), ('表1_单位总览', s1), ('表2_工具变量', s2), ('表3_被剔除的候选', s3), ('表4_主分析', s4), ('表5_敏感性分析', s5),
-          ('表6_统计效力', s6), ('表7_与旧流程对比', s7), ('表8_每个变异的去向', s8), ('表9_独立复核', s9),
-          ('表10_GWAS Catalog 关联', s10), ('表11_代理变异', s11)]
+sheets = [('说明', sn), ('表1_单位总览', s1), ('表2_工具变量', s2), ('表3_被剔除的候选', s3), ('表4_主分析', s4), ('表5_敏感性分析', s5)]
+if s6 is not None:
+    sheets.append(('表6_统计效力', s6))
+sheets += [('表7_与旧流程对比', s7), ('表8_每个变异的去向', s8), ('表9_独立复核', s9),
+           ('表10_GWAS Catalog 关联', s10), ('表11_代理变异', s11)]
 with pd.ExcelWriter(OUT, engine='xlsxwriter', datetime_format='yyyy-mm-dd') as xw:
     for name, df in sheets:
         df.to_excel(xw, sheet_name=name, index=False)

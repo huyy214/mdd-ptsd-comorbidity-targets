@@ -12,8 +12,9 @@ unit is preprocessed on the eQTL data of its own brain region and analysed for b
 46 planned tests, of which **24 can be run** (11 units have no instrument left after preprocessing).
 
 Paper parts: Methods 2.6; Results 3.4 (Table 2 instrument selection, Table 3 MR estimates); S10 Table
-(instrument quality and screening), S11 Table (power), S25 Table (GWAS Catalog associations of the
-instruments); Fig 4C. The purpose of the redo was transparency and a check of the earlier pipeline:
+(instrument quality and screening), S25 Table (GWAS Catalog associations of the instruments); Fig 4C.
+Per-analysis statistical power reporting (the former S11 Table / mr_power.tsv) was dropped from the data of
+record on 2026-12-26 by author decision and is no longer part of the pipeline outputs. The purpose of the redo was transparency and a check of the earlier pipeline:
 every variant of every unit has a recorded fate, and the main estimates were recomputed a second time
 without TwoSampleMR.
 
@@ -23,7 +24,7 @@ without TwoSampleMR.
 python 01_preprocess.py          # steps 1-7 below, one audit file per unit in results/08_eqtl_mr/units/
 python 02_screen.py              # risk-factor screening, needs the GWAS Catalog REST API
 Rscript 03_mr.R                  # TwoSampleMR 0.7.9
-python 04_power_check_report.py  # power, independent recomputation, comparison with 2026-12-17
+python 04_power_check_report.py  # optional audit: comparison with 2026-12-17 (its power output mr_power.tsv is no longer part of the data of record)
 python 05_workbook.py out.xlsx   # one sheet per question
 ```
 
@@ -116,6 +117,6 @@ agree to 6 significant digits (`check_main.tsv`).
 
 `preprocess_summary.tsv` (one row per unit), `units/<unit>.snps.tsv` (fate of every variant),
 `candidates.tsv`, `screening.tsv`, `instruments_final.tsv`, `mr_results.tsv`, `mr_harmonised.tsv`,
-`mr_power.tsv`, `comparison_with_previous.tsv`, `check_main.tsv`, `unit_report.tsv`,
+`comparison_with_previous.tsv`, `check_main.tsv`, `unit_report.tsv`,
 `gwascat_associations.tsv`, `proxies.tsv`, `ld/` (PLINK matrices and `--clump` output),
 `previous_2026-12-17/` (superseded tables read by script 04; see `data/08_eqtl_mr/README.md`).

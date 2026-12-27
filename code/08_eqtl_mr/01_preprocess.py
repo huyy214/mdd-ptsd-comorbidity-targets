@@ -53,7 +53,7 @@ GENE_ORDER = ['CD40', 'SLC12A5', 'DRD2', 'TRAF3', 'LRFN5', 'TMEM106B', 'BAG5', '
 REG_N = {'Amygdala': 129, 'Anterior_cingulate_cortex_BA24': 147, 'Caudate_basal_ganglia': 194,
          'Cerebellar_Hemisphere': 175, 'Cerebellum': 209, 'Cortex': 205, 'Frontal_Cortex_BA9': 175,
          'Hippocampus': 165, 'Hypothalamus': 170, 'Nucleus_accumbens_basal_ganglia': 202,
-         'Putamen_basal_ganglia': 184, 'Spinal_cord_cervical_c-1': 126, 'Substantia_nigra': 116}
+         'Putamen_basal_ganglia': 170, 'Spinal_cord_cervical_c-1': 126, 'Substantia_nigra': 114}
 R2_GROUP, KB_GROUP, F_MIN = 0.1, 500, 10.0
 PALINDROME = {'AT', 'TA', 'CG', 'GC'}
 COMP = str.maketrans('ACGT', 'TGCA')

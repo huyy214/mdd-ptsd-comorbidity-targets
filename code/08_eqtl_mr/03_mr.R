@@ -15,7 +15,7 @@ suppressMessages(library(TwoSampleMR))
 cat("TwoSampleMR", as.character(packageVersion("TwoSampleMR")), "| R", R.version.string, "\n")
 ins <- read.delim(file.path(OUT, "instruments_final.tsv"), stringsAsFactors = FALSE, check.names = FALSE)
 ins <- ins[ins$decision == "kept", ]
-NC <- list(MDD = c(118811, 381379), PTSD = c(137136, 1085746))
+NC <- list(MDD = c(170756, 329443), PTSD = c(137136, 1085746))
 K <- c(MDD = 0.146, PTSD = 0.061)
 grab <- function(df, method, col) {
   v <- df[[col]][df$method == method]
