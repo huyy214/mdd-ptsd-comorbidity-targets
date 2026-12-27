@@ -7,84 +7,103 @@
  ],
  "frames": 501,
  "docked_pocket_residues": [
-  "LEU182",
-  "TYR185",
-  "LEU186",
-  "VAL519",
-  "PHE521",
-  "LEU522",
-  "LEU540",
-  "ILE544",
-  "ILE628",
-  "TYR631"
+  "GLN63",
+  "TRP108",
+  "GLU132",
+  "PHE186",
+  "THR214",
+  "ILE215",
+  "ASP216",
+  "LEU217",
+  "LYS218",
+  "GLU376",
+  "ARG377",
+  "TYR378",
+  "GLY379",
+  "HIE437"
  ],
  "docked_pose_contact_residues": [
-  "LEU182",
-  "TYR185",
-  "LEU186",
-  "VAL519",
-  "PHE521",
-  "LEU522",
-  "ILE544",
-  "ILE628"
+  "GLN63",
+  "TRP108",
+  "GLU132",
+  "PHE186",
+  "THR214",
+  "ILE215",
+  "ASP216",
+  "LEU217",
+  "LYS218",
+  "GLU376",
+  "ARG377",
+  "TYR378",
+  "HIE437"
  ],
  "final_site_residues": [
-  "LEU182",
-  "TYR185",
-  "LEU186",
-  "PHE521",
-  "LEU522",
-  "LEU540",
-  "ILE544"
+  "GLN63",
+  "TRP108",
+  "THR109",
+  "ILE110",
+  "PHE156",
+  "PRO184",
+  "PHE186",
+  "TRP190",
+  "LEU217",
+  "LYS218",
+  "ILE221",
+  "ILE225"
  ],
  "final_site_occupancy": {
-  "LEU182": 1.0,
-  "TYR185": 1.0,
-  "LEU186": 1.0,
-  "PHE521": 1.0,
-  "LEU522": 1.0,
-  "LEU540": 1.0,
-  "ILE544": 1.0
+  "GLN63": 1.0,
+  "TRP108": 1.0,
+  "THR109": 1.0,
+  "ILE110": 1.0,
+  "PHE156": 1.0,
+  "PRO184": 1.0,
+  "PHE186": 1.0,
+  "TRP190": 1.0,
+  "LEU217": 1.0,
+  "LYS218": 1.0,
+  "ILE221": 1.0,
+  "ILE225": 0.889
  },
- "t_docked_phase_end_ns": 50.0,
+ "t_docked_phase_end_ns": 2.8,
  "t_first_final_site_contact_ns": 0.0,
- "t_residence_from_ns": 50.0,
+ "t_residence_from_ns": 48.3,
  "t_last_docked_pose_contact_ns": 50.0,
- "pocket_distance_plateau_nm": 1.03,
+ "pocket_distance_plateau_nm": 0.656,
  "min_dist_nm": {
-  "min": 0.3036,
-  "max": 0.4265,
-  "mean": 0.3516
+  "min": 0.2905,
+  "max": 0.3764,
+  "mean": 0.3274
  },
  "min_dist_no_pbc_nm": {
-  "min": 0.3036,
-  "max": 0.4265,
-  "n_frames_over_1nm": 0
+  "min": 0.2905,
+  "max": 8.689,
+  "n_frames_over_1nm": 271
  },
  "dist_to_pocket_nm": {
-  "t0": 0.261,
-  "residence_mean": 0.367,
-  "residence_sd": 0.0,
-  "max": 1.482
+  "t0": 0.118,
+  "residence_mean": 0.635,
+  "residence_sd": 0.034,
+  "max": 0.845
  },
  "lig_rmsd_internal_nm": {
-  "max": 0.142,
-  "mean": 0.062
+  "max": 0.115,
+  "mean": 0.069
  },
  "rmsd_ca_nm": {
   "min": 0.0,
-  "mean": 0.0491,
-  "max": 0.053
+  "mean": 0.1472,
+  "max": 0.1771
  },
  "rmsd_backbone_nm": {
   "min": 0.0,
-  "mean": 0.0577,
-  "max": 0.0631
+  "mean": 0.1469,
+  "max": 0.1766
  },
  "n_res_contacts": {
-  "min": 4,
-  "max": 11,
-  "docked_mean": 7.86,
-  "residence_mean": 7.0
+  "min": 9,
+  "max": 14,
+  "docked_mean": 11.28,
+  "residence_mean": 12.28
  }
 }

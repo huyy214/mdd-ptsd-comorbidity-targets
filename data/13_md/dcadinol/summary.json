@@ -1,0 +1,115 @@
+{
+ "contact_cutoff_nm": 0.5,
+ "occupancy_threshold": 0.5,
+ "plateau_reference_window_ns": [
+  30.0,
+  50.0
+ ],
+ "frames": 501,
+ "docked_pocket_residues": [
+  "GLN63",
+  "GLN65",
+  "TRP108",
+  "GLU132",
+  "PHE186",
+  "THR214",
+  "ILE215",
+  "ASP216",
+  "LEU217",
+  "LYS218",
+  "GLU376",
+  "ARG377",
+  "TYR378",
+  "HIE437",
+  "PRO439",
+  "TYR453"
+ ],
+ "docked_pose_contact_residues": [
+  "GLN63",
+  "TRP108",
+  "GLU132",
+  "PHE186",
+  "THR214",
+  "ILE215",
+  "ASP216",
+  "LEU217",
+  "LYS218",
+  "GLU376",
+  "ARG377",
+  "TYR378",
+  "HIE437",
+  "PRO439",
+  "TYR453"
+ ],
+ "final_site_residues": [
+  "GLN63",
+  "GLN65",
+  "TRP108",
+  "PHE186",
+  "ALA187",
+  "THR214",
+  "ILE215",
+  "LEU217",
+  "LYS218",
+  "ARG377",
+  "TYR378",
+  "HIE437",
+  "TYR453"
+ ],
+ "final_site_occupancy": {
+  "GLN63": 1.0,
+  "GLN65": 1.0,
+  "TRP108": 1.0,
+  "PHE186": 1.0,
+  "ALA187": 1.0,
+  "THR214": 1.0,
+  "ILE215": 1.0,
+  "LEU217": 1.0,
+  "LYS218": 1.0,
+  "ARG377": 1.0,
+  "TYR378": 1.0,
+  "HIE437": 1.0,
+  "TYR453": 1.0
+ },
+ "t_docked_phase_end_ns": 50.0,
+ "t_first_final_site_contact_ns": 0.0,
+ "t_residence_from_ns": 50.0,
+ "t_last_docked_pose_contact_ns": 50.0,
+ "pocket_distance_plateau_nm": 0.189,
+ "min_dist_nm": {
+  "min": 0.2552,
+  "max": 0.3786,
+  "mean": 0.3174
+ },
+ "min_dist_no_pbc_nm": {
+  "min": 0.2682,
+  "max": 9.5491,
+  "n_frames_over_1nm": 390
+ },
+ "dist_to_pocket_nm": {
+  "t0": 0.142,
+  "residence_mean": 0.137,
+  "residence_sd": 0.0,
+  "max": 0.343
+ },
+ "lig_rmsd_internal_nm": {
+  "max": 0.04,
+  "mean": 0.025
+ },
+ "rmsd_ca_nm": {
+  "min": 0.0,
+  "mean": 0.1938,
+  "max": 0.2657
+ },
+ "rmsd_backbone_nm": {
+  "min": 0.0,
+  "mean": 0.1926,
+  "max": 0.2643
+ },
+ "n_res_contacts": {
+  "min": 10,
+  "max": 18,
+  "docked_mean": 13.54,
+  "residence_mean": 13.0
+ }
+}

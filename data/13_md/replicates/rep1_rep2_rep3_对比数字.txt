@@ -1,0 +1,102 @@
+================ limonene
+--- replicate 1 (production ld-seed 20261220)
+  minimum ligand-protein heavy distance: all frames 0.2905-0.3764 nm (mean 0.3274) | 10-50 ns 0.2940-0.3764 nm (mean 0.3283)
+  backbone RMSD: mean 0.1469 nm (10-50 ns 0.1503), max 0.1766 nm | ligand internal RMSD: mean 0.0689, max 0.1155 nm | residues within 0.5 nm of the ligand (10-50 ns): 9-14, mean 12.3
+  in pocket 1: all 40/501 (8.0%), 10-50 ns 3/401 (0.7%), last frame NO (1 of 10 heavy atoms) | heavy atoms in pocket 1 (10-50 ns): 0-5 of 10, mean 1.4 | left for good at 47.4 ns
+  outside pocket 1: 461 frames in 12 spans; longest (ns): 15.5-39.1(237), 39.3-47.2(80), 9.6-15.3(58), 47.4-50.0(27), 6.1-7.9(19), 8.1-9.4(14)
+  centroid shift from the docked pose (10-50 ns): mean 6.64 A, max 8.50 A | ligand RMSD to the docked pose: mean 7.18 A, max 8.92 A | centroid to the pocket 1 centre: mean 9.59 A, max 11.50 A
+  last frame (50 ns): shift 6.83 A, RMSD 7.35 A, minimum distance to the protein 0.3299 nm | temperature 310.01 K, density 1004.4 kg/m3
+  residues within 0.5 nm of the ligand in >= 50% of the frames of 10-50 ns (13): TRP190(1.00) LYS218(1.00) ILE221(1.00) PRO184(0.99) LEU217(0.99) ILE110(0.99) TRP108(0.99) THR109(0.97) PHE156(0.97) PHE186(0.94) GLN63(0.91) ILE225(0.85) ALA222(0.54)
+  last-frame contacts < 0.5 nm (14): Gln63(2.65) Thr109(2.69) Trp190(2.81) Phe186(2.85) Ile110(2.91) Pro184(2.93) Ile221(3.09) Ile225(3.25) Lys218(3.31) Phe156(3.36) Leu217(3.55) Trp108(3.60) Ala222(4.07) Leu111(4.15)
+--- replicate 2 (production ld-seed 20261222)
+  minimum ligand-protein heavy distance: all frames 0.2841-0.3811 nm (mean 0.3374) | 10-50 ns 0.2875-0.3811 nm (mean 0.3408)
+  backbone RMSD: mean 0.1749 nm (10-50 ns 0.1863), max 0.2417 nm | ligand internal RMSD: mean 0.0461, max 0.1157 nm | residues within 0.5 nm of the ligand (10-50 ns): 7-14, mean 10.3
+  in pocket 1: all 431/501 (86.0%), 10-50 ns 331/401 (82.5%), last frame YES (6 of 10 heavy atoms) | heavy atoms in pocket 1 (10-50 ns): 1-10 of 10, mean 7.3 | left for good at never (inside in the last frame)
+  outside pocket 1: 70 frames in 15 spans; longest (ns): 35.4-39.3(40), 40.4-41.4(11), 41.6-41.8(3), 39.5-39.6(2), 45.1-45.2(2), 45.7-45.8(2)
+  centroid shift from the docked pose (10-50 ns): mean 6.49 A, max 12.51 A | ligand RMSD to the docked pose: mean 7.19 A, max 12.95 A | centroid to the pocket 1 centre: mean 4.13 A, max 8.31 A
+  last frame (50 ns): shift 10.88 A, RMSD 11.28 A, minimum distance to the protein 0.3605 nm | temperature 310.01 K, density 1004.3 kg/m3
+  residues within 0.5 nm of the ligand in >= 50% of the frames of 10-50 ns (8): GLU132(0.98) PRO439(0.93) ALA187(0.87) PHE186(0.77) PHE253(0.67) HIE437(0.64) ARG377(0.57) LYS218(0.51)
+  last-frame contacts < 0.5 nm (15): Glu132(2.65) Ser255(2.65) Gln457(2.87) Pro439(2.93) Phe256(2.97) Phe253(3.00) Hie456(3.04) Leu440(3.62) Leu257(3.64) Val458(3.65) Pro258(3.68) Ala187(4.04) Glu134(4.34) Phe186(4.58) Arg73(4.94)
+--- replicate 3 (production ld-seed 20261224)
+  minimum ligand-protein heavy distance: all frames 0.2926-0.3713 nm (mean 0.3348) | 10-50 ns 0.2950-0.3713 nm (mean 0.3355)
+  backbone RMSD: mean 0.1414 nm (10-50 ns 0.1469), max 0.1828 nm | ligand internal RMSD: mean 0.0890, max 0.1459 nm | residues within 0.5 nm of the ligand (10-50 ns): 8-15, mean 11.1
+  in pocket 1: all 501/501 (100.0%), 10-50 ns 401/401 (100.0%), last frame YES (10 of 10 heavy atoms) | heavy atoms in pocket 1 (10-50 ns): 7-10 of 10, mean 9.9 | left for good at never (inside in the last frame)
+  outside pocket 1: 0 frames in 0 spans; longest (ns): -
+  centroid shift from the docked pose (10-50 ns): mean 3.25 A, max 4.50 A | ligand RMSD to the docked pose: mean 4.59 A, max 5.61 A | centroid to the pocket 1 centre: mean 3.82 A, max 6.24 A
+  last frame (50 ns): shift 2.17 A, RMSD 4.20 A, minimum distance to the protein 0.3284 nm | temperature 309.97 K, density 1004.4 kg/m3
+  residues within 0.5 nm of the ligand in >= 50% of the frames of 10-50 ns (11): PHE186(1.00) HIE437(1.00) GLN63(1.00) TRP108(1.00) ALA187(0.98) ARG377(0.97) LEU217(0.92) GLN65(0.87) LEU98(0.86) GLU132(0.70) ILE110(0.65)
+  last-frame contacts < 0.5 nm (15): Hie437(2.68) Trp108(2.86) Arg377(2.88) Phe186(3.03) Ala187(3.04) Tyr453(3.13) Leu98(3.43) Gln63(3.50) Gln65(3.54) Pro439(3.59) Leu217(3.69) Lys218(3.71) Ile110(4.32) Asp185(4.50) Thr109(4.93)
+=== the three replicates together
+  production ld-seed: 20261220 / 20261222 / 20261224
+  in pocket 1 (share of the frames): 8.0% / 86.0% / 100.0% | 10-50 ns: 0.7% / 82.5% / 100.0%
+  per frame, in pocket 1 in the three replicates: 39 frames, in none: 0, in one or two: 462 | 10-50 ns: 2 / 0 / 399
+  backbone RMSD (mean): 0.15 / 0.17 / 0.14 nm | 10-50 ns: 0.15 / 0.19 / 0.15 nm
+  minimum ligand-protein heavy distance over the 1503 frames: 0.2841-0.3811 nm
+  centroid shift from the docked pose: mean over 10-50 ns 6.64 / 6.49 / 3.25 A | largest over the run 8.50 / 12.51 / 4.88 A
+  ligand RMSD to the docked pose: mean over 10-50 ns 7.18 / 7.19 / 4.59 A | largest over the run 8.92 / 12.95 / 5.85 A
+  centroid to the pocket 1 centre: mean over 10-50 ns 9.59 / 4.13 / 3.82 A | largest over the run 11.50 / 8.31 / 6.44 A
+=== last-frame (50 ns) contacts < 0.5 nm: 14 / 15 / 15 | in the three replicates (1): Phe186(2.85/4.58/3.03) | in two (8): Ala187(-/4.04/3.04) Gln63(2.65/-/3.50) Ile110(2.91/-/4.32) Leu217(3.55/-/3.69) Lys218(3.31/-/3.71) Pro439(-/2.93/3.59) Thr109(2.69/-/4.93) Trp108(3.60/-/2.86) | in one replicate only: 25
+    rep1 only (7): Ala222(4.07) Ile221(3.09) Ile225(3.25) Leu111(4.15) Phe156(3.36) Pro184(2.93) Trp190(2.81)
+    rep2 only (12): Arg73(4.94) Gln457(2.87) Glu132(2.65) Glu134(4.34) Hie456(3.04) Leu257(3.64) Leu440(3.62) Phe253(3.00) Phe256(2.97) Pro258(3.68) Ser255(2.65) Val458(3.65)
+    rep3 only (6): Arg377(2.88) Asp185(4.50) Gln65(3.54) Hie437(2.68) Leu98(3.43) Tyr453(3.13)
+=== residues within 0.5 nm of the ligand in >= 50% of the frames of 10-50 ns: 13 / 8 / 11 | in the three (1): PHE186 | in two (9): ALA187(rep2,rep3) ARG377(rep2,rep3) GLN63(rep1,rep3) GLU132(rep2,rep3) HIE437(rep2,rep3) ILE110(rep1,rep3) LEU217(rep1,rep3) LYS218(rep1,rep2) TRP108(rep1,rep3)
+=== check of the structures folders: centroid shift of the ligand in lig_050.0.pdb (frame of the docking) against the last frame of each replicate
+  replicate 1 (fig/struct/limonene): 6.84 A | last frames of the replicates: 6.83 / 10.88 / 2.17 | identical with: rep1
+  replicate 2 (fig/struct_rep2/limonene): 10.88 A | last frames of the replicates: 6.83 / 10.88 / 2.17 | identical with: rep2
+  replicate 3 (fig/struct_rep3/limonene): 2.17 A | last frames of the replicates: 6.83 / 10.88 / 2.17 | identical with: rep3
+================ dcadinol
+--- replicate 1 (production ld-seed 20261221)
+  minimum ligand-protein heavy distance: all frames 0.2552-0.3786 nm (mean 0.3174) | 10-50 ns 0.2552-0.3786 nm (mean 0.3249)
+  backbone RMSD: mean 0.1926 nm (10-50 ns 0.2104), max 0.2643 nm | ligand internal RMSD: mean 0.0250, max 0.0400 nm | residues within 0.5 nm of the ligand (10-50 ns): 10-18, mean 13.4
+  in pocket 1: all 501/501 (100.0%), 10-50 ns 401/401 (100.0%), last frame YES (16 of 16 heavy atoms) | heavy atoms in pocket 1 (10-50 ns): 13-16 of 16, mean 15.9 | left for good at never (inside in the last frame)
+  outside pocket 1: 0 frames in 0 spans; longest (ns): -
+  centroid shift from the docked pose (10-50 ns): mean 1.72 A, max 3.14 A | ligand RMSD to the docked pose: mean 1.86 A, max 3.37 A | centroid to the pocket 1 centre: mean 5.19 A, max 6.73 A
+  last frame (50 ns): shift 1.74 A, RMSD 1.79 A, minimum distance to the protein 0.3298 nm | temperature 310.00 K, density 1004.4 kg/m3
+  residues within 0.5 nm of the ligand in >= 50% of the frames of 10-50 ns (14): PHE186(1.00) LEU217(1.00) ARG377(1.00) HIE437(1.00) THR214(1.00) TRP108(1.00) ILE215(0.99) TYR378(0.95) ASP216(0.89) LYS218(0.80) ALA187(0.74) GLN63(0.61) GLU132(0.55) TYR453(0.54)
+  last-frame contacts < 0.5 nm (17): Ile215(2.58) Arg377(2.64) Hie437(2.67) Leu217(2.99) Trp108(3.00) Thr214(3.15) Phe186(3.20) Tyr378(3.24) Ala187(3.49) Gln65(3.58) Lys218(3.99) Gln63(4.12) Asp216(4.17) Tyr453(4.28) Gly379(4.46) Glu132(4.57) Thr109(4.96)
+  last-frame hydrogen bonds to the protein (0): -
+--- replicate 2 (production ld-seed 20261223)
+  minimum ligand-protein heavy distance: all frames 0.2549-0.3589 nm (mean 0.2964) | 10-50 ns 0.2549-0.3589 nm (mean 0.2983)
+  backbone RMSD: mean 0.1950 nm (10-50 ns 0.2123), max 0.2871 nm | ligand internal RMSD: mean 0.0178, max 0.0325 nm | residues within 0.5 nm of the ligand (10-50 ns): 10-15, mean 12.1
+  in pocket 1: all 501/501 (100.0%), 10-50 ns 401/401 (100.0%), last frame YES (10 of 16 heavy atoms) | heavy atoms in pocket 1 (10-50 ns): 8-16 of 16, mean 15.1 | left for good at never (inside in the last frame)
+  outside pocket 1: 0 frames in 0 spans; longest (ns): -
+  centroid shift from the docked pose (10-50 ns): mean 2.48 A, max 6.53 A | ligand RMSD to the docked pose: mean 2.59 A, max 6.88 A | centroid to the pocket 1 centre: mean 5.60 A, max 7.18 A
+  last frame (50 ns): shift 6.53 A, RMSD 6.88 A, minimum distance to the protein 0.3201 nm | temperature 310.00 K, density 1004.5 kg/m3
+  residues within 0.5 nm of the ligand in >= 50% of the frames of 10-50 ns (12): TRP108(1.00) PHE186(1.00) ARG377(1.00) HIE437(1.00) LEU217(1.00) TYR378(0.95) THR214(0.93) ILE215(0.88) LYS218(0.87) ASP216(0.87) GLN65(0.74) GLY379(0.70)
+  last-frame contacts < 0.5 nm (15): Gln65(2.66) Gln63(2.72) Trp108(2.80) Hie437(2.89) Arg377(3.09) Leu98(3.11) Ser64(3.21) Leu217(3.23) Ser66(3.82) Phe186(4.13) Glu132(4.46) Ile110(4.47) Val435(4.56) Tyr378(4.72) Thr214(4.84)
+  last-frame hydrogen bonds to the protein (1): ligand accepts from GLN63 NE2, O..GLN63 NE2 0.32 nm
+--- replicate 3 (production ld-seed 20261225)
+  minimum ligand-protein heavy distance: all frames 0.2608-0.3475 nm (mean 0.2921) | 10-50 ns 0.2608-0.3424 nm (mean 0.2926)
+  backbone RMSD: mean 0.1371 nm (10-50 ns 0.1388), max 0.1705 nm | ligand internal RMSD: mean 0.0232, max 0.0374 nm | residues within 0.5 nm of the ligand (10-50 ns): 11-18, mean 14.2
+  in pocket 1: all 501/501 (100.0%), 10-50 ns 401/401 (100.0%), last frame YES (16 of 16 heavy atoms) | heavy atoms in pocket 1 (10-50 ns): 15-16 of 16, mean 16.0 | left for good at never (inside in the last frame)
+  outside pocket 1: 0 frames in 0 spans; longest (ns): -
+  centroid shift from the docked pose (10-50 ns): mean 1.78 A, max 3.01 A | ligand RMSD to the docked pose: mean 1.86 A, max 3.27 A | centroid to the pocket 1 centre: mean 4.76 A, max 5.86 A
+  last frame (50 ns): shift 2.16 A, RMSD 2.18 A, minimum distance to the protein 0.3065 nm | temperature 310.03 K, density 1004.4 kg/m3
+  residues within 0.5 nm of the ligand in >= 50% of the frames of 10-50 ns (15): TRP108(1.00) PHE186(1.00) LEU217(1.00) HIE437(1.00) ARG377(1.00) THR214(0.96) TYR378(0.96) GLU376(0.95) LYS218(0.92) ILE215(0.91) ASP216(0.91) TYR453(0.87) PRO439(0.61) ILE110(0.57) GLY379(0.54)
+  last-frame contacts < 0.5 nm (18): Ile215(2.49) Arg377(2.71) Phe186(2.72) Thr214(2.73) Hie437(2.82) Leu217(2.88) Lys218(2.90) Trp108(3.21) Tyr378(3.37) Asp216(3.40) Gly379(3.55) Glu376(3.72) Pro439(4.12) Tyr453(4.34) Gln63(4.49) Ile110(4.51) Leu98(4.54) Glu132(4.83)
+  last-frame hydrogen bonds to the protein (1): ligand accepts from LYS218 NZ, O..LYS218 NZ 0.31 nm
+=== the three replicates together
+  production ld-seed: 20261221 / 20261223 / 20261225
+  in pocket 1 (share of the frames): 100.0% / 100.0% / 100.0% | 10-50 ns: 100.0% / 100.0% / 100.0%
+  per frame, in pocket 1 in the three replicates: 501 frames, in none: 0, in one or two: 0 | 10-50 ns: 401 / 0 / 0
+  backbone RMSD (mean): 0.19 / 0.19 / 0.14 nm | 10-50 ns: 0.21 / 0.21 / 0.14 nm
+  minimum ligand-protein heavy distance over the 1503 frames: 0.2549-0.3786 nm
+  centroid shift from the docked pose: mean over 10-50 ns 1.72 / 2.48 / 1.78 A | largest over the run 3.14 / 6.53 / 3.01 A
+  ligand RMSD to the docked pose: mean over 10-50 ns 1.86 / 2.59 / 1.86 A | largest over the run 3.37 / 6.88 / 3.27 A
+  centroid to the pocket 1 centre: mean over 10-50 ns 5.19 / 5.60 / 4.76 A | largest over the run 6.73 / 7.18 / 5.88 A
+=== last-frame (50 ns) contacts < 0.5 nm: 17 / 15 / 18 | in the three replicates (9): Arg377(2.64/3.09/2.71) Gln63(4.12/2.72/4.49) Glu132(4.57/4.46/4.83) Hie437(2.67/2.89/2.82) Leu217(2.99/3.23/2.88) Phe186(3.20/4.13/2.72) Thr214(3.15/4.84/2.73) Trp108(3.00/2.80/3.21) Tyr378(3.24/4.72/3.37) | in two (8): Asp216(4.17/-/3.40) Gln65(3.58/2.66/-) Gly379(4.46/-/3.55) Ile110(-/4.47/4.51) Ile215(2.58/-/2.49) Leu98(-/3.11/4.54) Lys218(3.99/-/2.90) Tyr453(4.28/-/4.34) | in one replicate only: 7
+    rep1 only (2): Ala187(3.49) Thr109(4.96)
+    rep2 only (3): Ser64(3.21) Ser66(3.82) Val435(4.56)
+    rep3 only (2): Glu376(3.72) Pro439(4.12)
+=== residues within 0.5 nm of the ligand in >= 50% of the frames of 10-50 ns: 14 / 12 / 15 | in the three (10): ARG377 ASP216 HIE437 ILE215 LEU217 LYS218 PHE186 THR214 TRP108 TYR378 | in two (2): GLY379(rep2,rep3) TYR453(rep1,rep3)
+=== hydrogen bonds of the hydroxyl (gmx hbond-legacy and hbond.py, both give the same count in every frame)
+  rep1: frames with a hydrogen bond of the hydroxyl to the protein 165/501 (32.9%), to water 88.0% | protein/water by window: 0-10 ns 98%/52%; 10-25 ns 27%/96%; 25-50 ns 11%/98%
+      protein atoms (number of hydrogen bonds in 501 frames): LYS218 NZ 135, TYR453 OH 50, HIE437 NE2 13, ASP216 OD1 9 | last frame: -
+  rep2: frames with a hydrogen bond of the hydroxyl to the protein 366/501 (73.1%), to water 81.6% | protein/water by window: 0-10 ns 89%/71%; 10-25 ns 76%/83%; 25-50 ns 65%/86%
+      protein atoms (number of hydrogen bonds in 501 frames): LYS218 NZ 261, ASP216 OD2 75, ASP216 OD1 23, GLN63 NE2 16, TYR453 OH 3, GLU132 OE1 1, GLU132 OE2 1 | last frame: GLN63 NE2 0.32 nm
+  rep3: frames with a hydrogen bond of the hydroxyl to the protein 403/501 (80.4%), to water 90.2% | protein/water by window: 0-10 ns 79%/79%; 10-25 ns 78%/96%; 25-50 ns 82%/91%
+      protein atoms (number of hydrogen bonds in 501 frames): LYS218 NZ 375, ASP216 OD1 20, TYR453 OH 7, GLU132 OE1 6, HIE437 NE2 5, GLU132 OE2 2 | last frame: LYS218 NZ 0.31 nm
+=== check of the structures folders: centroid shift of the ligand in lig_050.0.pdb (frame of the docking) against the last frame of each replicate
+  replicate 1 (fig/struct/dcadinol): 1.74 A | last frames of the replicates: 1.74 / 6.53 / 2.16 | identical with: rep1
+  replicate 2 (fig/struct_rep2/dcadinol): 6.53 A | last frames of the replicates: 1.74 / 6.53 / 2.16 | identical with: rep2
+  replicate 3 (fig/struct_rep3/dcadinol): 2.16 A | last frames of the replicates: 1.74 / 6.53 / 2.16 | identical with: rep3

@@ -43,12 +43,16 @@ results/        outputs of your re-runs (git-ignored)
 | `05_fuma` | 2.4, 2.5 | Results 3.2, 3.3, Tables S3-S5 |
 | `06_coloc_loci` | 2.4 | Results 3.2, Tables S4-S6, Fig 3D-K, Fig S2 |
 | `07_eqtl_coloc` | 2.5 | Results 3.3, Tables S7, S8, Table 1, Fig 4A/B |
-| `08_eqtl_mr` | 2.6 | Results 3.4, Tables 2-3, S10, S11, S25, Fig 4C |
+| `08_eqtl_mr` | 2.6 | Results 3.4, Tables 2-3, S10, S25, Fig 4C |
 | `09_enrichment` | 2.5, 2.7 | Results 3.3, Fig 4D/E, Table S11 |
 | `10_string_network` | 2.7 | Results 3.5, Tables S10, S11, Fig 5A-D |
 | `11_cheminformatics` | 2.8, 2.9 | Results 3.6, Tables S12, S13 |
 | `12_docking` | 2.10 | Results 3.7, Fig 5E |
-| `13_md` | 2.11 | Results 3.8, Fig 5F to 5K |
+| `13_md` | 2.10 | Results 3.6/3.7, Fig 6, Figs S3-S5, Table S26 |
+
+Note on figure/table numbers: the section and figure numbers in the overview table above follow the
+original draft; the current correspondence is maintained per step, notably `data/13_md/README.md`
+(Figure 6, Figs S3-S5, Table S26) and `data/11_cheminformatics` (GC-MS composition table = S12 Table).
 
 Note on `data/08_eqtl_mr`: since 2026-12-25 the MR step is the **recomputation of 2026-12-18**
 (one gene × one brain region, 24 tests), which is the data of record for the revised manuscript;

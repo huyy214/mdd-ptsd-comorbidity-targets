@@ -1,4 +1,4 @@
 phase	t_start_ns	t_end_ns
-docked_cleft	0	10.6
-adjacent_groove	10.7	37.5
-shuttle	37.6	50.0
+docked_pocket	0	2.8
+surface_migration	2.8	48.3
+final_groove	48.3	50.0
